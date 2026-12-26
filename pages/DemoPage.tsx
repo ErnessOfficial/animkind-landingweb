@@ -1,10 +1,9 @@
 import React, { useEffect } from 'react';
+import { AlertCircle, Lock } from 'lucide-react';
 import { BrandIcon } from '../components/BrandIcon';
 import { useLanguage } from '../contexts/LanguageContext';
 import { cloudinaryMedia } from '../data/cloudinaryMedia';
 import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
-
-const BOOKING_URL = 'https://calendly.com/animikind/30min';
 
 const featureCards = [
     {
@@ -87,39 +86,59 @@ const DemoPage: React.FC = () => {
 
             <section className="py-16 bg-[#f4f7fb]">
                 <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-16">
-                    <div className="bg-white rounded-[2.2rem] border border-[#dfe6ee] shadow-2xl overflow-hidden">
-                        <div className="p-8 md:p-12 text-center">
-                            <a
-                                href={BOOKING_URL}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white font-bold text-base shadow-lg shadow-[#0dc383]/25 hover:shadow-xl hover:shadow-[#0dc383]/35 transition-all hover:-translate-y-0.5"
-                            >
-                                <BrandIcon name="Calendar" color="white" size={18} weight="bold" />
-                                {es ? 'Saber Más' : 'Learn More'}
-                            </a>
-
-                            <p className="mt-8 text-[#1d4c73]/80 text-base md:text-lg leading-relaxed max-w-4xl mx-auto">
-                                Book a personalised walkthrough of the AnImiKind ecosystem-the proactive safeguarding solution powered by ethical AI. In this screen-sharing session, we will explore how our platform helps schools identify early signs of emotional distress and bullying, ensuring robust support for your students while reducing administrative workload.
-                            </p>
-
-                            <div className="mt-8 rounded-[2rem] overflow-hidden border border-[#dfe6ee] shadow-lg">
-                                <img
-                                    src={cloudinaryMedia.demo.walkthroughImage}
-                                    alt="Book a free demo"
-                                    className="w-full h-auto object-cover"
-                                />
+                    <div className="relative bg-white rounded-[2.2rem] border-2 border-red-200 shadow-2xl overflow-hidden">
+                        {/* Prominent red notice: demo booking disabled */}
+                        <div
+                            role="alert"
+                            className="bg-gradient-to-r from-red-50 via-red-100/80 to-red-50 border-b-2 border-red-300 px-6 sm:px-10 py-5"
+                        >
+                            <div className="flex flex-col sm:flex-row items-center justify-center gap-3 text-center sm:text-left">
+                                <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider shrink-0 shadow-sm">
+                                    <AlertCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
+                                    {es ? 'Reserva de demo deshabilitada' : 'Demo booking currently disabled'}
+                                </span>
+                                <p className="text-sm sm:text-base font-bold text-red-900 leading-snug">
+                                    {es
+                                        ? 'La reserva de demo no está actualmente habilitada y se habilitará luego de completada la fase de prototipo o piloto.'
+                                        : 'Demo booking is not currently enabled and will become available once the prototype or pilot phase has been completed.'}
+                                </p>
                             </div>
+                        </div>
 
-                            <a
-                                href={BOOKING_URL}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="mt-8 inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0b2340] transition-all hover:-translate-y-0.5"
-                            >
-                                <BrandIcon name="Calendar" color="white" size={18} weight="bold" />
-                                {es ? 'Saber Más' : 'Learn More'}
-                            </a>
+                        {/* Visually disabled booking content */}
+                        <div className="relative p-8 md:p-12 text-center bg-slate-50/70">
+                            <div className="opacity-55 grayscale-[35%] pointer-events-none select-none" aria-disabled="true">
+                                <button
+                                    type="button"
+                                    disabled
+                                    className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-slate-400 text-white font-bold text-base cursor-not-allowed shadow-none"
+                                >
+                                    <Lock className="w-4 h-4" aria-hidden="true" />
+                                    {es ? 'Saber Más (No disponible aún)' : 'Learn More (Not yet available)'}
+                                </button>
+
+                                <p className="mt-8 text-[#1d4c73]/80 text-base md:text-lg leading-relaxed max-w-4xl mx-auto">
+                                    Book a personalised walkthrough of the AnImiKind ecosystem-the proactive safeguarding solution powered by ethical AI. In this screen-sharing session, we will explore how our platform helps schools identify early signs of emotional distress and bullying, ensuring robust support for your students while reducing administrative workload.
+                                </p>
+
+                                <div className="relative mt-8 rounded-[2rem] overflow-hidden border border-[#dfe6ee] shadow-lg">
+                                    <img
+                                        src={cloudinaryMedia.demo.walkthroughImage}
+                                        alt="Book a free demo"
+                                        className="w-full h-auto object-cover"
+                                    />
+                                    <div className="absolute inset-0 bg-slate-900/20" />
+                                </div>
+
+                                <button
+                                    type="button"
+                                    disabled
+                                    className="mt-8 inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-slate-400 text-white font-bold text-base cursor-not-allowed shadow-none"
+                                >
+                                    <Lock className="w-4 h-4" aria-hidden="true" />
+                                    {es ? 'Saber Más (No disponible aún)' : 'Learn More (Not yet available)'}
+                                </button>
+                            </div>
                         </div>
                     </div>
                 </div>
