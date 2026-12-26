@@ -151,7 +151,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
     },
     footer: {
       description: "AnImiKind – The Ecosystem with a Kind Intelligence and a Trusted Technology. Children and Adolescents Emotional Wellbeing, Bullying and cyberbullying in schools environments.",
-      contact: "Contact: info@animikind.com",
+      contact: "Contact: info@animikindsolutions.com",
       rights: "© 2025 AnImiKind. All rights reserved.",
       links: ["Privacy Policy", "Terms of Service"],
       gepLink: "Gender Equality Plan (GEP)",
@@ -343,7 +343,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
     },
     footer: {
       description: "AnImiKind – El Ecosistema con una Inteligencia Amable y una Tecnología de Confianza. Bienestar Emocional de Niños y Adolescentes, Acoso y ciberacoso en entornos escolares.",
-      contact: "Contacto: info@animikind.com",
+      contact: "Contacto: info@animikindsolutions.com",
       rights: "© 2025 AnImiKind. Todos los derechos reservados.",
       links: ["Política de Privacidad", "Términos de Servicio"],
       gepLink: "Plan de Igualdad de Género",

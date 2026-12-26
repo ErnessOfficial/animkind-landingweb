@@ -4,7 +4,7 @@ import { BrandIcon } from '../components/BrandIcon';
 import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
 
 const BOOKING_URL = 'https://calendly.com/animikind/30min';
-const PRIVACY_POLICY_URL = 'https://www.iubenda.com/privacy-policy/52957714';
+const PRIVACY_POLICY_URL = '/Legal/privacy-policy.html';
 const CONTACT_ENDPOINT = '/api/contact';
 
 const SCHOOL_TYPE_OPTIONS = [
@@ -214,7 +214,7 @@ const ContactPage: React.FC = () => {
                                     {es ? 'Información de contacto' : 'Contact information'}
                                 </h2>
                                 {[
-                                    { icon: 'Envelope' as const, color: 'green' as const, label: es ? 'Email' : 'Email', value: 'hello@animikind.com' },
+                                    { icon: 'Envelope' as const, color: 'green' as const, label: es ? 'Email' : 'Email', value: 'info@animikindsolutions.com' },
                                     { icon: 'MapPin' as const, color: 'navy' as const, label: es ? 'Ubicación' : 'Location', value: 'United Kingdom' },
                                 ].map((item, i) => (
                                     <div key={i} className="flex items-start gap-3">
@@ -412,7 +412,7 @@ const ContactPage: React.FC = () => {
                                                 <a href={PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer" className="font-bold text-[#1d4c73] underline decoration-[#0dc383]/60 underline-offset-4">
                                                     Privacy Policy
                                                 </a>
-                                                {' '}and that I can request the deletion of my data at any time by contacting info@animikind.com.
+                                                {' '}and that I can request the deletion of my data at any time by contacting info@animikindsolutions.com.
                                             </span>
                                         </label>
                                     </div>
