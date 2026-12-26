@@ -466,14 +466,14 @@ const HomePage: React.FC = () => {
                             </div>
                             <div className="flex flex-wrap gap-3">
                                 <a
-                                    href="https://www.animikind.es/about-thekindblog"
+                                    href="https://sites.google.com/view/the-kind-blog-animikind/about-thekindblog"
                                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0dc383] text-white font-bold text-sm hover:shadow-lg hover:shadow-[#0dc383]/30 transition-all hover:-translate-y-0.5"
                                 >
                                     Learn more about TheKindBlog
                                     <ArrowRight className="w-4 h-4" />
                                 </a>
                                 <a
-                                    href="https://www.animikind.es/published-articles"
+                                    href="https://sites.google.com/view/the-kind-blog-animikind/about-thekindblog"
                                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1d4c73] text-white font-bold text-sm hover:bg-[#0b2340] transition-all hover:-translate-y-0.5"
                                 >
                                     Go to the Post List

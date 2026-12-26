@@ -4,7 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { BrandIcon } from '../../components/BrandIcon';
 
-const BLOG_URL = 'https://www.animikind.es/about-thekindblog';
+const BLOG_URL = 'https://sites.google.com/view/the-kind-blog-animikind/about-thekindblog';
 
 const TheKindBlogPage: React.FC = () => {
     const { lang } = useLanguage();
