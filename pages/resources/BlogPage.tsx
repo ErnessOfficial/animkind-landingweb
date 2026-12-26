@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { BrandIcon } from '../../components/BrandIcon';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
 
 const BLOG_URL = 'https://sites.google.com/view/the-kind-blog-animikind/about-thekindblog';
 
@@ -86,6 +87,8 @@ const TheKindBlogPage: React.FC = () => {
                     </div>
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             {/* ══ ABOUT THE AUTHOR ══ */}
             <section className="py-16 bg-white">

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { IconBadge, BrandIcon } from '../../components/BrandIcon';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
 
 const OriginsPage: React.FC = () => {
     const { lang } = useLanguage();
@@ -104,6 +105,8 @@ const OriginsPage: React.FC = () => {
                     </div>
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             {/* ── SECTION 2: OUR STORY ── */}
             <section className="py-20 bg-[#f4f7fb]">
@@ -406,7 +409,7 @@ const OriginsPage: React.FC = () => {
                             className="inline-flex items-center gap-2 px-10 py-4 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0bb075] text-white font-bold text-lg hover:shadow-2xl hover:shadow-[#0dc383]/40 transition-all transform hover:-translate-y-1 active:scale-95"
                         >
                             <BrandIcon name="Calendar" color="white" size={20} weight="bold" />
-                            {es ? 'Reservar Demo Gratuita' : 'Book a Free Demo'}
+                            {es ? 'Saber Más' : 'Learn More'}
                         </Link>
                         <Link
                             to="/ecosystem/emotional-ai/"

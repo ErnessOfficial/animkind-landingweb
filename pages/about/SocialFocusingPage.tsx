@@ -2,6 +2,7 @@ import React, { useEffect, useRef, useState } from 'react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { IconBadge, BrandIcon } from '../../components/BrandIcon';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
 
 const PURPOSE_PDF = '/Legal/Purpose & Profit_signed.pdf';
 
@@ -148,6 +149,8 @@ const SocialFocusingPage: React.FC = () => {
                     <img src={cloudinaryMedia.about.mascot} alt="Ani mascot" className="h-72 w-auto object-contain drop-shadow-2xl" style={{ animation: 'floatSocial 4s ease-in-out infinite' }} />
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             <style>{`
         @keyframes floatSocial { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }

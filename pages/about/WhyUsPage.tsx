@@ -5,6 +5,7 @@ import { BrandIcon } from '../../components/BrandIcon';
 import type { IconName } from '../../components/BrandIcon';
 import type { BrandColor } from '../../components/BrandIcon';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
 
 /* ────────── PillarCard (module-level component) ────────── */
 interface PillarData {
@@ -230,6 +231,8 @@ const WhyUsPage: React.FC = () => {
                     </div>
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             <style>{`
         @keyframes floatWhyUs { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-14px); } }

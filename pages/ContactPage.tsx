@@ -1,6 +1,7 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { BrandIcon } from '../components/BrandIcon';
+import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
 
 const BOOKING_URL = 'https://calendly.com/animikind/30min';
 const PRIVACY_POLICY_URL = 'https://www.iubenda.com/privacy-policy/52957714';
@@ -202,6 +203,8 @@ const ContactPage: React.FC = () => {
                 </div>
             </section>
 
+            <PrototypeNoticeBanner />
+
             <section className="py-16 bg-[#f4f7fb]">
                 <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
                     <div className="grid lg:grid-cols-[340px_1fr] gap-10 items-start">
@@ -264,7 +267,7 @@ const ContactPage: React.FC = () => {
                                     rel="noopener noreferrer"
                                     className="block w-full text-center px-6 py-3 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white font-bold text-sm hover:shadow-2xl hover:shadow-[#0dc383]/40 transition-all hover:-translate-y-0.5 active:scale-95"
                                 >
-                                    {es ? 'Reservar Demo →' : 'Schedule Demo →'}
+                                    {es ? 'Saber Más →' : 'Learn More →'}
                                 </a>
                                 <p className="text-white/35 text-xs text-center mt-3">{es ? 'Gratis · 30 min · Sin compromiso' : 'Free · 30 min · No commitment'}</p>
                             </div>
@@ -297,10 +300,9 @@ const ContactPage: React.FC = () => {
                                         <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
                                         Professional Contact Form
                                     </span>
-                                    <h3 className="mt-4 text-2xl font-extrabold text-[#1e2c29]">Tell us about your school or organisation</h3>
-                                    <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#1d4c73]/72">
-                                        Share the key details below and the KindTeam will respond with the most relevant next step, whether that is a conversation, a demo, or more information about the ecosystem.
-                                    </p>
+                                    <h3 className="mt-4 text-2xl font-extrabold text-[#1e2c29]">
+                                        {es ? 'Consultas sobre piloto, alianzas y colaboración' : 'Pilot, partnership and collaboration enquiries'}
+                                    </h3>
                                 </div>
 
                                 {submitSuccess && (

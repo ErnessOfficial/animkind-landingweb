@@ -4,6 +4,7 @@ import { Activity, ArrowRight } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { content } from '../content';
 import { cloudinaryMedia } from '../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
 
 const EcosystemPage: React.FC = () => {
     const { lang } = useLanguage();
@@ -64,6 +65,8 @@ const EcosystemPage: React.FC = () => {
                     </div>
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             {/* AI Detail Images (migrated from modal) */}
             <section className="py-16 bg-white">
@@ -164,7 +167,7 @@ const EcosystemPage: React.FC = () => {
                             to="/demo/"
                             className="px-8 py-4 rounded-full bg-[#1e2c29] text-white font-bold text-lg hover:bg-[#1d4c73] transition-all shadow-md hover:shadow-lg transform hover:-translate-y-1"
                         >
-                            {lang === 'en' ? 'Book a Demo' : 'Reservar Demo'}
+                            {lang === 'en' ? 'Learn More' : 'Saber Más'}
                         </Link>
                     </div>
                 </div>

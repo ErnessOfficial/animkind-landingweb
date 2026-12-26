@@ -9,13 +9,13 @@ export const content: Record<'en' | 'es', LanguageContent> = {
       about: "The Technology", // Changed from "Our Vision" to point to AI section
       pricing: "Pricing",
       contact: "Impact",
-      getStarted: "Book a Demo",
+      getStarted: "Learn More",
     },
     pricingModal: {
       title: "✨ Pricing – Choose the Plan That Fits Your School’s Safeguarding Journey",
       description: "AnImiKind offers flexible, transparent and value-based pricing for families, schools and Multi-Academy Trusts. Whether you’re starting with emotional literacy or ready for full ecosystem adoption, we have a plan designed for your needs.",
       ctaText: "Do you have any questions? Book a free, no-obligation demo with one of our advisors and get all your questions answered.",
-      ctaButton: "Book Free Demo"
+      ctaButton: "Learn More"
     },
     hero: {
       badge: "Kind Intelligence - Trusted Technology",
@@ -146,7 +146,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
     },
     demoSection: {
       title: "Learn More - Free Demo",
-      buttonText: "Book a Demo",
+      buttonText: "Learn More",
       description: "Book a personalised walkthrough of the AnImiKind ecosystem—the proactive safeguarding solution powered by ethical AI. In this screen-sharing session, we will explore how our platform helps schools identify early signs of emotional distress and bullying, ensuring robust support for your students while reducing administrative workload.\n\nDuring this demo, you will see:\n\nLive Platform Tour: A real-time look at the School Panel dashboard to visualise how risk alerts and emotional insights are presented to your team.\n\nAnImiKind Academy Preview: A walkthrough of our digital training hub, including CPD-aligned resources for staff and gamified emotional literacy courses for students.\n\nWorkflow Demonstration: How the student app securely connects with your safeguarding system to bridge communication gaps.\n\nQ&A: A dedicated space to discuss integration, data privacy (GDPR), and alignment with KCSIE requirements."
     },
     footer: {
@@ -201,13 +201,13 @@ export const content: Record<'en' | 'es', LanguageContent> = {
       about: "La Tecnología", // Changed from "Nuestra Visión"
       pricing: "Precios",
       contact: "Impacto", // Changed from "Contacto"
-      getStarted: "Solicitar Demo",
+      getStarted: "Saber Más",
     },
     pricingModal: {
       title: "✨ Precios – Elige el Plan que se Adapte a tu Viaje de Protección Escolar",
       description: "AnImiKind ofrece precios flexibles, transparentes y basados en el valor para familias, escuelas y Multi-Academy Trusts. Ya sea que estés comenzando con la alfabetización emocional o listo para la adopción completa del ecosistema, tenemos un plan diseñado para tus necesidades.",
       ctaText: "¿Tienes alguna pregunta? Reserva una demostración gratuita y sin compromiso con uno de nuestros asesores y obtén respuesta a todas tus dudas.",
-      ctaButton: "Reservar Demo Gratuita"
+      ctaButton: "Saber Más"
     },
     hero: {
       badge: "Inteligencia Amable - Tecnología de Confianza",
@@ -338,7 +338,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
     },
     demoSection: {
       title: "Más Información - Demo Gratuita",
-      buttonText: "Reservar una Demo",
+      buttonText: "Saber Más",
       description: "Reserve un recorrido personalizado por el ecosistema AnImiKind, la solución de protección proactiva impulsada por IA ética. En esta sesión compartida, exploraremos cómo nuestra plataforma ayuda a las escuelas a identificar signos tempranos de angustia emocional y acoso, asegurando un apoyo sólido para sus estudiantes mientras reduce la carga administrativa.\n\nDurante esta demo, verá:\n\nRecorrido de la Plataforma en Vivo: Una mirada en tiempo real al panel escolar para visualizar cómo se presentan las alertas de riesgo y los insights emocionales a su equipo.\n\nVista Previa de AnImiKind Academy: Un recorrido por nuestro centro de formación digital, incluyendo recursos alineados con CPD para el personal y cursos gamificados de alfabetización emocional para estudiantes.\n\nDemostración del Flujo de Trabajo: Cómo la aplicación para estudiantes se conecta de forma segura con su sistema de protección para cerrar las brechas de comunicación.\n\nPreguntas y Respuestas: Un espacio dedicado para discutir la integración, la privacidad de datos (GDPR) y la alineación con los requisitos KCSIE."
     },
     footer: {

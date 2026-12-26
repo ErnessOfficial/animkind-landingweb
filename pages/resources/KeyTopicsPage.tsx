@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { BrandIcon } from '../../components/BrandIcon';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
 
 const videoCards = [
     {
@@ -130,6 +131,8 @@ const KeyTopicsPage: React.FC = () => {
                     </p>
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             <section className="py-10 bg-white border-b border-[#e5eaf0]">
                 <div className="max-w-6xl mx-auto px-6 sm:px-10 lg:px-16 grid md:grid-cols-3 gap-4">

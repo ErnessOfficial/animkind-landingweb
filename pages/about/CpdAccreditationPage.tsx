@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { BrandIcon, IconBadge } from '../../components/BrandIcon';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
 
 const CpdAccreditationPage: React.FC = () => {
     const { lang } = useLanguage();
@@ -150,6 +151,8 @@ const CpdAccreditationPage: React.FC = () => {
                     </div>
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             <style>{`
         @keyframes floatCpd { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }

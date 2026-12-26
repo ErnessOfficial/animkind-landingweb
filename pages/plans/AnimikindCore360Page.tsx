@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { BrandIcon, IconBadge } from '../../components/BrandIcon';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
+import IndicativePricingNotice from '../../components/IndicativePricingNotice';
 
 const AnimikindCore360Page: React.FC = () => {
     const { lang } = useLanguage();
@@ -65,8 +67,12 @@ const AnimikindCore360Page: React.FC = () => {
                         <span className="text-3xl font-extrabold text-[#0dc383]">£2,950</span>
                         <span className="text-white/60 text-sm">/yr</span>
                     </div>
+
+                    <IndicativePricingNotice variant="dark" />
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             {/* ══ INTRO — The Silent Crisis ══ */}
             <section className="py-16 bg-white">
@@ -318,7 +324,9 @@ const AnimikindCore360Page: React.FC = () => {
                                     ))}
                                 </div>
 
-                                <p className="mt-5 text-[#1d4c73]/45 text-xs text-center">
+                                <IndicativePricingNotice variant="light" className="mt-5" />
+
+                                <p className="mt-4 text-[#1d4c73]/45 text-xs text-center">
                                     {es ? 'Todos los precios en GBP. IVA no incluido. Licencias anuales por institución.' : 'All prices in GBP. VAT not included. Annual licences per institution.'}
                                 </p>
                             </div>
@@ -367,7 +375,7 @@ const AnimikindCore360Page: React.FC = () => {
                             <div className="flex flex-col sm:flex-row gap-4">
                                 <Link to="/demo/" className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white font-bold text-base hover:shadow-2xl hover:shadow-[#0dc383]/40 transition-all hover:-translate-y-0.5">
                                     <BrandIcon name="Calendar" color="white" size={18} weight="bold" />
-                                    {es ? 'Reservar Demo Gratuita' : 'Book a Free Demo'}
+                                    {es ? 'Saber Más' : 'Learn More'}
                                 </Link>
                                 <Link to="/contact/" className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all shadow-md hover:-translate-y-0.5">
                                     <BrandIcon name="Envelope" color="green" size={18} weight="bold" />

@@ -2,6 +2,7 @@ import React, { useEffect, useMemo } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { BrandIcon } from '../components/BrandIcon';
 import { useLanguage } from '../contexts/LanguageContext';
+import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
 
 const DemoConfirmationPage: React.FC = () => {
     const { lang } = useLanguage();
@@ -86,6 +87,8 @@ const DemoConfirmationPage: React.FC = () => {
                     </p>
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             <section className="py-16 bg-[#f4f7fb]">
                 <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-16">

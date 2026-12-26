@@ -316,12 +316,12 @@ const Header: React.FC = () => {
                             )}
                         </div>
 
-                        {/* Book a Demo */}
+                        {/* Learn More */}
                         <Link
                             to="/demo/"
                             className="bg-[#2d3e50] text-white px-5 py-2 font-bold text-xs uppercase tracking-wider rounded-lg hover:bg-[#1e2c29] transition-all shadow-md hover:shadow-lg"
                         >
-                            {lang === 'en' ? 'Book a Demo' : 'Reservar Demo'}
+                            {lang === 'en' ? 'Learn More' : 'Saber Más'}
                         </Link>
 
                         {/* Language Toggle */}
@@ -450,7 +450,7 @@ const Header: React.FC = () => {
                             to="/demo/"
                             className="block w-full text-center mt-4 px-5 py-4 rounded-xl bg-[#0dc383] text-white font-bold shadow-lg active:scale-95 transition-transform"
                         >
-                            {lang === 'en' ? 'Book a Demo' : 'Reservar Demo'}
+                            {lang === 'en' ? 'Learn More' : 'Saber Más'}
                         </Link>
                     </div>
                 </div>

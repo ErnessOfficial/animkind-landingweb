@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { BrandIcon, IconBadge } from '../../components/BrandIcon';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
+import IndicativePricingNotice from '../../components/IndicativePricingNotice';
 
 const AnimikdemiCpdPage: React.FC = () => {
     const { lang } = useLanguage();
@@ -65,8 +67,12 @@ const AnimikdemiCpdPage: React.FC = () => {
                         <span className="text-3xl font-extrabold text-[#eec843]">£695</span>
                         <span className="text-white/60 text-sm">/yr</span>
                     </div>
+
+                    <IndicativePricingNotice variant="dark" />
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             {/* ══ INTRO ══ */}
             <section className="py-14 bg-white">
@@ -201,7 +207,7 @@ const AnimikdemiCpdPage: React.FC = () => {
                                 </div>
 
                                 {/* Price */}
-                                <div className="bg-[#f4f7fb] rounded-2xl p-5 mb-6 flex items-end justify-between">
+                                <div className="bg-[#f4f7fb] rounded-2xl p-5 mb-4 flex items-end justify-between">
                                     <div>
                                         <p className="text-[#1d4c73]/50 text-xs font-semibold mb-1">{es ? 'Precio anual' : 'Annual price'}</p>
                                         <div className="flex items-end gap-1">
@@ -213,6 +219,8 @@ const AnimikdemiCpdPage: React.FC = () => {
                                         {es ? 'Licencia de Sitio' : 'Site Licence'}
                                     </span>
                                 </div>
+
+                                <IndicativePricingNotice variant="light" className="mb-6" />
 
                                 {/* Included */}
                                 <p className="text-[#1d4c73]/50 text-xs font-bold tracking-widest uppercase mb-3">{es ? 'Incluye' : 'Includes'}</p>
@@ -246,7 +254,7 @@ const AnimikdemiCpdPage: React.FC = () => {
                                     </Link>
                                     <Link to="/demo/" className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all shadow-md hover:-translate-y-0.5">
                                         <BrandIcon name="Calendar" color="green" size={17} weight="bold" />
-                                        {es ? 'Reservar Demo' : 'Book a Demo'}
+                                        {es ? 'Saber Más' : 'Learn More'}
                                     </Link>
                                 </div>
                                 <p className="text-[#1d4c73]/35 text-xs text-center mt-4">

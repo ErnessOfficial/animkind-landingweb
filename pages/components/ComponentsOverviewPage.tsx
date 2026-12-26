@@ -5,6 +5,7 @@ import { useLanguage } from '../../contexts/LanguageContext';
 import { content } from '../../content';
 import { BrandIcon } from '../../components/BrandIcon';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
 
 const ComponentsOverviewPage: React.FC = () => {
     const { lang } = useLanguage();
@@ -67,6 +68,8 @@ const ComponentsOverviewPage: React.FC = () => {
                     </div>
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             {/* ══ UNIFIED.PNG — below banner ══ */}
             <section className="py-10 bg-white">
@@ -183,7 +186,7 @@ const ComponentsOverviewPage: React.FC = () => {
                             className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#0dc383] text-white font-bold hover:shadow-xl hover:shadow-[#0dc383]/30 transition-all hover:-translate-y-0.5"
                         >
                             <BrandIcon name="Calendar" color="white" size={18} weight="bold" />
-                            {lang === 'en' ? 'Book a Free Demo' : 'Reservar Demo Gratuita'}
+                            {lang === 'en' ? 'Learn More' : 'Saber Más'}
                         </Link>
                         <Link
                             to="/ecosystem/"

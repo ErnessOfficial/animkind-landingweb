@@ -5,6 +5,7 @@ import { useLanguage } from '../contexts/LanguageContext';
 import { content } from '../content';
 import { BrandIcon } from '../components/BrandIcon';
 import { cloudinaryMedia } from '../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
 
 const HomePage: React.FC = () => {
     const { lang } = useLanguage();
@@ -35,6 +36,9 @@ const HomePage: React.FC = () => {
                     />
                     <div className="absolute inset-0 bg-gradient-to-b from-black/5 via-transparent to-black/20" />
                 </div>
+
+                {/* Working prototype notice */}
+                <PrototypeNoticeBanner />
 
                 {/* Hero content block */}
                 <div className="w-full bg-[#f1f4f4] py-10 px-4 sm:px-6 lg:px-8 text-center shadow-inner relative z-10">

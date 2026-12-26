@@ -3,6 +3,7 @@ import { ArrowRight } from 'lucide-react';
 import { BrandIcon, IconName } from '../../components/BrandIcon';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
 
 const RESOURCES_URL = 'https://animikind-resources.vercel.app';
 
@@ -153,6 +154,8 @@ const SupportToolsPage: React.FC = () => {
                     </p>
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             <section className="py-14 bg-white border-b border-[#e5eaf0]">
                 <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">

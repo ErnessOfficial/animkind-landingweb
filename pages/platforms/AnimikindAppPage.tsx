@@ -4,6 +4,7 @@ import { useLanguage } from '../../contexts/LanguageContext';
 import { content } from '../../content';
 import { BrandIcon, IconBadge } from '../../components/BrandIcon';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
 
 const AnimikindAppPage: React.FC = () => {
     const { lang } = useLanguage();
@@ -76,7 +77,7 @@ const AnimikindAppPage: React.FC = () => {
                         <div className="flex flex-wrap gap-4 pt-2">
                             <Link to="/demo/" className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white font-bold hover:shadow-2xl hover:shadow-[#0dc383]/40 transition-all hover:-translate-y-0.5">
                                 <BrandIcon name="Calendar" color="white" size={16} weight="bold" />
-                                {es ? 'Reservar Demo' : 'Book a Demo'}
+                                {es ? 'Saber Más' : 'Learn More'}
                             </Link>
                             <Link to="/ecosystem/unified-safeguarding/" className="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-white/10 border border-white/30 text-white font-bold hover:bg-white/20 transition-all hover:-translate-y-0.5">
                                 <BrandIcon name="Network" color="green" size={16} weight="bold" />
@@ -99,6 +100,8 @@ const AnimikindAppPage: React.FC = () => {
                     )}
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             <style>{`
                 @keyframes fadeSlideUp {
@@ -459,7 +462,7 @@ const AnimikindAppPage: React.FC = () => {
                             <div className="flex flex-col sm:flex-row gap-4 justify-center">
                                 <Link to="/demo/" className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white font-bold text-base hover:shadow-2xl hover:shadow-[#0dc383]/40 transition-all transform hover:-translate-y-1">
                                     <BrandIcon name="Calendar" color="white" size={18} weight="bold" />
-                                    {es ? 'Reservar Demo Gratuita' : 'Book a Free Demo'}
+                                    {es ? 'Saber Más' : 'Learn More'}
                                 </Link>
                                 <Link to="/ecosystem/structure/" className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all transform hover:-translate-y-1 shadow-md">
                                     <BrandIcon name="Network" color="green" size={18} weight="bold" />

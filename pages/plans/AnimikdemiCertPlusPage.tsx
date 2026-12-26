@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '../../contexts/LanguageContext';
 import { BrandIcon, IconBadge } from '../../components/BrandIcon';
 import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
+import IndicativePricingNotice from '../../components/IndicativePricingNotice';
 
 const AnimikdemiCertPlusPage: React.FC = () => {
     const { lang } = useLanguage();
@@ -76,8 +78,12 @@ const AnimikdemiCertPlusPage: React.FC = () => {
                         <span className="text-3xl font-extrabold text-[#0dc383]">£1,450</span>
                         <span className="text-white/60 text-sm">/yr</span>
                     </div>
+
+                    <IndicativePricingNotice variant="dark" />
                 </div>
             </section>
+
+            <PrototypeNoticeBanner />
 
             {/* ══ INTRO ══ */}
             <section className="py-14 bg-white">
@@ -268,6 +274,8 @@ const AnimikdemiCertPlusPage: React.FC = () => {
                             </div>
                         </div>
 
+                        <IndicativePricingNotice variant="light" className="mb-8" />
+
                         <div className="mb-8 mx-auto w-full max-w-[220px] sm:max-w-[260px] rounded-[1.25rem] overflow-hidden border border-[#e5eaf0] shadow-lg">
                             <img
                                 src={cloudinaryMedia.pricing.certificationHeroSupportImage}
@@ -313,7 +321,7 @@ const AnimikdemiCertPlusPage: React.FC = () => {
                             </Link>
                             <Link to="/demo/" className="flex-1 inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all shadow-md hover:-translate-y-0.5">
                                 <BrandIcon name="Calendar" color="green" size={17} weight="bold" />
-                                {es ? 'Reservar Demo' : 'Book a Demo'}
+                                {es ? 'Saber Más' : 'Learn More'}
                             </Link>
                         </div>
                         <p className="text-[#1d4c73]/35 text-xs text-center mt-4">

@@ -4,6 +4,8 @@ import { useLanguage } from '../contexts/LanguageContext';
 import { content } from '../content';
 import PricingTable from '../components/PricingTable';
 import { cloudinaryMedia } from '../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
+import IndicativePricingNotice from '../components/IndicativePricingNotice';
 
 const PlansPage: React.FC = () => {
     const { lang } = useLanguage();
@@ -29,6 +31,8 @@ const PlansPage: React.FC = () => {
                 </div>
             </section>
 
+            <PrototypeNoticeBanner />
+
             {/* Comparison Table */}
             <section className="py-20 bg-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -51,9 +55,10 @@ const PlansPage: React.FC = () => {
             {/* Pricing Images */}
             <section className="py-16 bg-[#f1f4f4]">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-                    <h2 className="text-2xl md:text-3xl font-bold text-[#1e2c29] text-center mb-12">
+                    <h2 className="text-2xl md:text-3xl font-bold text-[#1e2c29] text-center mb-6">
                         {lang === 'en' ? 'Detailed Pricing' : 'Precios Detallados'}
                     </h2>
+                    <IndicativePricingNotice variant="light" className="mb-8" />
                     {[
                         cloudinaryMedia.pricing.core360Primary,
                         cloudinaryMedia.pricing.core360Secondary,

@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { BrandIcon } from '../components/BrandIcon';
 import { useLanguage } from '../contexts/LanguageContext';
 import { cloudinaryMedia } from '../data/cloudinaryMedia';
+import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
 
 const BOOKING_URL = 'https://calendly.com/animikind/30min';
 
@@ -82,6 +83,8 @@ const DemoPage: React.FC = () => {
                 </div>
             </section>
 
+            <PrototypeNoticeBanner />
+
             <section className="py-16 bg-[#f4f7fb]">
                 <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-16">
                     <div className="bg-white rounded-[2.2rem] border border-[#dfe6ee] shadow-2xl overflow-hidden">
@@ -93,7 +96,7 @@ const DemoPage: React.FC = () => {
                                 className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white font-bold text-base shadow-lg shadow-[#0dc383]/25 hover:shadow-xl hover:shadow-[#0dc383]/35 transition-all hover:-translate-y-0.5"
                             >
                                 <BrandIcon name="Calendar" color="white" size={18} weight="bold" />
-                                {es ? 'Book a free demo' : 'Book a free demo'}
+                                {es ? 'Saber Más' : 'Learn More'}
                             </a>
 
                             <p className="mt-8 text-[#1d4c73]/80 text-base md:text-lg leading-relaxed max-w-4xl mx-auto">
@@ -115,7 +118,7 @@ const DemoPage: React.FC = () => {
                                 className="mt-8 inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0b2340] transition-all hover:-translate-y-0.5"
                             >
                                 <BrandIcon name="Calendar" color="white" size={18} weight="bold" />
-                                {es ? 'Book a free demo' : 'Book a free demo'}
+                                {es ? 'Saber Más' : 'Learn More'}
                             </a>
                         </div>
                     </div>
