@@ -55,7 +55,6 @@
     .legal-back:hover {
       background-color: #0bb075;
     }
-    /* Scoped styles for safe embedding in www.Animikindsolutions.com */
     .ak-cookie-wrapper {
       --ak-text: #1f2937;
       --ak-muted: #4b5563;
@@ -68,6 +67,8 @@
       --ak-border-notice: #bfdbfe;
       --ak-badge-yes-bg: #ecfdf5;
       --ak-badge-yes-text: #065f46;
+      --ak-badge-opt-bg: #fef3c7;
+      --ak-badge-opt-text: #92400e;
       --ak-badge-no-bg: #f3f4f6;
       --ak-badge-no-text: #374151;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Helvetica Neue", Arial, sans-serif;
@@ -83,19 +84,14 @@
       box-shadow: 0 10px 30px rgba(11, 35, 64, 0.08);
       border: 1px solid #e5eaf0;
     }
-
-    .ak-cookie-wrapper *,
-    .ak-cookie-wrapper *::before,
-    .ak-cookie-wrapper *::after {
+    .ak-cookie-wrapper *, .ak-cookie-wrapper *::before, .ak-cookie-wrapper *::after {
       box-sizing: border-box;
     }
-
     .ak-cookie-header {
       border-bottom: 2px solid var(--ak-border);
       padding-bottom: 1.25rem;
       margin-bottom: 2rem;
     }
-
     .ak-cookie-header h1 {
       font-size: 2rem;
       font-weight: 800;
@@ -103,14 +99,12 @@
       margin: 0 0 0.5rem 0;
       letter-spacing: -0.02em;
     }
-
     .ak-cookie-updated {
       font-size: 0.95rem;
       font-weight: 600;
       color: var(--ak-muted);
       margin: 0;
     }
-
     .ak-pilot-notice {
       background-color: var(--ak-bg-notice);
       border: 1px solid var(--ak-border-notice);
@@ -120,11 +114,9 @@
       margin: 1.5rem 0 2rem 0;
       font-size: 0.95rem;
     }
-
     .ak-pilot-notice strong {
       color: var(--ak-heading);
     }
-
     .ak-cookie-wrapper h2 {
       font-size: 1.35rem;
       font-weight: 700;
@@ -134,42 +126,34 @@
       border-top: 1px solid var(--ak-border);
       scroll-margin-top: 1.5rem;
     }
-
     .ak-cookie-wrapper h2.ak-no-border {
       border-top: none;
       margin-top: 1.5rem;
     }
-
     .ak-cookie-wrapper h3 {
       font-size: 1.08rem;
       font-weight: 700;
       color: var(--ak-heading);
       margin: 1.5rem 0 0.5rem 0;
     }
-
     .ak-cookie-wrapper p {
       margin: 0 0 1rem 0;
     }
-
     .ak-cookie-wrapper ul {
       margin: 0.5rem 0 1.25rem 0;
       padding-left: 1.5rem;
     }
-
     .ak-cookie-wrapper li {
       margin-bottom: 0.5rem;
     }
-
     .ak-cookie-wrapper a {
       color: var(--ak-accent);
       text-decoration: none;
     }
-
     .ak-cookie-wrapper a:hover {
       color: var(--ak-accent-hover);
       text-decoration: underline;
     }
-
     .ak-toc {
       background-color: var(--ak-bg-soft);
       border: 1px solid var(--ak-border);
@@ -177,27 +161,23 @@
       padding: 1.25rem 1.5rem;
       margin: 2rem 0;
     }
-
     .ak-toc h2 {
       margin: 0 0 0.75rem 0;
       padding: 0;
       border: none;
       font-size: 1.15rem;
     }
-
     .ak-toc ol {
       margin: 0;
       padding-left: 1.35rem;
       columns: 2;
       column-gap: 2rem;
     }
-
     .ak-toc li {
       margin-bottom: 0.4rem;
       font-size: 0.95rem;
       break-inside: avoid;
     }
-
     .ak-table-wrap {
       width: 100%;
       overflow-x: auto;
@@ -205,31 +185,25 @@
       border: 1px solid var(--ak-border);
       border-radius: 8px;
     }
-
     .ak-cookie-table {
       width: 100%;
       border-collapse: collapse;
       font-size: 0.94rem;
       text-align: left;
     }
-
-    .ak-cookie-table th,
-    .ak-cookie-table td {
+    .ak-cookie-table th, .ak-cookie-table td {
       padding: 0.85rem 1rem;
       border-bottom: 1px solid var(--ak-border);
       vertical-align: top;
     }
-
     .ak-cookie-table thead th {
       background-color: var(--ak-bg-soft);
       color: var(--ak-heading);
       font-weight: 700;
     }
-
     .ak-cookie-table tbody tr:last-child td {
       border-bottom: none;
     }
-
     .ak-badge {
       display: inline-block;
       padding: 0.2rem 0.6rem;
@@ -238,17 +212,18 @@
       font-weight: 600;
       white-space: nowrap;
     }
-
     .ak-badge-essential {
       background-color: var(--ak-badge-yes-bg);
       color: var(--ak-badge-yes-text);
     }
-
+    .ak-badge-optional {
+      background-color: var(--ak-badge-opt-bg);
+      color: var(--ak-badge-opt-text);
+    }
     .ak-badge-unused {
       background-color: var(--ak-badge-no-bg);
       color: var(--ak-badge-no-text);
     }
-
     .ak-contact-card {
       background-color: var(--ak-bg-soft);
       border: 1px solid var(--ak-border);
@@ -256,11 +231,9 @@
       padding: 1.25rem 1.5rem;
       margin-top: 1rem;
     }
-
     .ak-contact-card p {
       margin: 0.25rem 0;
     }
-
     @media (max-width: 640px) {
       .ak-cookie-wrapper {
         margin: 1rem 0.75rem 2.5rem;
@@ -274,22 +247,10 @@
         columns: 1;
       }
     }
-
     @media print {
-      .legal-topbar {
-        display: none;
-      }
-      .ak-cookie-wrapper {
-        max-width: 100%;
-        margin: 0;
-        padding: 0;
-        border: none;
-        box-shadow: none;
-      }
-      .ak-cookie-wrapper a {
-        color: #111827;
-        text-decoration: none;
-      }
+      .legal-topbar { display: none; }
+      .ak-cookie-wrapper { max-width: 100%; margin: 0; padding: 0; border: none; box-shadow: none; }
+      .ak-cookie-wrapper a { color: #111827; text-decoration: none; }
     }
   </style>
 </head>
@@ -311,24 +272,24 @@
     </header>
 
     <div class="ak-pilot-notice">
-      <strong>UK Informational Pilot Notice:</strong> This website (<strong>www.Animikindsolutions.com</strong>) is operated by <strong>Animikind Limited</strong> exclusively within the United Kingdom as an informational website for a pilot project. We do <strong>not</strong> use analytics, advertising, profiling, or tracking cookies, and we do not collect or exchange personal data from visitors.
+      <strong>UK Pilot Preparation Notice:</strong> This website (<strong>animikindsolutions.com</strong>) is operated by <strong>Animikind Limited</strong> in the United Kingdom to present the AnimiKind platform while preparing for pilot validation. Strictly necessary storage operates by default so the website works reliably. Optional analytics tools (Google Analytics 4, Google Tag Manager, and Metricool) are <strong>disabled by default</strong> and are activated only if you explicitly opt in via our Cookie Consent Banner.
     </div>
 
     <section aria-labelledby="intro-heading">
       <h2 id="intro-heading" class="ak-no-border">ABOUT THIS COOKIE POLICY</h2>
-      <p>This Cookie Policy explains how <strong>Animikind Limited</strong> ("Company," "we," "us," and "our") handles cookies and similar technologies when you visit our website at <a href="https://www.Animikindsolutions.com" target="_blank" rel="noopener noreferrer">www.Animikindsolutions.com</a> (the "Site"). It explains what these technologies are, our approach to them on this informational pilot website, and your rights under United Kingdom law.</p>
-      <p>This policy has been prepared in accordance with the <strong>Privacy and Electronic Communications Regulations (PECR)</strong> and the <strong>UK General Data Protection Regulation (UK GDPR)</strong>, as overseen by the Information Commissioner's Office (ICO).</p>
+      <p>This Cookie Policy explains how <strong>Animikind Limited</strong> (Companies House England and Wales No. 16947887) ("Company," "we," "us," and "our") uses cookies and similar browser storage technologies when you visit <a href="https://animikindsolutions.com" target="_blank" rel="noopener noreferrer">https://animikindsolutions.com</a> (the "Site").</p>
+      <p>This policy has been prepared in accordance with the <strong>Privacy and Electronic Communications Regulations (PECR)</strong> and the <strong>UK General Data Protection Regulation (UK GDPR)</strong>, as overseen by the Information Commissioner's Office (ICO). For information on how we process enquiry data submitted through our Contact Form, please see our <a href="/Legal/privacy-policy.html">Privacy Policy</a>.</p>
     </section>
 
     <nav class="ak-toc" aria-label="Table of Contents">
       <h2>TABLE OF CONTENTS</h2>
       <ol>
-        <li><a href="#cookie-1">WHAT ARE COOKIES?</a></li>
+        <li><a href="#cookie-1">WHAT ARE COOKIES AND LOCAL STORAGE?</a></li>
         <li><a href="#cookie-2">HOW WE USE COOKIES</a></li>
         <li><a href="#cookie-3">CATEGORIES OF COOKIES</a></li>
-        <li><a href="#cookie-4">NO PERSONAL DATA COLLECTION OR TRACKING</a></li>
-        <li><a href="#cookie-5">THIRD-PARTY COOKIES AND EXTERNAL LINKS</a></li>
-        <li><a href="#cookie-6">HOW YOU CAN CONTROL COOKIES</a></li>
+        <li><a href="#cookie-4">OPTIONAL ANALYTICS SERVICES</a></li>
+        <li><a href="#cookie-5">THIRD-PARTY LINKS</a></li>
+        <li><a href="#cookie-6">HOW TO MANAGE OR WITHDRAW CONSENT</a></li>
         <li><a href="#cookie-7">LEGAL BASIS UNDER UK LAW</a></li>
         <li><a href="#cookie-8">CHANGES TO THIS COOKIE POLICY</a></li>
         <li><a href="#cookie-9">CONTACT US</a></li>
@@ -336,29 +297,29 @@
     </nav>
 
     <section id="cookie-1">
-      <h2>1. WHAT ARE COOKIES?</h2>
-      <p>Cookies are small text files placed on your computer, tablet, or mobile device when you visit a website. They are widely used by website owners to make websites work securely and efficiently, remember user preferences, or provide reporting information.</p>
-      <p>Cookies set by the website owner are called "first-party cookies." Cookies set by parties other than the website owner are called "third-party cookies." Similar technologies, such as web beacons, tracking pixels, and local storage, can perform comparable functions.</p>
+      <h2>1. WHAT ARE COOKIES AND LOCAL STORAGE?</h2>
+      <p>Cookies are small text files placed on your computer, tablet, or mobile device when you visit a website. Similar browser technologies, such as <code>localStorage</code> and analytics pixels, can store preferences or measure aggregated page visits.</p>
+      <p>Cookies set by our website are called "first-party cookies," while those set by external analytics providers (only when enabled with your consent) are called "third-party cookies."</p>
     </section>
 
     <section id="cookie-2">
       <h2>2. HOW WE USE COOKIES</h2>
-      <p><strong>www.Animikindsolutions.com</strong> is a strictly informational website created to present a United Kingdom pilot project. We intentionally design and operate the Site to minimize any technical footprint on your device:</p>
+      <p>We apply a privacy-by-default approach on this Site:</p>
       <ul>
-        <li>We do <strong>not</strong> deploy non-essential cookies, tracking pixels, advertising tags, or behavioural analytics tools.</li>
-        <li>We do <strong>not</strong> offer user accounts, logins, shopping carts, or data-collection forms that require persistent identification cookies.</li>
-        <li>The only cookies or technical storage mechanisms that may ever operate on the Site are <strong>strictly necessary (essential) technical cookies</strong> automatically generated by our web hosting, content delivery, or security infrastructure solely to transmit the webpage securely, maintain load balancing, and protect the Site against malicious traffic.</li>
+        <li><strong>Strictly necessary storage (always active):</strong> Essential technical cookies from our web hosting/CDN infrastructure plus browser <code>localStorage</code> to remember your language preference (English/Spanish) and your cookie consent choice (<code>animikind_cookie_consent_v1</code>).</li>
+        <li><strong>Optional analytics (opt-in only):</strong> Google Analytics 4, Google Tag Manager, and Metricool are <strong>blocked by default</strong> and are loaded only if you click "Accept all" or enable "Optional analytics" in our Cookie Consent Banner.</li>
+        <li><strong>No advertising or profiling cookies:</strong> We do not run third-party ad networks, behavioural retargeting, or cross-site advertising trackers.</li>
       </ul>
     </section>
 
     <section id="cookie-3">
       <h2>3. CATEGORIES OF COOKIES</h2>
-      <p>The table below summarizes the standard cookie categories and confirms how each applies to <strong>www.Animikindsolutions.com</strong>:</p>
+      <p>The table below summarises each category of cookie or browser storage on <strong>animikindsolutions.com</strong>:</p>
       <div class="ak-table-wrap">
         <table class="ak-cookie-table">
           <thead>
             <tr>
-              <th>Cookie Category</th>
+              <th>Category</th>
               <th>Status on This Site</th>
               <th>Purpose &amp; Details</th>
             </tr>
@@ -366,23 +327,23 @@
           <tbody>
             <tr>
               <td><strong>Strictly Necessary (Essential)</strong></td>
-              <td><span class="ak-badge ak-badge-essential">Technical Only (If Applicable)</span></td>
-              <td>Used strictly by hosting or security infrastructure to deliver pages reliably over HTTPS, balance server traffic, and prevent security threats. These do not store personally identifiable information and are exempt from prior consent under UK PECR.</td>
+              <td><span class="ak-badge ak-badge-essential">Always Active</span></td>
+              <td>Used for secure page delivery over HTTPS, remembering your selected website language, and storing your cookie consent choice (<code>animikind_cookie_consent_v1</code>). Exempt from prior consent under UK PECR Regulation 6.</td>
             </tr>
             <tr>
               <td><strong>Performance &amp; Analytics</strong></td>
-              <td><span class="ak-badge ak-badge-unused">Not Used</span></td>
-              <td>We do not use Google Analytics, Meta Pixel, or any other visitor-tracking or performance analytics cookies.</td>
+              <td><span class="ak-badge ak-badge-optional">Opt-In Only (Off by Default)</span></td>
+              <td>Google Analytics 4 (<code>G-GZYXQ7E212</code>), Google Tag Manager (<code>GTM-KV69V3QS</code>), and Metricool analytics pixel. Used only if you explicitly consent, to measure aggregated traffic and understand which pages are most helpful.</td>
             </tr>
             <tr>
-              <td><strong>Functionality &amp; Preferences</strong></td>
+              <td><strong>User Accounts &amp; Login Sessions</strong></td>
               <td><span class="ak-badge ak-badge-unused">Not Used</span></td>
-              <td>We do not store user profiles, login sessions, or personalized preference cookies.</td>
+              <td>This informational website does not offer user accounts, logins, or student portals.</td>
             </tr>
             <tr>
-              <td><strong>Targeting, Advertising &amp; Social Media</strong></td>
+              <td><strong>Targeting &amp; Advertising</strong></td>
               <td><span class="ak-badge ak-badge-unused">Not Used</span></td>
-              <td>We do not display third-party advertisements, retarget visitors, or embed social media tracking widgets.</td>
+              <td>We do not display third-party advertisements or run advertising retargeting pixels.</td>
             </tr>
           </tbody>
         </table>
@@ -390,52 +351,59 @@
     </section>
 
     <section id="cookie-4">
-      <h2>4. NO PERSONAL DATA COLLECTION OR TRACKING</h2>
-      <p>Because this Site operates solely as an informational showcase for a UK pilot project, <strong>Animikind Limited does not collect, store, process, sell, or exchange personal data</strong> through cookies or similar tracking technologies on the Site. If you choose to contact us directly by email, any information you provide is sent voluntarily outside the Site's cookie mechanisms.</p>
+      <h2>4. OPTIONAL ANALYTICS SERVICES</h2>
+      <p>If you choose to opt in to optional analytics cookies via our Cookie Consent Banner, the following services may set cookies or collect aggregated usage statistics:</p>
+      <ul>
+        <li><strong>Google Analytics 4 &amp; Google Tag Manager:</strong> Provided by Google LLC / Google Ireland Limited to measure aggregated page views and site navigation trends (configured with IP anonymisation). See <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy &amp; Terms</a> and the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" rel="noopener noreferrer">Google Analytics Opt-out Browser Add-on</a>.</li>
+        <li><strong>Metricool:</strong> Lightweight page-visit analytics pixel (<code>tracker.metricool.com</code>) used to measure aggregated website reach.</li>
+      </ul>
+      <p>If you select <strong>Reject non-essential</strong> in the Cookie Consent Banner, none of these optional analytics scripts or pixels are loaded.</p>
     </section>
 
     <section id="cookie-5">
-      <h2>5. THIRD-PARTY COOKIES AND EXTERNAL LINKS</h2>
-      <p>We do not intentionally embed third-party tracking scripts on <strong>www.Animikindsolutions.com</strong>. However, if our Site contains links to external websites operated by third parties, please note that those external websites are governed by their own privacy and cookie policies. We have no control over, and accept no responsibility for, cookies placed by third-party websites you choose to visit.</p>
+      <h2>5. THIRD-PARTY LINKS</h2>
+      <p>Our Site may contain links to external websites operated by third parties (for example, TheKindBlog on Google Sites, social media profiles, or regulatory resources). Those external websites are governed by their own privacy and cookie policies, and we are not responsible for cookies placed by external sites you choose to visit.</p>
     </section>
 
     <section id="cookie-6">
-      <h2>6. HOW YOU CAN CONTROL COOKIES</h2>
-      <p>Even though this Site does not use non-essential cookies, you always have full control over cookies through your web browser settings. Most browsers allow you to view, block, or delete cookies, or to set preferences for specific websites. Please note that blocking strictly necessary technical cookies in your browser may occasionally affect basic page display or security features.</p>
-      <p>You can manage cookie settings through the help pages of the most common browsers:</p>
+      <h2>6. HOW TO MANAGE OR WITHDRAW CONSENT</h2>
+      <p>You can control your cookie preferences at any time in two ways:</p>
       <ul>
-        <li><strong>Google Chrome:</strong> Settings &rarr; Privacy and security &rarr; Cookies and other site data</li>
-        <li><strong>Apple Safari:</strong> Settings / Preferences &rarr; Privacy &rarr; Manage Website Data</li>
-        <li><strong>Mozilla Firefox:</strong> Settings &rarr; Privacy &amp; Security &rarr; Cookies and Site Data</li>
-        <li><strong>Microsoft Edge:</strong> Settings &rarr; Cookies and site permissions &rarr; Manage and delete cookies</li>
+        <li><strong>On this website:</strong> Click <strong>Cookie Settings</strong> in the footer of any page to reopen our preference panel and update or withdraw your consent for optional analytics cookies.</li>
+        <li><strong>In your web browser:</strong> Most browsers allow you to view, block, or delete cookies and site data:
+          <ul>
+            <li><strong>Google Chrome:</strong> Settings &rarr; Privacy and security &rarr; Cookies and other site data</li>
+            <li><strong>Apple Safari:</strong> Settings / Preferences &rarr; Privacy &rarr; Manage Website Data</li>
+            <li><strong>Mozilla Firefox:</strong> Settings &rarr; Privacy &amp; Security &rarr; Cookies and Site Data</li>
+            <li><strong>Microsoft Edge:</strong> Settings &rarr; Cookies and site permissions &rarr; Manage and delete cookies</li>
+          </ul>
+        </li>
       </ul>
-      <p>For independent guidance on cookies and your privacy rights in the United Kingdom, you may visit the Information Commissioner's Office (ICO) website at <a href="https://ico.org.uk/for-the-public/online/cookies/" target="_blank" rel="noopener noreferrer">ico.org.uk/for-the-public/online/cookies/</a>.</p>
+      <p>For independent UK guidance on cookies, visit the Information Commissioner's Office (ICO) at <a href="https://ico.org.uk/for-the-public/online/cookies/" target="_blank" rel="noopener noreferrer">ico.org.uk/for-the-public/online/cookies/</a>.</p>
     </section>
 
     <section id="cookie-7">
       <h2>7. LEGAL BASIS UNDER UK LAW</h2>
-      <p>Under Regulation 6 of the UK <strong>Privacy and Electronic Communications Regulations (PECR)</strong>, prior user consent is required before setting non-essential cookies (such as analytics or advertising cookies), whereas cookies that are strictly necessary for the provision of an information society service explicitly requested by the user are exempt from consent.</p>
-      <p>Because <strong>www.Animikindsolutions.com</strong> does not set non-essential cookies and does not collect or exchange personal data, no intrusive consent banner for tracking cookies is required during this informational pilot phase. Should we ever introduce optional or non-essential cookies in a future phase of the project, we will update this Cookie Policy and implement a clear, UK-compliant consent mechanism before any such cookies are activated.</p>
+      <p>Under Regulation 6 of the UK <strong>Privacy and Electronic Communications Regulations (PECR)</strong>, strictly necessary cookies/storage required to provide the service requested by the user do not require prior consent, whereas non-essential analytics cookies require clear, informed, opt-in consent before activation. Our Cookie Consent Banner enforces this opt-in requirement so optional analytics remain off until you actively choose to accept them.</p>
     </section>
 
     <section id="cookie-8">
       <h2>8. CHANGES TO THIS COOKIE POLICY</h2>
-      <p>We may update this Cookie Policy from time to time to reflect changes in our website functionality, pilot project status, or applicable UK legal and regulatory requirements. Any changes will be posted on this page with an updated "Last updated" date at the top of the document. We encourage you to review this page periodically to stay informed.</p>
+      <p>We may update this Cookie Policy from time to time to reflect changes in our website, pilot validation stage, or legal requirements. Any changes will be posted on this page with an updated "Last updated" date at the top.</p>
     </section>
 
     <section id="cookie-9">
       <h2>9. CONTACT US</h2>
-      <p>If you have any questions about this Cookie Policy or how <strong>www.Animikindsolutions.com</strong> operates, please contact us at:</p>
+      <p>If you have any questions about this Cookie Policy, please contact us at:</p>
       <div class="ak-contact-card">
-        <p><strong>Animikind Limited</strong></p>
+        <p><strong>Animikind Limited</strong> (Companies House No. 16947887)</p>
         <p>1 Rex Parade, Snakes Lane East</p>
         <p>Woodford Green, Essex, IG8 7HU</p>
         <p>United Kingdom</p>
         <p>Email: <a href="mailto:info@animikindsolutions.com">info@animikindsolutions.com</a></p>
-        <p>Website: <a href="https://www.Animikindsolutions.com" target="_blank" rel="noopener noreferrer">www.Animikindsolutions.com</a></p>
+        <p>Website: <a href="https://animikindsolutions.com" target="_blank" rel="noopener noreferrer">https://animikindsolutions.com</a></p>
       </div>
     </section>
   </article>
 </body>
 </html>
-

@@ -14,7 +14,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
     pricingModal: {
       title: "✨ Pricing – Choose the Plan That Fits Your School’s Safeguarding Journey",
       description: "AnImiKind offers flexible, transparent and value-based pricing for families, schools and Multi-Academy Trusts. Whether you’re starting with emotional literacy or ready for full ecosystem adoption, we have a plan designed for your needs.",
-      ctaText: "Do you have any questions? Book a free, no-obligation demo with one of our advisors and get all your questions answered.",
+      ctaText: "Do you have any questions about our indicative pilot model or ecosystem? Learn more or reach out to our team for pilot, partnership, and collaboration enquiries.",
       ctaButton: "Learn More"
     },
     hero: {
@@ -145,9 +145,9 @@ export const content: Record<'en' | 'es', LanguageContent> = {
       ],
     },
     demoSection: {
-      title: "Learn More - Free Demo",
+      title: "Explore the AnImiKind Ecosystem",
       buttonText: "Learn More",
-      description: "Book a personalised walkthrough of the AnImiKind ecosystem—the proactive safeguarding solution powered by ethical AI. In this screen-sharing session, we will explore how our platform helps schools identify early signs of emotional distress and bullying, ensuring robust support for your students while reducing administrative workload.\n\nDuring this demo, you will see:\n\nLive Platform Tour: A real-time look at the School Panel dashboard to visualise how risk alerts and emotional insights are presented to your team.\n\nAnImiKind Academy Preview: A walkthrough of our digital training hub, including CPD-aligned resources for staff and gamified emotional literacy courses for students.\n\nWorkflow Demonstration: How the student app securely connects with your safeguarding system to bridge communication gaps.\n\nQ&A: A dedicated space to discuss integration, data privacy (GDPR), and alignment with KCSIE requirements."
+      description: "Explore how the AnImiKind ecosystem—the proactive safeguarding solution powered by ethical AI—is being prepared for pilot validation to help schools identify early signs of emotional distress and bullying, ensuring robust support for students while reducing administrative workload.\n\nKey ecosystem pillars:\n\nSchool Panel Overview: Visualise how risk alerts and emotional insights are presented to safeguarding teams.\n\nAnImiKind Academy Preview: Explore our digital training hub, including CPD-aligned resources for staff and gamified emotional literacy courses for students.\n\nEcosystem Workflow: How the student app securely connects with the school safeguarding system to bridge communication gaps.\n\nCompliance & Privacy: Designed around UK GDPR, data minimisation, and alignment with KCSIE requirements."
     },
     footer: {
       description: "AnImiKind – The Ecosystem with a Kind Intelligence and a Trusted Technology. Children and Adolescents Emotional Wellbeing, Bullying and cyberbullying in schools environments.",
@@ -206,7 +206,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
     pricingModal: {
       title: "✨ Precios – Elige el Plan que se Adapte a tu Viaje de Protección Escolar",
       description: "AnImiKind ofrece precios flexibles, transparentes y basados en el valor para familias, escuelas y Multi-Academy Trusts. Ya sea que estés comenzando con la alfabetización emocional o listo para la adopción completa del ecosistema, tenemos un plan diseñado para tus necesidades.",
-      ctaText: "¿Tienes alguna pregunta? Reserva una demostración gratuita y sin compromiso con uno de nuestros asesores y obtén respuesta a todas tus dudas.",
+      ctaText: "¿Tienes alguna pregunta sobre nuestro modelo piloto indicativo o el ecosistema? Conoce más o ponte en contacto con nuestro equipo para consultas sobre piloto, alianzas y colaboración.",
       ctaButton: "Saber Más"
     },
     hero: {
@@ -337,9 +337,9 @@ export const content: Record<'en' | 'es', LanguageContent> = {
       ],
     },
     demoSection: {
-      title: "Más Información - Demo Gratuita",
+      title: "Explora el Ecosistema AnImiKind",
       buttonText: "Saber Más",
-      description: "Reserve un recorrido personalizado por el ecosistema AnImiKind, la solución de protección proactiva impulsada por IA ética. En esta sesión compartida, exploraremos cómo nuestra plataforma ayuda a las escuelas a identificar signos tempranos de angustia emocional y acoso, asegurando un apoyo sólido para sus estudiantes mientras reduce la carga administrativa.\n\nDurante esta demo, verá:\n\nRecorrido de la Plataforma en Vivo: Una mirada en tiempo real al panel escolar para visualizar cómo se presentan las alertas de riesgo y los insights emocionales a su equipo.\n\nVista Previa de AnImiKind Academy: Un recorrido por nuestro centro de formación digital, incluyendo recursos alineados con CPD para el personal y cursos gamificados de alfabetización emocional para estudiantes.\n\nDemostración del Flujo de Trabajo: Cómo la aplicación para estudiantes se conecta de forma segura con su sistema de protección para cerrar las brechas de comunicación.\n\nPreguntas y Respuestas: Un espacio dedicado para discutir la integración, la privacidad de datos (GDPR) y la alineación con los requisitos KCSIE."
+      description: "Explora cómo el ecosistema AnImiKind, la solución de protección proactiva impulsada por IA ética, se está preparando para su validación piloto para ayudar a las escuelas a identificar signos tempranos de malestar emocional y acoso, brindando un apoyo sólido al alumnado mientras reduce la carga administrativa.\n\nPilares del ecosistema:\n\nVisión del Panel Escolar: Visualiza cómo se presentan las alertas de riesgo y los indicadores emocionales al equipo de salvaguarda.\n\nVista Previa de AnImiKind Academy: Explora nuestro centro de formación digital, incluyendo recursos alineados con CPD para el personal y cursos gamificados de alfabetización emocional para estudiantes.\n\nFlujo del Ecosistema: Cómo la aplicación para estudiantes se conecta de forma segura con el sistema de protección escolar para cerrar las brechas de comunicación.\n\nCumplimiento y Privacidad: Diseñado bajo UK GDPR, minimización de datos y alineación con los requisitos KCSIE."
     },
     footer: {
       description: "AnImiKind – El Ecosistema con una Inteligencia Amable y una Tecnología de Confianza. Bienestar Emocional de Niños y Adolescentes, Acoso y ciberacoso en entornos escolares.",

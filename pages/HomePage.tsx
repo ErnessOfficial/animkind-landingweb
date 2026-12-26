@@ -551,8 +551,8 @@ const HomePage: React.FC = () => {
                     </h2>
                     <p className="text-[#f1f4f4]/80 text-lg mb-8 max-w-2xl mx-auto">
                         {lang === 'en'
-                            ? 'Book a free, personalised demo to see how AnImiKind can support your institution.'
-                            : 'Reserva una demo personalizada y gratuita para ver cómo AnImiKind puede apoyar a tu institución.'}
+                            ? 'Discover how the AnImiKind ecosystem is being prepared for pilot validation to support emotional wellbeing and proactive safeguarding in schools.'
+                            : 'Descubre cómo el ecosistema AnImiKind se está preparando para su validación piloto con el fin de apoyar el bienestar emocional y la salvaguarda proactiva en las escuelas.'}
                     </p>
                     <Link
                         to="/demo/"

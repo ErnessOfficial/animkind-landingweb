@@ -256,7 +256,7 @@ const SocialFocusingPage: React.FC = () => {
                     <div className="flex justify-center mb-12">
                         <div className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-white/5 border border-white/10 text-white/50 text-xs font-semibold">
                             <BrandIcon name="Info" color="green" size={16} weight="duotone" />
-                            {es ? 'Panel de demostración — datos anónimos y agregados. No se muestran datos individuales de ningún niño.' : 'Demonstration dashboard — anonymised aggregate data only. No individual child data is shown.'}
+                            {es ? 'Vista ilustrativa del panel — solo datos de muestra anónimos y agregados. No se muestran datos individuales de ningún niño.' : 'Illustrative dashboard preview — anonymised aggregate sample data only. No individual child data is shown.'}
                         </div>
                     </div>
 

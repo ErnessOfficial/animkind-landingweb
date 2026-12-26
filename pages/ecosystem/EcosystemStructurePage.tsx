@@ -301,8 +301,8 @@ const EcosystemStructurePage: React.FC = () => {
                     </h2>
                     <p className="text-white/70 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
                         {es
-                            ? 'Reserva una demo gratuita y descubre cómo las tres aplicaciones trabajan juntas para proteger a tus alumnos.'
-                            : 'Book a free demo and discover how the three applications work together to safeguard your students.'}
+                            ? 'Descubre cómo las tres aplicaciones están diseñadas para trabajar juntas para proteger a los alumnos y apoyar al personal escolar.'
+                            : 'Discover how the three applications are designed to work together to safeguard students and support school staff.'}
                     </p>
                     <div className="flex flex-col sm:flex-row gap-4 justify-center">
                         <Link

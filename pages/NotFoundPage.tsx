@@ -22,8 +22,8 @@ const NotFoundPage: React.FC = () => {
           </h1>
           <p className="text-[#1d4c73]/75 leading-relaxed max-w-xl mx-auto">
             {isSpanish
-              ? 'La URL no existe o fue movida. Puedes volver al inicio o reservar una demo.'
-              : 'The URL does not exist or has moved. You can go back home or book a demo.'}
+              ? 'La URL no existe o fue movida. Puedes volver al inicio o conocer más sobre el ecosistema AnImiKind.'
+              : 'The URL does not exist or has moved. You can go back home or learn more about the AnImiKind ecosystem.'}
           </p>
           <div className="mt-8 flex flex-col sm:flex-row justify-center gap-4">
             <Link

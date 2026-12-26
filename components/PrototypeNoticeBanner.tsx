@@ -17,13 +17,13 @@ const PrototypeNoticeBanner: React.FC = () => {
                     <span className="inline-flex items-center justify-center gap-2 px-3.5 py-1 rounded-full bg-[#0b2340] text-[#eec843] text-[11px] sm:text-xs font-extrabold tracking-widest uppercase shrink-0 shadow-sm">
                         <AlertTriangle className="w-3.5 h-3.5 text-[#eec843] shrink-0" aria-hidden="true" />
                         {es
-                            ? 'PROTOTIPO FUNCIONAL · PREPARÁNDOSE PARA PILOTO'
-                            : 'WORKING PROTOTYPE · PREPARING FOR PILOT'}
+                            ? 'PLATAFORMA LISTA PARA PILOTO · RESERVAS PÚBLICAS AÚN NO ABIERTAS'
+                            : 'PILOT-READY PLATFORM · PUBLIC BOOKING NOT YET OPEN'}
                     </span>
                     <p className="text-xs sm:text-sm font-semibold text-[#1e2c29] leading-snug">
                         {es
-                            ? 'AnimiKind todavía no está disponible comercialmente. Esta web presenta el proyecto, su enfoque y el ecosistema que actualmente se está preparando para su prueba piloto y optimización.'
-                            : 'AnimiKind is not yet commercially available. This website presents the project, its approach and the ecosystem currently being prepared for pilot testing and optimisation.'}
+                            ? 'AnimiKind ha completado la investigación, el desarrollo y las pruebas internas y ahora se prepara para su validación piloto. Todavía no está disponible comercialmente, y los datos de impacto en el mundo real se recopilarán durante la fase piloto.'
+                            : 'AnimiKind has completed research, development and internal testing and is now preparing for pilot validation. It is not yet commercially available, and real-world impact data will be gathered during the pilot phase.'}
                     </p>
                 </div>
             </div>

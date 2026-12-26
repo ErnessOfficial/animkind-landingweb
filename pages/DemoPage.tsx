@@ -17,7 +17,7 @@ const featureCards = [
         icon: 'Graduation' as const,
     },
     {
-        title: 'Workflow Demonstration',
+        title: 'Ecosystem Workflow',
         description: 'How the student app securely connects with your safeguarding system to bridge communication gaps.',
         icon: 'Network' as const,
     },
@@ -34,8 +34,8 @@ const DemoPage: React.FC = () => {
 
     useEffect(() => {
         document.title = lang === 'en'
-            ? 'Learn More - Free Demo – AnImiKind'
-            : 'Más Información - Demo Gratuita – AnImiKind';
+            ? 'Coming Soon – Commercial Launch Phase – AnImiKind'
+            : 'Próximamente – Fase Comercial – AnImiKind';
     }, [lang]);
 
     return (
@@ -58,15 +58,17 @@ const DemoPage: React.FC = () => {
                         <div className="text-center lg:text-left">
                             <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0dc383]/20 border border-[#0dc383]/40 text-[#0dc383] text-xs font-bold tracking-widest uppercase mb-6">
                                 <BrandIcon name="Calendar" color="green" size={13} weight="bold" />
-                                {es ? 'Sesión Guiada' : 'Guided Session'}
+                                {es ? 'Próximamente · Fase Comercial' : 'Coming Soon · Commercial Phase'}
                             </span>
                             <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight mb-5">
-                                {es ? 'Learn More - Free Demo' : 'Learn More - Free Demo'}
+                                {es
+                                    ? 'Disponible Próximamente — Inicio de la Fase Comercial'
+                                    : 'Available Soon — Launching with the Commercial Phase'}
                             </h1>
                             <p className="text-white/78 text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
                                 {es
-                                    ? 'Reserva una sesión personalizada para recorrer el ecosistema AnImiKind y entender cómo apoya la detección temprana, la salvaguarda y el bienestar emocional escolar.'
-                                    : 'Book a personalised session to explore the AnImiKind ecosystem and see how it supports early identification, safeguarding, and emotional wellbeing in schools.'}
+                                    ? 'Esta funcionalidad se habilitará próximamente cuando inicie la fase comercial de la plataforma AnImiKind. Mientras tanto, descubre los pilares del ecosistema y cómo apoyará el bienestar emocional escolar.'
+                                    : 'This feature will be enabled soon when the commercial phase of the AnImiKind platform begins. In the meantime, explore the ecosystem overview and how it is designed to support early identification, safeguarding, and emotional wellbeing in schools.'}
                             </p>
                         </div>
 
@@ -74,7 +76,7 @@ const DemoPage: React.FC = () => {
                             <div className="absolute inset-0 blur-3xl bg-[#0dc383]/15 rounded-full scale-75" />
                             <img
                                 src={cloudinaryMedia.demo.heroImage}
-                                alt="Learn More - Free Demo"
+                                alt="AnImiKind Ecosystem Preview"
                                 className="relative z-10 w-full max-w-[460px] rounded-[2rem] border border-white/10 shadow-2xl object-cover"
                             />
                         </div>
@@ -87,7 +89,7 @@ const DemoPage: React.FC = () => {
             <section className="py-16 bg-[#f4f7fb]">
                 <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-16">
                     <div className="relative bg-white rounded-[2.2rem] border-2 border-red-200 shadow-2xl overflow-hidden">
-                        {/* Prominent red notice: demo booking disabled */}
+                        {/* Prominent red notice: pilot stage */}
                         <div
                             role="alert"
                             className="bg-gradient-to-r from-red-50 via-red-100/80 to-red-50 border-b-2 border-red-300 px-6 sm:px-10 py-5"
@@ -95,12 +97,12 @@ const DemoPage: React.FC = () => {
                             <div className="flex flex-col sm:flex-row items-center justify-center gap-3 text-center sm:text-left">
                                 <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-red-600 text-white text-xs font-extrabold uppercase tracking-wider shrink-0 shadow-sm">
                                     <AlertCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                                    {es ? 'Reserva de demo deshabilitada' : 'Demo booking currently disabled'}
+                                    {es ? 'Guided Demo — Fase Piloto' : 'Guided Demo — Pilot Stage'}
                                 </span>
                                 <p className="text-sm sm:text-base font-bold text-red-900 leading-snug">
                                     {es
-                                        ? 'La reserva de demo no está actualmente habilitada y se habilitará luego de completada la fase de prototipo o piloto.'
-                                        : 'Demo booking is not currently enabled and will become available once the prototype or pilot phase has been completed.'}
+                                        ? 'Las reservas públicas aún no están abiertas. Se pueden concertar recorridos guiados de forma privada con centros educativos interesados en participar en el piloto.'
+                                        : 'Public demo booking is not yet open. Guided walkthroughs can be arranged privately with schools interested in taking part in the pilot.'}
                                 </p>
                             </div>
                         </div>
@@ -114,17 +116,19 @@ const DemoPage: React.FC = () => {
                                     className="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-slate-400 text-white font-bold text-base cursor-not-allowed shadow-none"
                                 >
                                     <Lock className="w-4 h-4" aria-hidden="true" />
-                                    {es ? 'Saber Más (No disponible aún)' : 'Learn More (Not yet available)'}
+                                    {es ? 'Disponible en Fase Comercial' : 'Available in Commercial Phase'}
                                 </button>
 
                                 <p className="mt-8 text-[#1d4c73]/80 text-base md:text-lg leading-relaxed max-w-4xl mx-auto">
-                                    Book a personalised walkthrough of the AnImiKind ecosystem-the proactive safeguarding solution powered by ethical AI. In this screen-sharing session, we will explore how our platform helps schools identify early signs of emotional distress and bullying, ensuring robust support for your students while reducing administrative workload.
+                                    {es
+                                        ? 'Conoce en detalle el ecosistema AnImiKind, la solución de salvaguarda proactiva impulsada por IA ética. Descubre cómo nuestra plataforma está diseñada para ayudar a los centros educativos a identificar señales tempranas de malestar emocional y acoso, fortaleciendo el apoyo al alumnado y reduciendo la carga administrativa.'
+                                        : 'Explore the AnImiKind ecosystem—the proactive safeguarding solution powered by ethical AI. Discover how our platform is designed to help schools identify early signs of emotional distress and bullying, ensuring robust support for students while reducing administrative workload.'}
                                 </p>
 
                                 <div className="relative mt-8 rounded-[2rem] overflow-hidden border border-[#dfe6ee] shadow-lg">
                                     <img
                                         src={cloudinaryMedia.demo.walkthroughImage}
-                                        alt="Book a free demo"
+                                        alt="AnImiKind Ecosystem Overview"
                                         className="w-full h-auto object-cover"
                                     />
                                     <div className="absolute inset-0 bg-slate-900/20" />
@@ -136,7 +140,7 @@ const DemoPage: React.FC = () => {
                                     className="mt-8 inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-slate-400 text-white font-bold text-base cursor-not-allowed shadow-none"
                                 >
                                     <Lock className="w-4 h-4" aria-hidden="true" />
-                                    {es ? 'Saber Más (No disponible aún)' : 'Learn More (Not yet available)'}
+                                    {es ? 'Disponible en Fase Comercial' : 'Available in Commercial Phase'}
                                 </button>
                             </div>
                         </div>
@@ -149,7 +153,7 @@ const DemoPage: React.FC = () => {
                     <div className="mb-8 text-center">
                         <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-[#1d4c73]/12 text-[#1d4c73] text-xs font-bold tracking-widest uppercase mb-4">
                             <BrandIcon name="Eye" color="navy" size={13} weight="bold" />
-                            {es ? 'During this demo, you will see:' : 'During this demo, you will see:'}
+                            {es ? 'Qué incluye el ecosistema:' : 'What the platform covers:'}
                         </span>
                     </div>
 

@@ -3,6 +3,7 @@ import { Facebook, Instagram, Linkedin } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { content } from '../content';
 import { cloudinaryMedia } from '../data/cloudinaryMedia';
+import { openCookieSettings } from './CookieConsentBanner';
 
 const Footer: React.FC = () => {
     const { lang } = useLanguage();
@@ -98,6 +99,14 @@ const Footer: React.FC = () => {
                         >
                             Cookie Policy
                         </a>
+                        <button
+                            type="button"
+                            onClick={openCookieSettings}
+                            className="hover:text-[#0dc383] transition-colors hover:underline underline-offset-4 uppercase tracking-wider font-semibold cursor-pointer"
+                            title={lang === 'es' ? 'Configurar Cookies' : 'Cookie Settings'}
+                        >
+                            {lang === 'es' ? 'Configurar Cookies' : 'Cookie Settings'}
+                        </button>
                         <a
                             href="/Legal/terms-and-conditions.html"
                             target="_blank"
@@ -118,8 +127,6 @@ const Footer: React.FC = () => {
                         </a>
                     </div>
                 </div>
-                {/* Metricool Tracking Pixel */}
-                <img src="https://tracker.metricool.com/c3po.jpg?hash=cb0ea0169a9f8b0126a612c8625b2348" alt="" className="hidden" />
             </div>
         </footer>
     );

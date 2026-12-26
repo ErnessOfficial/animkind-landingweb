@@ -1,9 +1,9 @@
 import React, { useEffect, useMemo, useState } from 'react';
+import { Link } from 'react-router-dom';
 import { useLanguage } from '../contexts/LanguageContext';
 import { BrandIcon } from '../components/BrandIcon';
 import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
 
-const BOOKING_URL = 'https://calendly.com/animikind/30min';
 const PRIVACY_POLICY_URL = '/Legal/privacy-policy.html';
 const CONTACT_ENDPOINT = '/api/contact';
 
@@ -252,24 +252,22 @@ const ContactPage: React.FC = () => {
                             <div className="bg-gradient-to-br from-[#0b2340] to-[#1d4c73] rounded-[1.75rem] shadow-xl border border-white/10 p-7 text-white">
                                 <div className="flex items-center gap-3 mb-4">
                                     <div className="w-10 h-10 rounded-xl flex items-center justify-center" style={{ background: 'rgba(13,195,131,0.2)', border: '1.5px solid rgba(13,195,131,0.4)' }}>
-                                        <BrandIcon name="Calendar" color="green" size={18} weight="bold" />
+                                        <BrandIcon name="ShieldCheck" color="green" size={18} weight="bold" />
                                     </div>
-                                    <h3 className="text-base font-extrabold">{es ? 'Reserva una Demo Gratuita' : 'Book a Free Demo'}</h3>
+                                    <h3 className="text-base font-extrabold">{es ? 'Fase Piloto y Alianzas' : 'Pilot & Partnership Stage'}</h3>
                                 </div>
                                 <p className="text-white/65 text-sm leading-relaxed mb-5">
                                     {es
-                                        ? 'Agenda una sesión personalizada de 30 min para ver el ecosistema AnimiKind en acción.'
-                                        : 'Schedule a personalised 30-min session to see the AnimiKind ecosystem in action.'}
+                                        ? 'AnimiKind se prepara actualmente para su validación piloto. Utiliza el formulario para consultas sobre participación en el piloto, alianzas o colaboración.'
+                                        : 'AnimiKind is currently preparing for pilot validation. Use the form on this page for pilot participation, partnership, or collaboration enquiries.'}
                                 </p>
-                                <a
-                                    href={BOOKING_URL}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
+                                <Link
+                                    to="/ecosystem/unified-safeguarding/"
                                     className="block w-full text-center px-6 py-3 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white font-bold text-sm hover:shadow-2xl hover:shadow-[#0dc383]/40 transition-all hover:-translate-y-0.5 active:scale-95"
                                 >
-                                    {es ? 'Saber Más →' : 'Learn More →'}
-                                </a>
-                                <p className="text-white/35 text-xs text-center mt-3">{es ? 'Gratis · 30 min · Sin compromiso' : 'Free · 30 min · No commitment'}</p>
+                                    {es ? 'Explorar el Ecosistema →' : 'Explore the Ecosystem →'}
+                                </Link>
+                                <p className="text-white/35 text-xs text-center mt-3">{es ? 'Validación Piloto RU · Colaboración Escolar' : 'UK Pilot Validation · School Partnerships'}</p>
                             </div>
 
                             <div className="bg-white rounded-[1.5rem] border border-[#e5eaf0] p-5">

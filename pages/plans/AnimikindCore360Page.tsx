@@ -367,8 +367,8 @@ const AnimikindCore360Page: React.FC = () => {
                             </h2>
                             <p className="text-white/70 text-base leading-relaxed max-w-2xl mx-auto relative z-10">
                                 {es
-                                    ? 'Equipa a tus DSLs con un triaje inteligente y eficiente y garantiza que ningún alumno quede en el olvido. Contacta al KindTeam hoy para reservar una demo gratuita.'
-                                    : 'Equip your DSLs with intelligent, time-saving triage and ensure no child falls through the gaps. Contact the KindTeam today to book a free demo.'}
+                                    ? 'Descubre cómo AnimiKind está diseñado para apoyar a los DSLs con triaje inteligente y herramientas proactivas de bienestar. Contacta al KindTeam para consultas sobre piloto y alianzas.'
+                                    : 'Discover how AnimiKind is designed to support DSLs with intelligent, time-saving triage and proactive wellbeing tools. Contact the KindTeam for pilot and partnership enquiries.'}
                             </p>
                         </div>
                         <div className="bg-white px-10 pt-10 pb-12 flex flex-col items-center gap-6">

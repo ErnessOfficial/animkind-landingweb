@@ -11,8 +11,8 @@ const DemoConfirmationPage: React.FC = () => {
 
     useEffect(() => {
         document.title = es
-            ? 'Confirmación de Demo – AnImiKind'
-            : 'Demo Confirmation – AnImiKind';
+            ? 'Confirmación de Sesión – AnImiKind'
+            : 'Session Confirmation – AnImiKind';
     }, [es]);
 
     const params = useMemo(() => new URLSearchParams(location.search), [location.search]);
@@ -78,12 +78,12 @@ const DemoConfirmationPage: React.FC = () => {
                     </span>
 
                     <h1 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight mb-4">
-                        {es ? 'Tu demo ha sido confirmada' : 'Your demo has been confirmed'}
+                        {es ? 'Tu sesión ha sido confirmada' : 'Your session has been confirmed'}
                     </h1>
                     <p className="text-white/78 text-lg leading-relaxed max-w-3xl mx-auto">
                         {es
-                            ? 'Gracias por reservar una sesión con AnImiKind. A continuación puedes revisar los detalles que Calendly ha enviado a esta página.'
-                            : 'Thank you for booking a session with AnImiKind. Below you can review the details Calendly passed to this page.'}
+                            ? 'Gracias por coordinar una sesión privada con AnImiKind. A continuación puedes revisar los detalles recibidos en esta página.'
+                            : 'Thank you for arranging a private session with AnImiKind. Below you can review the details passed to this page.'}
                     </p>
                 </div>
             </section>
@@ -152,8 +152,8 @@ const DemoConfirmationPage: React.FC = () => {
                                                 </h3>
                                                 <p className="text-[#1d4c73]/78 leading-relaxed">
                                                     {es
-                                                        ? 'También se ha enviado un correo electrónico con esta confirmación y con el enlace directo para acceder a la demo en la fecha y hora indicadas.'
-                                                        : 'A confirmation email has also been sent with these booking details and with the direct link to access the demo on the scheduled date and time.'}
+                                                        ? 'También se ha enviado un correo electrónico con esta confirmación y con el enlace directo para acceder a la sesión en la fecha y hora indicadas.'
+                                                        : 'A confirmation email has also been sent with these details and with the direct link to join the session on the scheduled date and time.'}
                                                 </p>
                                             </div>
                                         </div>
@@ -169,8 +169,8 @@ const DemoConfirmationPage: React.FC = () => {
                                     </h2>
                                     <p className="text-[#1d4c73]/76 leading-relaxed max-w-3xl mx-auto">
                                         {es
-                                            ? 'La reserva puede haberse completado correctamente, pero esta página no recibió parámetros desde Calendly. Aun así, puedes volver al sitio o reservar otra sesión si lo necesitas.'
-                                            : 'The booking may still have completed successfully, but this page did not receive parameters from Calendly. You can still return to the site or book another session if needed.'}
+                                            ? 'Esta página no recibió parámetros de sesión. Puedes volver al inicio o contactar con nuestro equipo para consultas sobre el piloto.'
+                                            : 'This page did not receive any session parameters. You can return home or contact our team for pilot and partnership enquiries.'}
                                     </p>
                                 </div>
                             )}

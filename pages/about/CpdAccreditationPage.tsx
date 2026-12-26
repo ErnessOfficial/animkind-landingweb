@@ -303,7 +303,7 @@ const CpdAccreditationPage: React.FC = () => {
                             className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-gradient-to-r from-[#eec843] to-[#d4af37] text-[#1e2c29] font-bold text-base hover:shadow-2xl hover:shadow-[#eec843]/30 transition-all transform hover:-translate-y-1 active:scale-95"
                         >
                             <BrandIcon name="Calendar" color="dark" size={18} weight="bold" />
-                            {es ? 'Reservar Consulta de Formación' : 'Book a Training Consultation'}
+                            {es ? 'Saber Más' : 'Learn More'}
                         </Link>
                         <Link
                             to="/about/why-us/"

@@ -258,7 +258,7 @@ const Header: React.FC = () => {
                         ))}
                     </div>
 
-                    {/* Right: Book a Demo + Search + Language */}
+                    {/* Right: Learn More + Search + Language */}
                     <div className="hidden xl:flex items-center gap-3">
                         {/* Search */}
                         <div className="relative">

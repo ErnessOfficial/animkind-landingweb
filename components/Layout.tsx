@@ -1,16 +1,13 @@
-import React, { Suspense } from 'react';
+import React from 'react';
 import { Outlet, useLocation, Link } from 'react-router-dom';
 import Header from './Header';
 import Footer from './Footer';
+import CookieConsentBanner from './CookieConsentBanner';
 import { useLanguage } from '../contexts/LanguageContext';
-import { content } from '../content';
-
-const Chatbot = React.lazy(() => import('./Chatbot'));
 
 const Layout: React.FC = () => {
     const location = useLocation();
     const { lang } = useLanguage();
-    const t = content[lang];
 
     const isHome = location.pathname === '/' || location.pathname === '';
 
@@ -51,9 +48,7 @@ const Layout: React.FC = () => {
                 </div>
             )}
             <Footer />
-            <Suspense fallback={null}>
-                <Chatbot lang={lang} content={t.chat} />
-            </Suspense>
+            <CookieConsentBanner />
         </div>
     );
 };
