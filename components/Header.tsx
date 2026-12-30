@@ -75,7 +75,7 @@ const Header: React.FC = () => {
                 { name: 'Our Proactive Approach', nameEs: 'Nuestro Enfoque Proactivo', href: '/ecosystem/proactive-approach/' },
                 { name: 'Innovating: Emotional-AI', nameEs: 'Innovando: IA-Emocional', href: '/ecosystem/emotional-ai/' },
                 { name: 'Digital Safety: Privacy & Security', nameEs: 'Seguridad Digital: Privacidad y Seguridad', href: '/ecosystem/privacy-security/' },
-            { name: 'Human-in-the-Loop', nameEs: 'Human-in-the-Loop', href: '/ecosystem/human-in-the-loop' },
+                { name: 'Human-in-the-Loop', nameEs: 'Human-in-the-Loop', href: '/ecosystem/human-in-the-loop' },
             ],
         },
         {
@@ -332,7 +332,7 @@ const Header: React.FC = () => {
                             to="/demo/"
                             className="bg-[#2d3e50] text-white px-5 py-2 font-bold text-xs uppercase tracking-wider rounded-lg hover:bg-[#1e2c29] transition-all shadow-md hover:shadow-lg"
                         >
-                            {lang === 'en' ? 'Learn More' : 'Saber Más'}
+                            {lang === 'en' ? 'Coming Soon' : 'Próximamente'}
                         </Link>
 
                         {/* Language Toggle */}
@@ -461,7 +461,7 @@ const Header: React.FC = () => {
                             to="/demo/"
                             className="block w-full text-center mt-4 px-5 py-4 rounded-xl bg-[#0dc383] text-white font-bold shadow-lg active:scale-95 transition-transform"
                         >
-                            {lang === 'en' ? 'Learn More' : 'Saber Más'}
+                            {lang === 'en' ? 'Coming Soon' : 'Próximamente'}
                         </Link>
                     </div>
                 </div>
