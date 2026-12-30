@@ -115,12 +115,12 @@ const ContactPage: React.FC = () => {
                 emailIsValid
                     ? (es
                         ? 'Por favor, completa los campos obligatorios (nombre, apellidos, correo, organización y mensaje) y acepta el consentimiento de privacidad.'
-                        : 'Please complete the required fields (name, email, organisation, and message) and confirm the privacy consent.')
+                : 'Please complete the required fields (name, email, organisation, and message) and confirm the privacy consent.')
                     : (es
-                        ? 'Por favor, introduce una dirección de correo electrónico válida antes de enviar.'
-                        : 'Please enter a valid email address before submitting.'),
+    ? 'Por favor, introduce una dirección de correo electrónico válida antes de enviar.'
+    : 'Please enter a valid email address before submitting.'),
             );
-            return;
+return;
         }
 
 setIsSubmitting(true);
@@ -277,223 +277,223 @@ return (
                                         {b}
                                     </span>
                                 ))}
-                            </div>
-                        </div>
-                    </div>
-
-                    <div className="bg-white rounded-[2rem] shadow-xl border border-[#e5eaf0] overflow-hidden animate-fadeSlideUp" style={{ animationDelay: '80ms' }}>
-                        <div className="bg-gradient-to-r from-[#0b2340] to-[#1d4c73] px-8 py-5 flex items-center gap-3">
-                            <BrandIcon name="Megaphone" color="green" size={20} weight="bold" />
-                            <div>
-                                <h2 className="text-white font-extrabold text-base">{es ? 'Envíanos un mensaje' : 'Send us a message'}</h2>
-                                <p className="text-white/55 text-xs">{es ? 'Respondemos en menos de 24 horas' : 'We respond within 24 hours'}</p>
-                            </div>
-                        </div>
-
-                        <div className="p-6 sm:p-8 bg-[radial-gradient(circle_at_top,_rgba(13,195,131,0.08),_transparent_34%),linear-gradient(180deg,#ffffff_0%,#f8fbfd_100%)]">
-                            <div className="mb-8">
-                                <span className="inline-flex items-center gap-2 rounded-full border border-[#cfe7dd] bg-[#eff9f4] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.22em] text-[#0b8e60]">
-                                    <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
-                                    Professional Contact Form
-                                </span>
-                                <h3 className="mt-4 text-2xl font-extrabold text-[#1e2c29]">
-                                    {es ? 'Consultas sobre piloto, alianzas y colaboración' : 'Pilot, partnership and collaboration enquiries'}
-                                </h3>
-                            </div>
-
-                            {submitSuccess && (
-                                <div className="mb-6 rounded-2xl border border-[#b8ead3] bg-[#effbf4] px-4 py-3 text-sm font-medium text-[#156f4f]">
-                                    {submitSuccess}
-                                </div>
-                            )}
-
-                            {submitError && (
-                                <div className="mb-6 rounded-2xl border border-[#f3c8c8] bg-[#fff6f6] px-4 py-3 text-sm font-medium text-[#b44747]">
-                                    {submitError}
-                                </div>
-                            )}
-
-                            <form className="space-y-6" onSubmit={handleSubmit} noValidate>
-                                {/* Required Core Details */}
-                                <div className="grid gap-5 md:grid-cols-2">
-                                    <div>
-                                        <label className={fieldLabelClass} htmlFor="firstName">
-                                            {es ? 'Nombre' : 'First Name'} <span className="text-[#0dc383]">*</span>
-                                        </label>
-                                        <input id="firstName" name="firstName" type="text" className={fieldClass} value={formData.firstName} onChange={handleInputChange} required />
-                                    </div>
-                                    <div>
-                                        <label className={fieldLabelClass} htmlFor="lastName">
-                                            {es ? 'Apellidos' : 'Last Name'} <span className="text-[#0dc383]">*</span>
-                                        </label>
-                                        <input id="lastName" name="lastName" type="text" className={fieldClass} value={formData.lastName} onChange={handleInputChange} required />
-                                    </div>
-                                    <div>
-                                        <label className={fieldLabelClass} htmlFor="email">
-                                            {es ? 'Correo electrónico' : 'Email'} <span className="text-[#0dc383]">*</span>
-                                        </label>
-                                        <input id="email" name="email" type="email" className={fieldClass} value={formData.email} onChange={handleInputChange} required aria-invalid={formData.email.length > 0 && !emailIsValid} />
-                                        {formData.email.length > 0 && !emailIsValid && (
-                                                <p className="mt-2 text-xs font-medium text-[#c05353]">
-                                                    {es ? 'Por favor, introduce un correo electrónico válido.' : 'Please enter a valid email address.'}
-                                                </p>
-                                        )}
-                                    </div>
-                                    <div>
-                                        <label className={fieldLabelClass} htmlFor="schoolName">
-                                            {es ? 'Centro u organización' : 'School / Organisation'} <span className="text-[#0dc383]">*</span>
-                                        </label>
-                                        <input id="schoolName" name="schoolName" type="text" className={fieldClass} value={formData.schoolName} onChange={handleInputChange} required />
-                                    </div>
-                                    </div>
-
-                                    <div>
-                                        <label className={fieldLabelClass} htmlFor="message">
-                                            {es ? '¿Cómo podemos ayudarte?' : 'How can we help?'} <span className="text-[#0dc383]">*</span>
-                                        </label>
-                                        <textarea id="message" name="message" rows={5} className={`${fieldClass} resize-y min-h-[144px]`} value={formData.message} onChange={handleInputChange} required />
-                                    </div>
-
-                                    {/* Optional Additional Details */}
-                                    <div className="rounded-[1.6rem] border border-[#e1e8ee] bg-[#f8fbfd] p-5 space-y-5">
-                                        <div className="flex flex-wrap items-center justify-between gap-2">
-                                            <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#1d4c73]/70">
-                                                {es ? 'Información adicional (opcional)' : 'Additional details (optional)'}
-                                            </p>
-                                            <span className="text-xs text-[#1d4c73]/55">
-                                                {es ? 'Nos ayuda a contextualizar nuestra respuesta' : 'Helps us tailor our response'}
-                                            </span>
-                                        </div>
-                                            <div className="grid gap-5 md:grid-cols-2">
-                                                <div>
-                                                    <label className={fieldLabelClass} htmlFor="phoneNumber">
-                                                        {es ? 'Teléfono' : 'Phone Number'}{' '}
-                                                        <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
-                                                    </label>
-                                                    <input id="phoneNumber" name="phoneNumber" type="tel" className={fieldClass} value={formData.phoneNumber} onChange={handleInputChange} />
-                                                </div>
-                                                <div>
-                                                    <label className={fieldLabelClass} htmlFor="jobTitle">
-                                                        {es ? 'Cargo' : 'Job Title'}{' '}
-                                                        <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
-                                                    </label>
-                                                    <input id="jobTitle" name="jobTitle" type="text" className={fieldClass} value={formData.jobTitle} onChange={handleInputChange} />
-                                                </div>
-                                                <div>
-                                                    <label className={fieldLabelClass} htmlFor="schoolType">
-                                                        {es ? 'Tipo de centro' : 'School Type'}{' '}
-                                                        <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
-                                                    </label>
-                                                    <select id="schoolType" name="schoolType" className={fieldClass} value={formData.schoolType} onChange={handleInputChange}>
-                                                        <option value="">{es ? 'Seleccionar tipo de centro' : 'Select school type'}</option>
-                                                        {SCHOOL_TYPE_OPTIONS.map((option) => (
-                                                            <option key={option} value={option}>{option}</option>
-                                                        ))}
-                                                    </select>
-                                                </div>
-                                                <div>
-                                                    <label className={fieldLabelClass} htmlFor="schoolSize">
-                                                        {es ? 'Tamaño del centro' : 'School Size'}{' '}
-                                                        <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
-                                                    </label>
-                                                    <select id="schoolSize" name="schoolSize" className={fieldClass} value={formData.schoolSize} onChange={handleInputChange}>
-                                                        <option value="">{es ? 'Seleccionar tamaño' : 'Select school size'}</option>
-                                                        {SCHOOL_SIZE_OPTIONS.map((option) => (
-                                                            <option key={option} value={option}>{option}</option>
-                                                        ))}
-                                                    </select>
-                                                </div>
-                                            </div>
-
-                                            <div>
-                                            <label className={fieldLabelClass} htmlFor="contactMethod">
-                                                {es ? 'Método de contacto preferido' : 'Preferred Contact Method'}{' '}
-                                                <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
-                                            </label>
-                                            <select id="contactMethod" name="contactMethod" className={fieldClass} value={formData.contactMethod} onChange={handleInputChange}>
-                                                <option value="">{es ? 'Seleccionar método de contacto' : 'Select a contact method'}</option>
-                                                {CONTACT_METHOD_OPTIONS.map((option) => (
-                                                    <option key={option} value={option}>{option}</option>
-                                                ))}
-                                            </select>
-                                        </div>
-                                        </div>
-
-                                        <div className="space-y-4 rounded-[1.6rem] border border-[#e1e8ee] bg-white/80 p-5">
-                                            <label className="flex items-start gap-3">
-                                                <input
-                                                    id="privacyConsent"
-                                                    name="privacyConsent"
-                                                    type="checkbox"
-                                                    className={checkboxClass}
-                                                    checked={formData.privacyConsent}
-                                                    onChange={handleCheckboxChange}
-                                                    required
-                                                />
-                                                <span className="text-sm leading-relaxed text-[#1d4c73]">
-                                                    {es ? (
-                                                        <>
-                                                            Sí, acepto el tratamiento de mis datos personales con el fin de responder a mi consulta. Entiendo que mi información será gestionada conforme a la{' '}
-                                                            <a href={PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer" className="font-bold text-[#1d4c73] underline decoration-[#0dc383]/60 underline-offset-4">
-                                                                Política de Privacidad
-                                                            </a>
-                                                            {' '}y que puedo solicitar la eliminación de mis datos en cualquier momento escribiendo a info@animikindsolutions.com. <span className="text-[#0dc383] font-bold">*</span>
-                                                        </>
-                                                    ) : (
-                                                        <>
-                                                            Yes, I agree to the processing of my personal data for the purpose of responding to my inquiry. I understand that my information will be handled in accordance with the{' '}
-                                                            <a href={PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer" className="font-bold text-[#1d4c73] underline decoration-[#0dc383]/60 underline-offset-4">
-                                                                Privacy Policy
-                                                            </a>
-                                                            {' '}and that I can request the deletion of my data at any time by contacting info@animikindsolutions.com. <span className="text-[#0dc383] font-bold">*</span>
-                                                        </>
-                                                    )}
-                                                </span>
-                                            </label>
-
-                                            <label className="flex items-start gap-3">
-                                                <input
-                                                    id="marketingConsent"
-                                                    name="marketingConsent"
-                                                    type="checkbox"
-                                                    className={checkboxClass}
-                                                    checked={formData.marketingConsent}
-                                                    onChange={handleCheckboxChange}
-                                                />
-                                                    <span className="text-sm leading-relaxed text-[#1d4c73]/85">
-                                                        {es
-                                                            ? 'Sí, me gustaría recibir correos con novedades, noticias y actualizaciones de AnimiKind Ecosystem '
-                                                            : 'Yes, I would like to receive emails with updates, news and promotions from Animikind Ecosystem '}
-                                                        <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
-                                                    </span>
-                                            </label>
-                                        </div>
-
-                                        <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
-                                            <p className="text-xs leading-relaxed text-[#1d4c73]/55">
-                                                {es
-                                                    ? 'Solo son obligatorios los campos marcados con * (nombre, correo, organización, mensaje) y el consentimiento de privacidad.'
-                                                    : 'Only fields marked with * (name, email, organisation, message) and the privacy consent are required.'}
-                                            </p>
-                                            <button
-                                                type="submit"
-                                                disabled={!canSubmit}
-                                                className={`inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 text-sm font-bold transition-all ${canSubmit
-                                                    ? 'bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white shadow-lg shadow-[#0dc383]/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[#0dc383]/35 active:scale-[0.99]'
-                                                    : 'cursor-not-allowed bg-[#d8e3ea] text-[#7e97aa]'
-                                                    }`}
-                                            >
-                                                {isSubmitting ? (es ? 'Enviando...' : 'Sending...') : (es ? 'Enviar' : 'Submit')}
-                                                <BrandIcon name="ArrowRight" color={canSubmit ? 'white' : '#7e97aa'} size={15} weight="bold" />
-                                            </button>
-                                        </div>
-                                    </form>
-                                </div>
                         </div>
                     </div>
                 </div>
-        </section>
+
+                <div className="bg-white rounded-[2rem] shadow-xl border border-[#e5eaf0] overflow-hidden animate-fadeSlideUp" style={{ animationDelay: '80ms' }}>
+                    <div className="bg-gradient-to-r from-[#0b2340] to-[#1d4c73] px-8 py-5 flex items-center gap-3">
+                        <BrandIcon name="Megaphone" color="green" size={20} weight="bold" />
+                        <div>
+                            <h2 className="text-white font-extrabold text-base">{es ? 'Envíanos un mensaje' : 'Send us a message'}</h2>
+                            <p className="text-white/55 text-xs">{es ? 'Respondemos en menos de 24 horas' : 'We respond within 24 hours'}</p>
+                        </div>
+                    </div>
+
+                    <div className="p-6 sm:p-8 bg-[radial-gradient(circle_at_top,_rgba(13,195,131,0.08),_transparent_34%),linear-gradient(180deg,#ffffff_0%,#f8fbfd_100%)]">
+                        <div className="mb-8">
+                            <span className="inline-flex items-center gap-2 rounded-full border border-[#cfe7dd] bg-[#eff9f4] px-3 py-1 text-[11px] font-bold uppercase tracking-[0.22em] text-[#0b8e60]">
+                                <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
+                                Professional Contact Form
+                            </span>
+                            <h3 className="mt-4 text-2xl font-extrabold text-[#1e2c29]">
+                                {es ? 'Consultas sobre piloto, alianzas y colaboración' : 'Pilot, partnership and collaboration enquiries'}
+                            </h3>
+                        </div>
+
+                        {submitSuccess && (
+                            <div className="mb-6 rounded-2xl border border-[#b8ead3] bg-[#effbf4] px-4 py-3 text-sm font-medium text-[#156f4f]">
+                                {submitSuccess}
+                            </div>
+                        )}
+
+                        {submitError && (
+                            <div className="mb-6 rounded-2xl border border-[#f3c8c8] bg-[#fff6f6] px-4 py-3 text-sm font-medium text-[#b44747]">
+                                {submitError}
+                            </div>
+                        )}
+
+                        <form className="space-y-6" onSubmit={handleSubmit} noValidate>
+                            {/* Required Core Details */}
+                            <div className="grid gap-5 md:grid-cols-2">
+                                <div>
+                                    <label className={fieldLabelClass} htmlFor="firstName">
+                                        {es ? 'Nombre' : 'First Name'} <span className="text-[#0dc383]">*</span>
+                                    </label>
+                                    <input id="firstName" name="firstName" type="text" className={fieldClass} value={formData.firstName} onChange={handleInputChange} required />
+                                </div>
+                                <div>
+                                    <label className={fieldLabelClass} htmlFor="lastName">
+                                        {es ? 'Apellidos' : 'Last Name'} <span className="text-[#0dc383]">*</span>
+                                    </label>
+                                    <input id="lastName" name="lastName" type="text" className={fieldClass} value={formData.lastName} onChange={handleInputChange} required />
+                                </div>
+                                <div>
+                                    <label className={fieldLabelClass} htmlFor="email">
+                                        {es ? 'Correo electrónico' : 'Email'} <span className="text-[#0dc383]">*</span>
+                                    </label>
+                                    <input id="email" name="email" type="email" className={fieldClass} value={formData.email} onChange={handleInputChange} required aria-invalid={formData.email.length > 0 && !emailIsValid} />
+                                    {formData.email.length > 0 && !emailIsValid && (
+                                        <p className="mt-2 text-xs font-medium text-[#c05353]">
+                                            {es ? 'Por favor, introduce un correo electrónico válido.' : 'Please enter a valid email address.'}
+                                        </p>
+                                    )}
+                                </div>
+                                <div>
+                                    <label className={fieldLabelClass} htmlFor="schoolName">
+                                        {es ? 'Centro u organización' : 'School / Organisation'} <span className="text-[#0dc383]">*</span>
+                                    </label>
+                                    <input id="schoolName" name="schoolName" type="text" className={fieldClass} value={formData.schoolName} onChange={handleInputChange} required />
+                                </div>
+                            </div>
+
+                            <div>
+                                <label className={fieldLabelClass} htmlFor="message">
+                                    {es ? '¿Cómo podemos ayudarte?' : 'How can we help?'} <span className="text-[#0dc383]">*</span>
+                                </label>
+                                <textarea id="message" name="message" rows={5} className={`${fieldClass} resize-y min-h-[144px]`} value={formData.message} onChange={handleInputChange} required />
+                            </div>
+
+                            {/* Optional Additional Details */}
+                            <div className="rounded-[1.6rem] border border-[#e1e8ee] bg-[#f8fbfd] p-5 space-y-5">
+                                <div className="flex flex-wrap items-center justify-between gap-2">
+                                    <p className="text-xs font-extrabold uppercase tracking-[0.16em] text-[#1d4c73]/70">
+                                        {es ? 'Información adicional (opcional)' : 'Additional details (optional)'}
+                                    </p>
+                                    <span className="text-xs text-[#1d4c73]/55">
+                                        {es ? 'Nos ayuda a contextualizar nuestra respuesta' : 'Helps us tailor our response'}
+                                    </span>
+                                </div>
+                                <div className="grid gap-5 md:grid-cols-2">
+                                    <div>
+                                        <label className={fieldLabelClass} htmlFor="phoneNumber">
+                                            {es ? 'Teléfono' : 'Phone Number'}{' '}
+                                            <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
+                                        </label>
+                                        <input id="phoneNumber" name="phoneNumber" type="tel" className={fieldClass} value={formData.phoneNumber} onChange={handleInputChange} />
+                                    </div>
+                                    <div>
+                                        <label className={fieldLabelClass} htmlFor="jobTitle">
+                                            {es ? 'Cargo' : 'Job Title'}{' '}
+                                            <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
+                                        </label>
+                                        <input id="jobTitle" name="jobTitle" type="text" className={fieldClass} value={formData.jobTitle} onChange={handleInputChange} />
+                                    </div>
+                                    <div>
+                                        <label className={fieldLabelClass} htmlFor="schoolType">
+                                            {es ? 'Tipo de centro' : 'School Type'}{' '}
+                                            <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
+                                        </label>
+                                        <select id="schoolType" name="schoolType" className={fieldClass} value={formData.schoolType} onChange={handleInputChange}>
+                                            <option value="">{es ? 'Seleccionar tipo de centro' : 'Select school type'}</option>
+                                            {SCHOOL_TYPE_OPTIONS.map((option) => (
+                                                <option key={option} value={option}>{option}</option>
+                                            ))}
+                                        </select>
+                                    </div>
+                                    <div>
+                                        <label className={fieldLabelClass} htmlFor="schoolSize">
+                                            {es ? 'Tamaño del centro' : 'School Size'}{' '}
+                                            <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
+                                        </label>
+                                        <select id="schoolSize" name="schoolSize" className={fieldClass} value={formData.schoolSize} onChange={handleInputChange}>
+                                            <option value="">{es ? 'Seleccionar tamaño' : 'Select school size'}</option>
+                                            {SCHOOL_SIZE_OPTIONS.map((option) => (
+                                                <option key={option} value={option}>{option}</option>
+                                            ))}
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <label className={fieldLabelClass} htmlFor="contactMethod">
+                                        {es ? 'Método de contacto preferido' : 'Preferred Contact Method'}{' '}
+                                        <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
+                                    </label>
+                                    <select id="contactMethod" name="contactMethod" className={fieldClass} value={formData.contactMethod} onChange={handleInputChange}>
+                                        <option value="">{es ? 'Seleccionar método de contacto' : 'Select a contact method'}</option>
+                                        {CONTACT_METHOD_OPTIONS.map((option) => (
+                                            <option key={option} value={option}>{option}</option>
+                                        ))}
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div className="space-y-4 rounded-[1.6rem] border border-[#e1e8ee] bg-white/80 p-5">
+                                <label className="flex items-start gap-3">
+                                    <input
+                                        id="privacyConsent"
+                                        name="privacyConsent"
+                                        type="checkbox"
+                                        className={checkboxClass}
+                                        checked={formData.privacyConsent}
+                                        onChange={handleCheckboxChange}
+                                        required
+                                    />
+                                    <span className="text-sm leading-relaxed text-[#1d4c73]">
+                                        {es ? (
+                                            <>
+                                                Sí, acepto el tratamiento de mis datos personales con el fin de responder a mi consulta. Entiendo que mi información será gestionada conforme a la{' '}
+                                                <a href={PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer" className="font-bold text-[#1d4c73] underline decoration-[#0dc383]/60 underline-offset-4">
+                                                    Política de Privacidad
+                                                </a>
+                                                {' '}y que puedo solicitar la eliminación de mis datos en cualquier momento escribiendo a info@animikindsolutions.com. <span className="text-[#0dc383] font-bold">*</span>
+                                            </>
+                                        ) : (
+                                            <>
+                                                Yes, I agree to the processing of my personal data for the purpose of responding to my inquiry. I understand that my information will be handled in accordance with the{' '}
+                                                <a href={PRIVACY_POLICY_URL} target="_blank" rel="noopener noreferrer" className="font-bold text-[#1d4c73] underline decoration-[#0dc383]/60 underline-offset-4">
+                                                    Privacy Policy
+                                                </a>
+                                                {' '}and that I can request the deletion of my data at any time by contacting info@animikindsolutions.com. <span className="text-[#0dc383] font-bold">*</span>
+                                            </>
+                                        )}
+                                    </span>
+                                </label>
+
+                                <label className="flex items-start gap-3">
+                                    <input
+                                        id="marketingConsent"
+                                        name="marketingConsent"
+                                        type="checkbox"
+                                        className={checkboxClass}
+                                        checked={formData.marketingConsent}
+                                        onChange={handleCheckboxChange}
+                                    />
+                                    <span className="text-sm leading-relaxed text-[#1d4c73]/85">
+                                        {es
+                                            ? 'Sí, me gustaría recibir correos con novedades, noticias y actualizaciones de AnimiKind Ecosystem '
+                                            : 'Yes, I would like to receive emails with updates, news and promotions from Animikind Ecosystem '}
+                                        <span className="text-xs font-medium text-[#1d4c73]/45">({es ? 'opcional' : 'optional'})</span>
+                                    </span>
+                                </label>
+                            </div>
+
+                            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+                                <p className="text-xs leading-relaxed text-[#1d4c73]/55">
+                                    {es
+                                        ? 'Solo son obligatorios los campos marcados con * (nombre, correo, organización, mensaje) y el consentimiento de privacidad.'
+                                        : 'Only fields marked with * (name, email, organisation, message) and the privacy consent are required.'}
+                                </p>
+                                <button
+                                    type="submit"
+                                    disabled={!canSubmit}
+                                    className={`inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 text-sm font-bold transition-all ${canSubmit
+                                        ? 'bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white shadow-lg shadow-[#0dc383]/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[#0dc383]/35 active:scale-[0.99]'
+                                        : 'cursor-not-allowed bg-[#d8e3ea] text-[#7e97aa]'
+                                        }`}
+                                >
+                                    {isSubmitting ? (es ? 'Enviando...' : 'Sending...') : (es ? 'Enviar' : 'Submit')}
+                                    <BrandIcon name="ArrowRight" color={canSubmit ? 'white' : '#7e97aa'} size={15} weight="bold" />
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
     </div>
+        </section >
+    </div >
 );
 };
 
