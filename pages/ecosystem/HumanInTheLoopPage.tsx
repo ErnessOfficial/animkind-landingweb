@@ -25,6 +25,7 @@ const HumanInTheLoopPage: React.FC = () => {
             <section className="max-w-4xl mx-auto px-6 py-16">
                 <h1 className="text-4xl font-extrabold text-[#1d4c73] mb-6">Human-in-the-Loop</h1>
                 <p className="text-lg text-[#1d4c73]/80 leading-relaxed mb-10">{es ? 'La IA detecta y propone; la persona decide. Nada se envía a la familia ni a la escuela sin aprobación humana.' : 'The AI detects and proposes; the person decides. Nothing is sent to families or schools without human approval.'}</p>
+                <img src="https://res.cloudinary.com/djybwowo6/image/upload/v1798596813/Gemini_Generated_Image_88909086af281233_rzrl6x.jpg" alt={es ? 'Ilustración del flujo Human-in-the-Loop: la IA detecta y propone, el profesional revisa y aprueba antes de enviar' : 'Illustration of the Human-in-the-Loop flow: the AI detects and proposes, the professional reviews and approves before anything is sent'} loading="lazy" className="w-full rounded-3xl mb-12 shadow-lg" />
                 <div className="space-y-4 mb-12">
                     {steps.map(([t,b]) => (
                         <div key={t} className="p-5 rounded-2xl bg-[#f4f7fb] border border-[#e5eaf0]">
