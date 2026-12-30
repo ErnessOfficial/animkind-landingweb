@@ -55,7 +55,7 @@ const Footer: React.FC = () => {
                             <Instagram className="w-5 h-5" />
                         </a>
                         <a
-                            href="https://linkedin.com/in/ernesto-mendoza-animikind"
+                            href="https://www.linkedin.com/company/animikind/posts/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-[#f1f4f4]/70 hover:bg-[#0A66C2]/20 hover:text-[#0A66C2] hover:border-[#0A66C2]/40 transition-all duration-300"

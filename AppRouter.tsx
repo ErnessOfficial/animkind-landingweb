@@ -34,6 +34,7 @@ import AnimikdemiPage from './pages/platforms/AnimikdemiPage';
 
 // Resources
 import BlogPage from './pages/resources/BlogPage';
+import BlogPostPage from './pages/resources/BlogPostPage';
 import KeyTopicsPage from './pages/resources/KeyTopicsPage';
 import SupportToolsPage from './pages/resources/SupportToolsPage';
 
@@ -104,6 +105,8 @@ const AppRouter: React.FC = () => {
                         {/* Resources */}
                         <Route path="/resources/blog" element={<BlogPage />} />
                         <Route path="/resources/blog/" element={<BlogPage />} />
+                        <Route path="/resources/blog/:slug" element={<BlogPostPage />} />
+                        <Route path="/resources/blog/:slug/" element={<BlogPostPage />} />
                         <Route path="/resources/key-topics" element={<KeyTopicsPage />} />
                         <Route path="/resources/key-topics/" element={<KeyTopicsPage />} />
                         <Route path="/resources/support-tools" element={<SupportToolsPage />} />

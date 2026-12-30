@@ -3,6 +3,7 @@ import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Menu, X, ChevronDown, Search } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { cloudinaryMedia } from '../data/cloudinaryMedia';
+import { getAllBlogPosts } from '../data/blogLoader';
 
 interface NavChild {
     name: string;
@@ -74,6 +75,7 @@ const Header: React.FC = () => {
                 { name: 'Our Proactive Approach', nameEs: 'Nuestro Enfoque Proactivo', href: '/ecosystem/proactive-approach/' },
                 { name: 'Innovating: Emotional-AI', nameEs: 'Innovando: IA-Emocional', href: '/ecosystem/emotional-ai/' },
                 { name: 'Digital Safety: Privacy & Security', nameEs: 'Seguridad Digital: Privacidad y Seguridad', href: '/ecosystem/privacy-security/' },
+            { name: 'Human-in-the-Loop', nameEs: 'Human-in-the-Loop', href: '/ecosystem/human-in-the-loop' },
             ],
         },
         {
@@ -141,6 +143,15 @@ const Header: React.FC = () => {
             } else if (item.href) {
                 entries.push({ href: item.href, label: sectionLabel, section: sectionLabel });
             }
+        }
+        // Include native TheKindBlog articles in global header search
+        for (const post of getAllBlogPosts()) {
+            const localized = lang === 'es' && post.es ? post.es : post.en;
+            entries.push({
+                href: `/resources/blog/${post.slug}/`,
+                label: localized.title,
+                section: `TheKindBlog · ${post.tags.slice(0, 2).join(', ')}`,
+            });
         }
         return entries;
     }, [lang]);
