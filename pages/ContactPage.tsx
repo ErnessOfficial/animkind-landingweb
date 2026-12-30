@@ -103,74 +103,74 @@ const ContactPage: React.FC = () => {
 
     useEffect(() => {
         document.title = es ? 'Contáctanos – AnImiKind' : 'Contact Us – AnImiKind';
-}, [es]);
+    }, [es]);
 
-const fieldErrors = useMemo<Record<RequiredFieldKey, string>>(() => {
-    const emailTrimmed = formData.email.trim();
-    return {
-        firstName: formData.firstName.trim()
-            ? ''
-            : (es ? 'Por favor, introduce tu nombre.' : 'Please enter your first name.'),
-        lastName: formData.lastName.trim()
-            ? ''
-            : (es ? 'Por favor, introduce tus apellidos.' : 'Please enter your last name.'),
-        email: !emailTrimmed
-            ? (es ? 'Por favor, introduce tu correo electrónico.' : 'Please enter your email address.')
-            : !EMAIL_REGEX.test(emailTrimmed)
-                ? (es ? 'Introduce una dirección de correo electrónico válida (ej. nombre@centro.org).' : 'Please enter a valid email address (e.g. name@school.org).')
-                : '',
-        schoolName: formData.schoolName.trim()
-            ? ''
-            : (es ? 'Por favor, indica el nombre de tu centro u organización.' : 'Please enter your school or organisation name.'),
-        message: formData.message.trim()
-            ? ''
-            : (es ? 'Por favor, escribe un breve mensaje indicando cómo podemos ayudarte.' : 'Please write a brief message telling us how we can help.'),
-        privacyConsent: formData.privacyConsent
-            ? ''
-            : (es ? 'Debes aceptar la Política de Privacidad para poder enviar el formulario.' : 'You must agree to the Privacy Policy before submitting.'),
+    const fieldErrors = useMemo<Record<RequiredFieldKey, string>>(() => {
+        const emailTrimmed = formData.email.trim();
+        return {
+            firstName: formData.firstName.trim()
+                ? ''
+                : (es ? 'Por favor, introduce tu nombre.' : 'Please enter your first name.'),
+            lastName: formData.lastName.trim()
+                ? ''
+                : (es ? 'Por favor, introduce tus apellidos.' : 'Please enter your last name.'),
+            email: !emailTrimmed
+                ? (es ? 'Por favor, introduce tu correo electrónico.' : 'Please enter your email address.')
+                : !EMAIL_REGEX.test(emailTrimmed)
+                    ? (es ? 'Introduce una dirección de correo electrónico válida (ej. nombre@centro.org).' : 'Please enter a valid email address (e.g. name@school.org).')
+                    : '',
+            schoolName: formData.schoolName.trim()
+                ? ''
+                : (es ? 'Por favor, indica el nombre de tu centro u organización.' : 'Please enter your school or organisation name.'),
+            message: formData.message.trim()
+                ? ''
+                : (es ? 'Por favor, escribe un breve mensaje indicando cómo podemos ayudarte.' : 'Please write a brief message telling us how we can help.'),
+            privacyConsent: formData.privacyConsent
+                ? ''
+                : (es ? 'Debes aceptar la Política de Privacidad para poder enviar el formulario.' : 'You must agree to the Privacy Policy before submitting.'),
+        };
+    }, [formData, es]);
+
+    const getVisibleError = (field: RequiredFieldKey): string =>
+        (submitAttempted || touched[field]) ? fieldErrors[field] : '';
+
+    const getInputClass = (field: RequiredFieldKey): string =>
+        `${baseFieldClass} ${getVisibleError(field) ? errorFieldBorder : normalFieldBorder}`;
+
+    const handleInputChange = (
+        event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>,
+    ) => {
+        const { name, value } = event.target;
+        setFormData((current) => ({ ...current, [name]: value }));
+        setSubmitError('');
+        setSubmitSuccess('');
     };
-}, [formData, es]);
 
-const getVisibleError = (field: RequiredFieldKey): string =>
-    (submitAttempted || touched[field]) ? fieldErrors[field] : '';
+    const handleFieldBlur = (field: RequiredFieldKey) => {
+        setTouched((current) => ({ ...current, [field]: true }));
+    };
 
-const getInputClass = (field: RequiredFieldKey): string =>
-    `${baseFieldClass} ${getVisibleError(field) ? errorFieldBorder : normalFieldBorder}`;
+    const handleCheckboxChange = (event: React.ChangeEvent<HTMLInputElement>) => {
+        const { name, checked } = event.target;
+        setFormData((current) => ({ ...current, [name]: checked }));
+        if (name === 'privacyConsent') {
+            setTouched((current) => ({ ...current, privacyConsent: true }));
+        }
+        setSubmitError('');
+        setSubmitSuccess('');
+    };
 
-const handleInputChange = (
-    event: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>,
-) => {
-    const { name, value } = event.target;
-    setFormData((current) => ({ ...current, [name]: value }));
-    setSubmitError('');
-    setSubmitSuccess('');
-};
-
-const handleFieldBlur = (field: RequiredFieldKey) => {
-    setTouched((current) => ({ ...current, [field]: true }));
-};
-
-const handleCheckboxChange = (event: React.ChangeEvent<HTMLInputElement>) => {
-    const { name, checked } = event.target;
-    setFormData((current) => ({ ...current, [name]: checked }));
-    if (name === 'privacyConsent') {
-        setTouched((current) => ({ ...current, privacyConsent: true }));
-    }
-    setSubmitError('');
-    setSubmitSuccess('');
-};
-
-const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
-    event.preventDefault();
-    setSubmitAttempted(true);
-    setTouched({
-        firstName: true,
-        lastName: true,
-        email: true,
-        schoolName: true,
-        message: true,
-        privacyConsent: true,
-    });
+    const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
+        event.preventDefault();
+        setSubmitAttempted(true);
+        setTouched({
+            firstName: true,
+            lastName: true,
+            email: true,
+            schoolName: true,
+            message: true,
+            privacyConsent: true,
+        });
 
         const firstInvalidField = REQUIRED_FIELDS_ORDER.find((field) => Boolean(fieldErrors[field]));
         if (firstInvalidField) {
@@ -192,38 +192,38 @@ const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
         setSubmitError('');
         setSubmitSuccess('');
 
-            try {
-                const response = await fetch(CONTACT_ENDPOINT, {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    },
-                    body: JSON.stringify({
-                        First_Name: formData.firstName.trim(),
-                        Last_Name: formData.lastName.trim(),
-                        Email: formData.email.trim(),
-                        Phone_Number: formData.phoneNumber.trim(),
-                        Job_Title: formData.jobTitle.trim(),
-                        School_Name: formData.schoolName.trim(),
-                        School_Type: formData.schoolType,
-                        School_Size: formData.schoolSize,
-                        Contact_Method: formData.contactMethod,
-                        Your_Message: formData.message.trim(),
-                        Publi_Consent: formData.marketingConsent ? MARKETING_CONSENT_VALUE : '',
-                        Data_Privacy_Consent: formData.privacyConsent ? PRIVACY_CONSENT_VALUE : '',
-                    }),
-                });
+        try {
+            const response = await fetch(CONTACT_ENDPOINT, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    First_Name: formData.firstName.trim(),
+                    Last_Name: formData.lastName.trim(),
+                    Email: formData.email.trim(),
+                    Phone_Number: formData.phoneNumber.trim(),
+                    Job_Title: formData.jobTitle.trim(),
+                    School_Name: formData.schoolName.trim(),
+                    School_Type: formData.schoolType,
+                    School_Size: formData.schoolSize,
+                    Contact_Method: formData.contactMethod,
+                    Your_Message: formData.message.trim(),
+                    Publi_Consent: formData.marketingConsent ? MARKETING_CONSENT_VALUE : '',
+                    Data_Privacy_Consent: formData.privacyConsent ? PRIVACY_CONSENT_VALUE : '',
+                }),
+            });
 
-                const result = await response.json().catch(() => null);
+            const result = await response.json().catch(() => null);
 
-                if (!response.ok || !result?.ok) {
-                    throw new Error(
-                        result?.error ||
-                        (es
-                            ? 'No se pudo enviar el formulario en este momento. Inténtalo de nuevo más tarde.'
-                            : 'Unable to submit the form right now.'),
-                    );
-                }
+            if (!response.ok || !result?.ok) {
+                throw new Error(
+                    result?.error ||
+                    (es
+                        ? 'No se pudo enviar el formulario en este momento. Inténtalo de nuevo más tarde.'
+                        : 'Unable to submit the form right now.'),
+                );
+            }
 
             setSubmitSuccess(
                 es
@@ -281,18 +281,18 @@ const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
 
             <PrototypeNoticeBanner />
 
-                                            <section className="py-16 bg-[#f4f7fb]">
-                                                <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
-                                                    <div className="grid lg:grid-cols-[340px_1fr] gap-10 items-start">
-                                                        <div className="space-y-6 animate-fadeSlideUp">
-                                                            <div className="bg-white rounded-[1.75rem] shadow-lg border border-[#e5eaf0] p-7 space-y-5">
-                                                                <h2 className="text-lg font-extrabold text-[#1e2c29]">
-                                                                    {es ? 'Información de contacto' : 'Contact information'}
-                                                                </h2>
-                                                                {[
-                                                                    { icon: 'Envelope' as const, color: 'green' as const, label: es ? 'Correo electrónico' : 'Email', value: 'info@animikindsolutions.com' },
-                                                                    { icon: 'MapPin' as const, color: 'navy' as const, label: es ? 'Ubicación' : 'Location', value: es ? 'Reino Unido' : 'United Kingdom' },
-                                                                ].map((item, i) => (
+            <section className="py-16 bg-[#f4f7fb]">
+                <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
+                    <div className="grid lg:grid-cols-[340px_1fr] gap-10 items-start">
+                        <div className="space-y-6 animate-fadeSlideUp">
+                            <div className="bg-white rounded-[1.75rem] shadow-lg border border-[#e5eaf0] p-7 space-y-5">
+                                <h2 className="text-lg font-extrabold text-[#1e2c29]">
+                                    {es ? 'Información de contacto' : 'Contact information'}
+                                </h2>
+                                {[
+                                    { icon: 'Envelope' as const, color: 'green' as const, label: es ? 'Correo electrónico' : 'Email', value: 'info@animikindsolutions.com' },
+                                    { icon: 'MapPin' as const, color: 'navy' as const, label: es ? 'Ubicación' : 'Location', value: es ? 'Reino Unido' : 'United Kingdom' },
+                                ].map((item, i) => (
                                     <div key={i} className="flex items-start gap-3">
                                         <div className="w-9 h-9 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: 'rgba(13,195,131,0.12)', border: '1.5px solid rgba(13,195,131,0.3)' }}>
                                             <BrandIcon name={item.icon} color={item.color} size={16} weight="bold" />
@@ -310,7 +310,7 @@ const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
                                         {[
                                             { href: 'https://www.facebook.com/animikindecosystem', label: 'Facebook', hoverBg: '#1877F2', icon: <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg> },
                                             { href: 'https://instagram.com/animikind', label: 'Instagram', hoverBg: '#E4405F', icon: <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" /><circle cx="12" cy="12" r="5" /><circle cx="17.5" cy="6.5" r="1.5" /></svg> },
-                                            { href: 'https://www.linkedin.com/company/animikind/posts/', label: 'LinkedIn', hoverBg: '#0A66C2', icon: <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg> },
+                                            { href: 'https://www.linkedin.com/company/animikind/home/', label: 'LinkedIn', hoverBg: '#0A66C2', icon: <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" /><rect x="2" y="9" width="4" height="12" /><circle cx="4" cy="4" r="2" /></svg> },
                                         ].map((s, i) => (
                                             <a
                                                 key={i}
@@ -655,11 +655,10 @@ const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
                                         <button
                                             type="submit"
                                             disabled={isSubmitting}
-                                            className={`inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 text-sm font-bold transition-all ${
-                                                isSubmitting
+                                            className={`inline-flex items-center justify-center gap-2 rounded-full px-8 py-3.5 text-sm font-bold transition-all ${isSubmitting
                                                     ? 'cursor-not-allowed bg-[#d8e3ea] text-[#7e97aa]'
                                                     : 'cursor-pointer bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white shadow-lg shadow-[#0dc383]/25 hover:-translate-y-0.5 hover:shadow-xl hover:shadow-[#0dc383]/35 active:scale-[0.99]'
-                                            }`}
+                                                }`}
                                         >
                                             {isSubmitting ? (es ? 'Enviando...' : 'Sending...') : (es ? 'Enviar' : 'Submit')}
                                             <BrandIcon name="ArrowRight" color={isSubmitting ? '#7e97aa' : 'white'} size={15} weight="bold" />
@@ -672,7 +671,7 @@ const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
                 </div>
             </section>
         </div>
-                                                                );
+    );
 };
 
-                                                                export default ContactPage;
+export default ContactPage;
