@@ -258,12 +258,12 @@ const UnifiedSafeguardingPage: React.FC = () => {
                                         {
                                             icon: 'House' as const, color: 'gold' as const,
                                             title: es ? 'Conectando a la Familia' : 'Connecting the Family',
-                                            body: es ? 'La IA redacta y envía automáticamente un email a la familia con un resumen del caso, evaluación de riesgo y un plan de acción de intervención temprana, transformando a los padres en socios informados.' : 'The AI automatically drafts and sends an email to the family with a case summary, risk assessment, and early intervention action plan — transforming parents into informed safeguarding partners.',
+                                            body: es ? 'La IA redacta una propuesta de email a la familia con un resumen del caso, evaluación de riesgo y un plan de acción de intervención temprana. Un profesional designado la revisa, edita y aprueba antes de enviar nada.' : 'The AI drafts a proposed email to the family with a case summary, risk assessment, and early intervention action plan. A designated professional reviews, edits and approves it before anything is sent.',
                                         },
                                         {
                                             icon: 'Buildings' as const, color: 'green' as const,
                                             title: es ? 'Conectando a la Escuela' : 'Connecting the School',
-                                            body: es ? 'La función «Comunicar a la escuela» envía una notificación redactada por la IA directamente a la institución, resumiendo los incidentes y proporcionando recomendaciones iniciales para el DSL.' : 'The "Notify the school" feature sends an AI-drafted notification directly to the institution, summarising incidents and providing initial recommendations for the teacher or safeguarding lead.',
+                                            body: es ? 'La función «Comunicar a la escuela» prepara un borrador de notificación para la institución, resumiendo los incidentes y proporcionando recomendaciones iniciales que el DSL revisa y aprueba antes de enviar.' : 'The "Notify the school" feature prepares a draft notification for the institution, summarising incidents and providing initial recommendations which the safeguarding lead reviews and approves before sending.',
                                         },
                                     ].map((pt, i) => (
                                         <div key={i} className="flex items-start gap-3 p-4 rounded-2xl bg-[#f4f7fb] border border-[#e5eaf0]">

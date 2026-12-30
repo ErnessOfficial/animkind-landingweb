@@ -24,6 +24,7 @@ import EcosystemStructurePage from './pages/ecosystem/EcosystemStructurePage';
 import ProactiveApproachPage from './pages/ecosystem/ProactiveApproachPage';
 import EmotionalAiPage from './pages/ecosystem/EmotionalAiPage';
 import PrivacySecurityPage from './pages/ecosystem/PrivacySecurityPage';
+import HumanInTheLoopPage from './pages/ecosystem/HumanInTheLoopPage';
 
 // Components (formerly Platforms)
 import ComponentsOverviewPage from './pages/components/ComponentsOverviewPage';
@@ -79,6 +80,8 @@ const AppRouter: React.FC = () => {
                         <Route path="/ecosystem/digital-safety/" element={<Navigate to="/ecosystem/privacy-security/" replace />} />
                         <Route path="/ecosystem/privacy-security" element={<PrivacySecurityPage />} />
                         <Route path="/ecosystem/privacy-security/" element={<PrivacySecurityPage />} />
+                        <Route path="/ecosystem/human-in-the-loop" element={<HumanInTheLoopPage />} />
+                        <Route path="/ecosystem/human-in-the-loop/" element={<HumanInTheLoopPage />} />
 
                         {/* Components (new URL structure) */}
                         <Route path="/components/overview" element={<ComponentsOverviewPage />} />
@@ -91,12 +94,12 @@ const AppRouter: React.FC = () => {
                         <Route path="/components/animikdemi/" element={<AnimikdemiPage />} />
 
                         {/* Legacy platform routes (redirect support) */}
-                        <Route path="/platforms/animikind-app" element={<AnimikindAppPage />} />
-                        <Route path="/platforms/animikind-app/" element={<AnimikindAppPage />} />
-                        <Route path="/platforms/school-panel" element={<SchoolPanelPage />} />
-                        <Route path="/platforms/school-panel/" element={<SchoolPanelPage />} />
-                        <Route path="/platforms/animikdemi" element={<AnimikdemiPage />} />
-                        <Route path="/platforms/animikdemi/" element={<AnimikdemiPage />} />
+                        <Route path="/platforms/animikind-app" element={<Navigate to="/components/animikind-app" replace />} />
+                        <Route path="/platforms/animikind-app/" element={<Navigate to="/components/animikind-app" replace />} />
+                        <Route path="/platforms/school-panel" element={<Navigate to="/components/school-panel" replace />} />
+                        <Route path="/platforms/school-panel/" element={<Navigate to="/components/school-panel" replace />} />
+                        <Route path="/platforms/animikdemi" element={<Navigate to="/components/animikdemi" replace />} />
+                        <Route path="/platforms/animikdemi/" element={<Navigate to="/components/animikdemi" replace />} />
 
                         {/* Resources */}
                         <Route path="/resources/blog" element={<BlogPage />} />

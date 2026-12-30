@@ -26,7 +26,7 @@ const SCHOOL_SIZE_OPTIONS = [
 
 const CONTACT_METHOD_OPTIONS = ['Phone', 'Email', 'No Preference'] as const;
 
-const MARKETING_CONSENT_VALUE = 'Yes, I would like to receive emails with updates, news and promotions from Animikind Ecosystem';
+const MARKETING_CONSENT_VALUE = 'Yes, I would like to receive emails with updates, news and promotions from Animikind Ecosystem (optional)';
 const PRIVACY_CONSENT_VALUE = 'Yes, I agree.';
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -91,7 +91,6 @@ const ContactPage: React.FC = () => {
             formData.contactMethod,
             formData.message,
         ].every((value) => value.trim().length > 0)
-            && formData.marketingConsent
             && formData.privacyConsent;
     }, [formData]);
 
@@ -119,7 +118,7 @@ const ContactPage: React.FC = () => {
         if (!canSubmit) {
             setSubmitError(
                 emailIsValid
-                    ? 'Please complete all required fields and confirm both consent statements.'
+                    ? 'Please complete all required fields and confirm the privacy statement.'
                     : 'Please enter a valid email address before submitting.',
             );
             return;
@@ -388,10 +387,9 @@ const ContactPage: React.FC = () => {
                                                 className={checkboxClass}
                                                 checked={formData.marketingConsent}
                                                 onChange={handleCheckboxChange}
-                                                required
-                                            />
+                                                                                            />
                                             <span className="text-sm leading-relaxed text-[#1d4c73]">
-                                                Yes, I would like to receive emails with updates, news and promotions from Animikind Ecosystem
+                                                Yes, I would like to receive emails with updates, news and promotions from Animikind Ecosystem (optional)
                                             </span>
                                         </label>
 
@@ -417,7 +415,7 @@ const ContactPage: React.FC = () => {
 
                                     <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
                                         <p className="text-xs leading-relaxed text-[#1d4c73]/55">
-                                            The submit button will only activate once all required fields are complete, the email format is valid, and both consent statements are confirmed.
+                                            The submit button will only activate once all required fields are complete, the email format is valid, and the privacy statement is confirmed. Marketing updates are optional.
                                         </p>
                                         <button
                                             type="submit"

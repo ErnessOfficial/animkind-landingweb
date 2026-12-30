@@ -147,8 +147,8 @@ const SchoolPanelPage: React.FC = () => {
                                 icon: 'Brain' as const, color: 'green' as const, accentHex: '#0dc383',
                                 title: es ? 'Triaje IA Calibrado' : 'Calibrated AI Triage',
                                 body: es
-                                    ? 'El motor filtra automáticamente hasta el 40% de los falsos positivos, asegurando que el personal dedique su tiempo a revisar riesgos genuinos en lugar de ruido.'
-                                    : 'The engine automatically filters out up to 40% of false positives, ensuring staff spend their time reviewing genuine risks rather than just noise.',
+                                    ? 'El motor está diseñado para filtrar hasta un 40% estimado de falsos positivos (proyección por validar en piloto), ayudando a que el personal dedique su tiempo a revisar riesgos genuinos en lugar de ruido.'
+                                    : 'The engine is designed to filter out an estimated up to 40% of false positives (projection to validate in pilot), helping staff spend their time reviewing genuine risks rather than just noise.',
                             },
                             {
                                 icon: 'ChartBar' as const, color: 'navy' as const, accentHex: '#1d4c73',
@@ -297,10 +297,10 @@ const SchoolPanelPage: React.FC = () => {
                             {
                                 icon: 'Certificate' as const, color: 'green' as const, accentHex: '#0dc383',
                                 who: es ? 'Equipo de Salvaguarda (DSLs)' : 'Safeguarding Team (DSLs)',
-                                stat: es ? '30–40% más capacidad recuperada' : '30–40% staff capacity reclaimed',
+                                stat: es ? '30–40% estimado de capacidad recuperada (por validar en piloto)' : 'Estimated 30–40% staff capacity reclaimed (to validate in pilot)',
                                 body: es
-                                    ? 'Automatizando la detección, el triaje y el registro de riesgos, ahorra a los DSLs hasta 10 horas semanales previamente perdidas en burocracia administrativa, permitiéndoles centrarse en el apoyo al alumno de alto valor.'
-                                    : 'By automating detection, triage, and risk logging, it saves DSLs up to 10 hours per week previously lost to administrative bureaucracy — allowing them to focus on high-value student support.',
+                                    ? 'Automatizando la detección, el triaje y el registro de riesgos, podría ahorrar a los DSLs hasta 10 horas semanales estimadas (proyección por validar en piloto) previamente perdidas en burocracia administrativa, permitiéndoles centrarse en el apoyo al alumno de alto valor.'
+                                    : 'By automating detection, triage, and risk logging, it could save DSLs an estimated up to 10 hours per week (projection to validate in pilot) previously lost to administrative bureaucracy — allowing them to focus on high-value student support.',
                             },
                             {
                                 icon: 'BookOpen' as const, color: 'navy' as const, accentHex: '#1d4c73',
@@ -357,8 +357,8 @@ const SchoolPanelPage: React.FC = () => {
                                         icon: 'Certificate' as const, color: 'green' as const,
                                         title: es ? 'Excelencia Ofsted & KCSIE' : 'Ofsted & KCSIE Excellence',
                                         body: es
-                                            ? 'Los métodos tradicionales se pierden la "mayoría silenciosa". El School Panel proporciona los datos cuantificables y las pistas de auditoría digital exactas que los inspectores de Ofsted requieren para calificar la provisión de desarrollo personal y salvaguarda como "Sobresaliente", garantizando una alineación del 100% con KCSIE.'
-                                            : 'Traditional methods miss the "silent majority". The School Panel provides the exact quantifiable data and digital audit trails that Ofsted inspectors require to rate personal development and safeguarding as \'Outstanding\', guaranteeing 100% KCSIE alignment.',
+                                            ? 'Los métodos tradicionales se pierden la "mayoría silenciosa". El School Panel proporciona los datos cuantificables y las pistas de auditoría digital exactas que los inspectores de Ofsted requieren para calificar la provisión de desarrollo personal y salvaguarda como "Sobresaliente", apoyando la alineación con KCSIE.'
+                                            : 'Traditional methods miss the "silent majority". The School Panel provides the exact quantifiable data and digital audit trails that Ofsted inspectors require to rate personal development and safeguarding as \'Outstanding\', supporting KCSIE alignment.',
                                     },
                                     {
                                         icon: 'Scales' as const, color: 'navy' as const,
@@ -397,7 +397,7 @@ const SchoolPanelPage: React.FC = () => {
                                         { label: es ? 'Falsos positivos filtrados por IA' : 'False positives filtered by AI', val: '40%', barW: '40%', color: '#0dc383', bg: '#0dc38322' },
                                         { label: es ? 'Capacidad DSL recuperada semanalmente' : 'DSL capacity reclaimed weekly', val: '30–40%', barW: '37%', color: '#1d4c73', bg: '#1d4c7322' },
                                         { label: es ? 'Ahorro en horas de burocracia/semana' : 'Hours of bureaucracy saved/week', val: '10h+', barW: '75%', color: '#b07d1f', bg: '#eec84322' },
-                                        { label: es ? 'Alineación con KCSIE 2026' : 'KCSIE 2026 alignment', val: '100%', barW: '100%', color: '#0dc383', bg: '#0dc38322' },
+                                        { label: es ? 'Apoyo a la alineación con KCSIE 2026' : 'KCSIE 2026 alignment support', val: '—', barW: '100%', color: '#0dc383', bg: '#0dc38322' },
                                     ].map((stat, i) => (
                                         <div key={i}>
                                             <div className="flex justify-between items-center mb-2">

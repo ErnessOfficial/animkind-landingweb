@@ -69,7 +69,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
           features: [
             "Intelligent Case Detection identifying risk signals through ethic real time chat with EAI",
             "Multiplatform Accessibility",
-            "100% Proactive Wellbeing & Safeguarding Support",
+            "Proactive Wellbeing & Safeguarding Support",
             "Privacy & Security Data Protection",
             "Empathic Emotional Accompaniment 'Non-Intrusive'",
             "One-Click-Reporting Function",
@@ -88,7 +88,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
           features: [
             "Real-Time Alerts",
             "Unique 'LinkCode' for the Secure School Bridge",
-            "100% Proactive Wellbeing & Safeguarding Support",
+            "Proactive Wellbeing & Safeguarding Support",
             "Powered with EAI (Emotional Artificial Intelligence)",
             "Privacy & Security Data Protection",
             "Exclusive Professional Intervention Support",
@@ -129,8 +129,8 @@ export const content: Record<'en' | 'es', LanguageContent> = {
       stats: [
         {
           title: "OPERATIONAL EFFICIENCY",
-          subtitle: "Reclaiming 40% of Staff Capacity",
-          text: "We convert expensive administrative hours into high-value student support. Safeguarding Leads (DSLs) currently lose up to 10 hours per week on reactive crisis management and incident reporting. Animikind's 'Kind Intelligence' automates the detection and logging of emotional risks, reducing this administrative burden by 30–40%. By shifting from reactive paperwork to proactive intervention, your school recovers hundreds of hours of staff time annually, significantly lowering the hidden operational costs of wellbeing management."
+          subtitle: "Reclaiming Staff Capacity (illustrative estimate)",
+          text: "We convert expensive administrative hours into high-value student support. Safeguarding Leads (DSLs) currently lose up to 10 hours per week on reactive crisis management and incident reporting. Animikind's 'Kind Intelligence' automates the detection and logging of emotional risks, could reduce this administrative burden by an estimated 30–40% (illustrative estimate, to be validated in pilot). By shifting from reactive paperwork to proactive intervention, your school recovers hundreds of hours of staff time annually, significantly lowering the hidden operational costs of wellbeing management."
         },
         {
           title: "FINANCIAL SUSTAINABILITY",
@@ -139,8 +139,8 @@ export const content: Record<'en' | 'es', LanguageContent> = {
         },
         {
           title: "REGULATORY EXCELLENCE",
-          subtitle: "100% Alignment for 2026",
-          text: "Future-proofing your Ofsted compliance before the rules change. As regulations tighten towards a holistic 'Whole School Approach', Animikind ensures your institution achieves 100% alignment with the anticipated Keeping Children Safe in Education (KCSIE) 2026 standards. While traditional methods miss the silent majority, our AI bridges the gap, connecting the 80% of students who never verbally report distress. We provide the quantifiable data and digital evidence trails that inspectors require to rate a school's personal development provision as 'Outstanding'."
+          subtitle: "Designed to Support Alignment for 2026",
+          text: "Future-proofing your Ofsted compliance before the rules change. As regulations tighten towards a holistic 'Whole School Approach', Animikind is designed to support alignment with the anticipated Keeping Children Safe in Education (KCSIE) 2026 standards. While traditional methods miss the silent majority, our AI bridges the gap, connecting the 80% of students who never verbally report distress. We help schools build the quantifiable data and digital evidence trail inspectors look for."
         },
       ],
     },
@@ -261,7 +261,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
           features: [
             "Detección Inteligente de Casos identificando señales de riesgo a través de chat ético en tiempo real con IAE",
             "Accesibilidad Multiplataforma",
-            "100% Soporte Proactivo de Bienestar y Protección",
+            "Soporte Proactivo de Bienestar y Protección",
             "Protección de Datos de Privacidad y Seguridad",
             "Acompañamiento Emocional Empático 'No Intrusivo'",
             "Función de Reporte con Un Solo Clic",
@@ -280,7 +280,7 @@ export const content: Record<'en' | 'es', LanguageContent> = {
           features: [
             "Alertas en Tiempo Real",
             "'LinkCode' Único para el Puente Escolar Seguro",
-            "100% Soporte Proactivo de Bienestar y Protección",
+            "Soporte Proactivo de Bienestar y Protección",
             "Impulsado con IAE (Inteligencia Artificial Emocional)",
             "Protección de Datos de Privacidad y Seguridad",
             "Soporte Profesional Exclusivo de Intervención",
@@ -321,8 +321,8 @@ export const content: Record<'en' | 'es', LanguageContent> = {
       stats: [
         {
           title: "EFICIENCIA OPERACIONAL",
-          subtitle: "Recuperando el 40% de la Capacidad del Personal",
-          text: "Convertimos costosas horas administrativas en apoyo estudiantil de alto valor. Los Líderes de Protección (DSLs) actualmente pierden hasta 10 horas por semana en manejo de crisis reactivo y reportes de incidentes. La 'Inteligencia Amable' de Animikind automatiza la detección y registro de riesgos emocionales, reduciendo esta carga administrativa en un 30–40%. Al pasar del papeleo reactivo a la intervención proactiva, su escuela recupera cientos de horas de tiempo del personal anualmente, reduciendo significativamente los costos operativos ocultos de la gestión del bienestar."
+          subtitle: "Recuperando Capacidad del Personal (estimación ilustrativa)",
+          text: "Convertimos costosas horas administrativas en apoyo estudiantil de alto valor. Los Líderes de Protección (DSLs) actualmente pierden hasta 10 horas por semana en manejo de crisis reactivo y reportes de incidentes. La 'Inteligencia Amable' de Animikind automatiza la detección y registro de riesgos emocionales, podría reducir esta carga administrativa en un 30–40% estimado (estimación ilustrativa, por validar en piloto). Al pasar del papeleo reactivo a la intervención proactiva, su escuela recupera cientos de horas de tiempo del personal anualmente, reduciendo significativamente los costos operativos ocultos de la gestión del bienestar."
         },
         {
           title: "SOSTENIBILIDAD FINANCIERA",
@@ -331,8 +331,8 @@ export const content: Record<'en' | 'es', LanguageContent> = {
         },
         {
           title: "EXCELENCIA REGULATORIA",
-          subtitle: "100% de Alineación para 2026",
-          text: "Preparando su cumplimiento con Ofsted antes de que cambien las reglas. A medida que las regulaciones se endurecen hacia un 'Enfoque Integral de Toda la Escuela', Animikind asegura que su institución logre un 100% de alineación con los estándares anticipados de Keeping Children Safe in Education (KCSIE) 2026. Mientras que los métodos tradicionales pierden a la mayoría silenciosa, nuestra IA cierra la brecha, conectando al 80% de los estudiantes que nunca reportan verbalmente su angustia. Proporcionamos los datos cuantificables y las pistas de evidencia digital que los inspectores requieren para calificar la provisión de desarrollo personal de una escuela como 'Sobresaliente'."
+          subtitle: "Diseñado para Apoyar la Alineación para 2026",
+          text: "Preparando su cumplimiento con Ofsted antes de que cambien las reglas. A medida que las regulaciones se endurecen hacia un 'Enfoque Integral de Toda la Escuela', Animikind está diseñado para apoyar la alineación con los estándares anticipados de Keeping Children Safe in Education (KCSIE) 2026. Mientras que los métodos tradicionales pierden a la mayoría silenciosa, nuestra IA cierra la brecha, conectando al 80% de los estudiantes que nunca reportan verbalmente su angustia. Ayudamos a las escuelas a construir los datos cuantificables y la pista de evidencia digital que buscan los inspectores."
         },
       ],
     },

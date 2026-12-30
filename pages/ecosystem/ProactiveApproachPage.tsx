@@ -41,8 +41,8 @@ const ProactiveApproachPage: React.FC = () => {
             proactive: {
                 icon: 'Eye' as const,
                 text: es
-                    ? 'Cero puntos ciegos. La EAI detecta cambios de tono y señales de alerta incluso si el alumno intenta minimizar o normalizar su experiencia.'
-                    : 'Zero blind spots. EAI detects tone shifts and warning signals even if the student attempts to downplay or normalise their experience.',
+                    ? 'Menos puntos ciegos. La EAI detecta cambios de tono y señales de alerta incluso si el alumno intenta minimizar o normalizar su experiencia.'
+                    : 'Fewer blind spots. EAI detects tone shifts and warning signals even if the student attempts to downplay or normalise their experience.',
             },
         },
         {
@@ -71,8 +71,8 @@ const ProactiveApproachPage: React.FC = () => {
             proactive: {
                 icon: 'TrendUp' as const,
                 text: es
-                    ? 'Hasta el 40% de la capacidad del personal recuperada. La documentación automatizada libera al DSL hasta 10 horas semanales para la intervención real.'
-                    : 'Up to 40% of staff capacity reclaimed. Automated case documentation frees the DSL up to 10 hours per week for actual intervention.',
+                    ? 'Hasta un 40% estimado de capacidad del personal recuperada (proyección por validar en piloto). La documentación automatizada podría liberar al DSL hasta 10 horas semanales estimadas para la intervención real.'
+                    : 'An estimated up to 40% of staff capacity reclaimed (projection to validate in pilot). Automated case documentation could free the DSL an estimated up to 10 hours per week for actual intervention.',
             },
         },
         {
@@ -101,8 +101,8 @@ const ProactiveApproachPage: React.FC = () => {
             proactive: {
                 icon: 'ShieldCheck' as const,
                 text: es
-                    ? '«Safety by Design» nativo. Cumple automáticamente el deber de cuidado de la OSA y proporciona las pistas de evidencia exactas para inspecciones Ofsted y KCSIE 2026.'
-                    : '"Safety by Design" built-in. Automatically fulfils the OSA Duty of Care and provides the exact evidence trails for Ofsted inspections and KCSIE 2026 compliance.',
+                    ? '«Safety by Design» nativo. Diseñado para apoyar el deber de cuidado de la OSA y proporcionar pistas de evidencia para inspecciones Ofsted y KCSIE 2026.'
+                    : '"Safety by Design" built-in. Designed to support the OSA Duty of Care and provide evidence trails for Ofsted inspections and KCSIE 2026 compliance.',
             },
         },
     ];
