@@ -75,6 +75,7 @@ const Header: React.FC = () => {
                 { name: 'Our Proactive Approach', nameEs: 'Nuestro Enfoque Proactivo', href: '/ecosystem/proactive-approach/' },
                 { name: 'Innovating: Emotional-AI', nameEs: 'Innovando: IA-Emocional', href: '/ecosystem/emotional-ai/' },
                 { name: 'Digital Safety: Privacy & Security', nameEs: 'Seguridad Digital: Privacidad y Seguridad', href: '/ecosystem/privacy-security/' },
+            { name: 'Human-in-the-Loop', nameEs: 'Human-in-the-Loop', href: '/ecosystem/human-in-the-loop' },
             ],
         },
         {

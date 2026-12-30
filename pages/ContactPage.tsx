@@ -26,7 +26,7 @@ const SCHOOL_SIZE_OPTIONS = [
 
 const CONTACT_METHOD_OPTIONS = ['Phone', 'Email', 'No Preference'] as const;
 
-const MARKETING_CONSENT_VALUE = 'Yes, I would like to receive emails with updates, news and promotions from Animikind Ecosystem';
+const MARKETING_CONSENT_VALUE = 'Yes, I would like to receive emails with updates, news and promotions from Animikind Ecosystem (optional)';
 const PRIVACY_CONSENT_VALUE = 'Yes, I agree.';
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -114,13 +114,13 @@ const ContactPage: React.FC = () => {
             setSubmitError(
                 emailIsValid
                     ? (es
-                    ? 'Por favor, completa los campos obligatorios (nombre, apellidos, correo, organización y mensaje) y acepta el consentimiento de privacidad.'
-                    : 'Please complete the required fields (name, email, organisation, and message) and confirm the privacy consent.')
-                : (es
-                    ? 'Por favor, introduce una dirección de correo electrónico válida antes de enviar.'
-                    : 'Please enter a valid email address before submitting.'),
+                        ? 'Por favor, completa los campos obligatorios (nombre, apellidos, correo, organización y mensaje) y acepta el consentimiento de privacidad.'
+                        : 'Please complete the required fields (name, email, organisation, and message) and confirm the privacy consent.')
+                    : (es
+                        ? 'Por favor, introduce una dirección de correo electrónico válida antes de enviar.'
+                        : 'Please enter a valid email address before submitting.'),
             );
-return;
+            return;
         }
 
 setIsSubmitting(true);

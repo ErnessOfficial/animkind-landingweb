@@ -274,7 +274,7 @@ const HomePage: React.FC = () => {
                                 {[
                                     { label: lang === 'en' ? '⚙ Who We Are' : '⚙ Quiénes Somos', href: '/about/origins/' },
                                     { label: lang === 'en' ? '⚙ Our Social Focusing' : '⚙ Nuestro Enfoque Social', href: '/about/social-focusing/' },
-                                    { label: lang === 'en' ? '⚙ Our CPD Accreditation' : '⚙ Nuestra Acreditación CPD', href: '/platforms/animikdemi/' },
+                                    { label: lang === 'en' ? '⚙ Our CPD Accreditation' : '⚙ Nuestra Acreditación CPD', href: '/components/animikdemi/' },
                                 ].map((lnk, i) => (
                                     <Link
                                         key={i}
@@ -355,9 +355,9 @@ const HomePage: React.FC = () => {
                     </div>
                     <div className="grid md:grid-cols-3 gap-8">
                         {[
-                            { name: 'AnImiKind App', desc: lang === 'en' ? 'Proactive safeguarding for students & families' : 'Protección proactiva para estudiantes y familias', href: '/platforms/animikind-app/', img: cloudinaryMedia.home.animikindAppLogo },
-                            { name: 'School Panel', desc: lang === 'en' ? 'Complete wellbeing management for schools' : 'Gestión completa de bienestar para escuelas', href: '/platforms/school-panel/', img: cloudinaryMedia.home.schoolPanelLogo },
-                            { name: 'AnimiKdemi', desc: lang === 'en' ? 'Reflective learning simulator & CPD training' : 'Simulador de aprendizaje reflexivo y formación CPD', href: '/platforms/animikdemi/', img: cloudinaryMedia.home.animikdemiLogo },
+                            { name: 'AnImiKind App', desc: lang === 'en' ? 'Proactive safeguarding for students & families' : 'Protección proactiva para estudiantes y familias', href: '/components/animikind-app/', img: cloudinaryMedia.home.animikindAppLogo },
+                            { name: 'School Panel', desc: lang === 'en' ? 'Complete wellbeing management for schools' : 'Gestión completa de bienestar para escuelas', href: '/components/school-panel/', img: cloudinaryMedia.home.schoolPanelLogo },
+                            { name: 'AnimiKdemi', desc: lang === 'en' ? 'Reflective learning simulator & CPD training' : 'Simulador de aprendizaje reflexivo y formación CPD', href: '/components/animikdemi/', img: cloudinaryMedia.home.animikdemiLogo },
                         ].map((card, idx) => (
                             <Link
                                 key={idx}
