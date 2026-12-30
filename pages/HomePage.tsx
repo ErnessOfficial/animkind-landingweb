@@ -1,15 +1,27 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { Shield, Users, Brain, Play, Gift, ArrowRight } from 'lucide-react';
+import { Shield, Users, Brain, Play, Gift, ArrowRight, BookOpen, Clock, List } from 'lucide-react';
 import { useLanguage } from '../contexts/LanguageContext';
 import { content } from '../content';
 import { BrandIcon } from '../components/BrandIcon';
 import { cloudinaryMedia } from '../data/cloudinaryMedia';
 import PrototypeNoticeBanner from '../components/PrototypeNoticeBanner';
+import { formatBlogDate, getAllBlogPosts, getCategoryMeta } from '../data/blogLoader';
 
 const HomePage: React.FC = () => {
     const { lang } = useLanguage();
+    const es = lang === 'es';
     const t = content[lang];
+
+    const blogPosts = useMemo(() => getAllBlogPosts(), []);
+    const featuredBlogPost = useMemo(
+        () => blogPosts.find((p) => p.featured) || blogPosts[0],
+        [blogPosts]
+    );
+    const indexPreviewPosts = useMemo(
+        () => blogPosts.filter((p) => p.slug !== featuredBlogPost?.slug).slice(0, 5),
+        [blogPosts, featuredBlogPost]
+    );
 
     useEffect(() => {
         document.title = lang === 'en'
@@ -437,52 +449,156 @@ const HomePage: React.FC = () => {
                         </p>
                         <div className="mt-6 flex flex-wrap justify-center gap-3">
                             {[
-                                { label: 'TheKindBlog', href: 'https://www.animikind.com/resources/blog/' },
-                                { label: 'Key Topic Briefs', href: 'https://www.animikind.com/resources/key-topics/' },
-                                { label: 'The Kind-Kit', href: 'https://www.animikind.com/resources/support-tools/' },
+                                { label: 'TheKindBlog', to: '/resources/blog/' },
+                                { label: es ? 'Resúmenes de Temas Clave' : 'Key Topic Briefs', to: '/resources/key-topics/' },
+                                { label: 'The Kind-Kit', to: '/resources/support-tools/' },
                             ].map((item, idx) => (
-                                <a
+                                <Link
                                     key={idx}
-                                    href={item.href}
+                                    to={item.to}
                                     className="px-4 py-2 rounded-full bg-white border border-[#1d4c73]/20 text-[#1d4c73] text-xs font-bold tracking-wide hover:bg-[#1d4c73] hover:text-white transition-all"
                                 >
                                     {item.label}
-                                </a>
+                                </Link>
                             ))}
                         </div>
                     </div>
 
-                    <div className="grid lg:grid-cols-[1.2fr_1fr] gap-6">
-                        {/* Left big panel */}
-                        <div className="bg-white rounded-[2rem] border border-[#1d4c73]/10 p-7 md:p-8 shadow-sm hover:shadow-lg transition-shadow">
-                            <h3 className="text-2xl font-extrabold text-[#1e2c29] tracking-tight mb-3">
-                                Expert Perspectives: TheKindBlog by AnimiKind
-                            </h3>
-                            <p className="text-[#1d4c73]/80 leading-relaxed mb-6">
-                                In-depth blog articles featuring evidence-based reflections on the latest safeguarding trends and emotional well-being research.
-                            </p>
-                            <div className="rounded-2xl overflow-hidden border border-[#e5eaf0] shadow-md mb-6">
-                                <img
-                                    src="https://res.cloudinary.com/djybwowo6/image/upload/v1773149447/blog-miniatura_pzdkpf.png"
-                                    alt="TheKindBlog resources preview"
-                                    className="w-full h-auto object-cover"
-                                />
+                    <div className="grid lg:grid-cols-[1.25fr_1fr] gap-6">
+                        {/* Left big panel — Native TheKindBlog Showcase & Quick Article Index */}
+                        <div className="bg-white rounded-[2rem] border border-[#1d4c73]/10 p-7 md:p-8 shadow-sm hover:shadow-lg transition-shadow flex flex-col justify-between">
+                            <div>
+                                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0dc383]/12 text-[#0b8e60] text-[11px] font-extrabold uppercase tracking-wider">
+                                        <BookOpen className="w-3.5 h-3.5" />
+                                        {es ? `TheKindBlog · ${blogPosts.length} artículos` : `TheKindBlog · ${blogPosts.length} Articles`}
+                                    </span>
+                                    <span className="text-[11px] font-bold text-[#1d4c73]/55 uppercase tracking-wider">
+                                        EN / ES
+                                    </span>
+                                </div>
+
+                                <h3 className="text-2xl font-extrabold text-[#1e2c29] tracking-tight mb-2">
+                                    {es
+                                        ? 'Perspectivas Expertas: TheKindBlog por AnimiKind'
+                                        : 'Expert Perspectives: TheKindBlog by AnimiKind'}
+                                </h3>
+                                <p className="text-[#1d4c73]/80 text-sm leading-relaxed mb-5">
+                                    {es
+                                        ? 'Artículos en profundidad basados en evidencia sobre safeguarding proactivo, bienestar emocional escolar e IA Emocional ética, integrados directamente en esta web.'
+                                        : 'In-depth, evidence-based articles on proactive safeguarding, school emotional wellbeing, and ethical Emotional AI — published natively right here.'}
+                                </p>
+
+                                {/* Featured Article Preview */}
+                                {featuredBlogPost && (() => {
+                                    const loc = es && featuredBlogPost.es ? featuredBlogPost.es : featuredBlogPost.en;
+                                    const cat = getCategoryMeta(featuredBlogPost.category);
+                                    return (
+                                        <Link
+                                            to={`/resources/blog/${featuredBlogPost.slug}/`}
+                                            className="group block rounded-2xl overflow-hidden border border-[#e5eaf0] bg-[#f8fafc] hover:border-[#0dc383]/40 hover:shadow-md transition-all mb-5"
+                                        >
+                                            <div className="grid sm:grid-cols-[190px_1fr] items-stretch">
+                                                <div className="relative h-40 sm:h-auto overflow-hidden bg-[#0b2340]">
+                                                    <img
+                                                        src={featuredBlogPost.coverImage}
+                                                        alt={loc.coverAlt}
+                                                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                                                    />
+                                                    <span className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-[#0b2340]/90 text-[#eec843] text-[10px] font-extrabold uppercase tracking-wider">
+                                                        {es ? 'Destacado' : 'Featured'}
+                                                    </span>
+                                                </div>
+                                                <div className="p-4 flex flex-col justify-between">
+                                                    <div>
+                                                        <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold text-[#1d4c73]/60 mb-1.5">
+                                                            <span className="px-2 py-0.5 rounded-full bg-[#0dc383]/12 text-[#0b8e60] font-bold">
+                                                                {es ? cat.labelEs : cat.labelEn}
+                                                            </span>
+                                                            <span className="inline-flex items-center gap-1">
+                                                                <Clock className="w-3 h-3" />
+                                                                {loc.readingTimeMinutes} min
+                                                            </span>
+                                                        </div>
+                                                        <h4 className="text-base font-extrabold text-[#1e2c29] leading-snug group-hover:text-[#0dc383] transition-colors mb-1.5">
+                                                            {loc.title}
+                                                        </h4>
+                                                        <p className="text-xs text-[#1d4c73]/75 line-clamp-2 leading-relaxed">
+                                                            {loc.excerpt}
+                                                        </p>
+                                                    </div>
+                                                    <span className="mt-2.5 inline-flex items-center gap-1 text-xs font-extrabold text-[#0b8e60] group-hover:text-[#1d4c73] transition-colors">
+                                                        {es ? 'Leer artículo' : 'Read article'}
+                                                        <ArrowRight className="w-3.5 h-3.5" />
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </Link>
+                                    );
+                                })()}
+
+                                {/* Compact Article Index */}
+                                {indexPreviewPosts.length > 0 && (
+                                    <div className="mb-6">
+                                        <div className="flex items-center justify-between mb-2.5">
+                                            <span className="inline-flex items-center gap-1.5 text-xs font-extrabold uppercase tracking-wider text-[#1d4c73]/70">
+                                                <List className="w-3.5 h-3.5 text-[#0dc383]" />
+                                                {es ? 'Índice Rápido de Artículos' : 'Quick Article Index'}
+                                            </span>
+                                            <Link
+                                                to="/resources/blog/#article-index"
+                                                className="text-xs font-bold text-[#0b8e60] hover:text-[#1d4c73] transition-colors"
+                                            >
+                                                {es ? `Ver los ${blogPosts.length} →` : `View all ${blogPosts.length} →`}
+                                            </Link>
+                                        </div>
+                                        <ul className="divide-y divide-[#edf2f7] border border-[#e5eaf0] rounded-xl overflow-hidden bg-white">
+                                            {indexPreviewPosts.map((post) => {
+                                                const loc = es && post.es ? post.es : post.en;
+                                                const cat = getCategoryMeta(post.category);
+                                                return (
+                                                    <li key={post.slug}>
+                                                        <Link
+                                                            to={`/resources/blog/${post.slug}/`}
+                                                            className="group flex items-center justify-between gap-3 px-3.5 py-2.5 hover:bg-[#f4f7fb] transition-colors"
+                                                        >
+                                                            <div className="min-w-0">
+                                                                <p className="text-xs sm:text-sm font-bold text-[#1e2c29] group-hover:text-[#0dc383] transition-colors truncate">
+                                                                    {loc.title}
+                                                                </p>
+                                                                <div className="flex items-center gap-2 text-[11px] text-[#1d4c73]/55 mt-0.5">
+                                                                    <span className="font-semibold text-[#0b8e60]">
+                                                                        {es ? cat.labelEs : cat.labelEn}
+                                                                    </span>
+                                                                    <span>·</span>
+                                                                    <span>{formatBlogDate(post.publishedAt, lang)}</span>
+                                                                </div>
+                                                            </div>
+                                                            <ArrowRight className="w-4 h-4 text-[#1d4c73]/35 group-hover:text-[#0dc383] group-hover:translate-x-0.5 transition-all shrink-0" />
+                                                        </Link>
+                                                    </li>
+                                                );
+                                            })}
+                                        </ul>
+                                    </div>
+                                )}
                             </div>
-                            <div className="flex flex-wrap gap-3">
-                                <a
-                                    href="https://sites.google.com/view/the-kind-blog-animikind/about-thekindblog"
+
+                            <div className="flex flex-wrap gap-3 pt-1">
+                                <Link
+                                    to="/resources/blog/"
                                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0dc383] text-white font-bold text-sm hover:shadow-lg hover:shadow-[#0dc383]/30 transition-all hover:-translate-y-0.5"
                                 >
-                                    Learn more about TheKindBlog
+                                    {es ? 'Explorar TheKindBlog' : 'Explore TheKindBlog'}
                                     <ArrowRight className="w-4 h-4" />
-                                </a>
-                                <a
-                                    href="https://sites.google.com/view/the-kind-blog-animikind/about-thekindblog"
-                                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1d4c73] text-white font-bold text-sm hover:bg-[#0b2340] transition-all hover:-translate-y-0.5"
+                                </Link>
+                                <Link
+                                    to="/resources/blog/#article-index"
+                                    className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#1d4c73]/8 text-[#1d4c73] border border-[#1d4c73]/15 font-bold text-sm hover:bg-[#1d4c73] hover:text-white transition-all hover:-translate-y-0.5"
                                 >
-                                    Go to the Post List
-                                    <ArrowRight className="w-4 h-4" />
-                                </a>
+                                    <List className="w-4 h-4" />
+                                    {es ? 'Índice de Artículos' : 'Article Index'}
+                                </Link>
                             </div>
                         </div>
 
@@ -502,18 +618,18 @@ const HomePage: React.FC = () => {
                                     />
                                 </div>
                                 <div className="flex flex-wrap gap-3">
-                                    <a
-                                        href="https://www.animikind.com/resources/key-topics/"
+                                    <Link
+                                        to="/resources/key-topics/"
                                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0dc383] text-white font-bold text-xs hover:shadow-lg hover:shadow-[#0dc383]/30 transition-all"
                                     >
                                         See all Topics
-                                    </a>
-                                    <a
-                                        href="https://www.animikind.com/resources/key-topics/?autoplay=tour#video-presentations"
+                                    </Link>
+                                    <Link
+                                        to="/resources/key-topics/?autoplay=tour#video-presentations"
                                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1d4c73] text-white font-bold text-xs hover:bg-[#0b2340] transition-all"
                                     >
                                         Watch video
-                                    </a>
+                                    </Link>
                                 </div>
                             </div>
 
@@ -530,13 +646,13 @@ const HomePage: React.FC = () => {
                                         className="h-24 w-auto object-contain"
                                     />
                                 </div>
-                                <a
-                                    href="https://www.animikind.com/resources/support-tools/"
+                                <Link
+                                    to="/resources/support-tools/"
                                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0dc383] text-white font-bold text-sm hover:shadow-lg hover:shadow-[#0dc383]/30 transition-all"
                                 >
                                     Take a look Now
                                     <ArrowRight className="w-4 h-4" />
-                                </a>
+                                </Link>
                             </div>
                         </div>
                     </div>
