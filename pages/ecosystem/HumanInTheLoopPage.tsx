@@ -1,10 +1,16 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useLanguage } from '../../contexts/LanguageContext';
 import PrototypeNoticeBanner from '../../components/PrototypeNoticeBanner';
+import { cloudinaryMedia } from '../../data/cloudinaryMedia';
+
+const HITL_ILLUSTRATION_URL =
+    'https://res.cloudinary.com/djybwowo6/image/upload/f_auto,q_auto,w_1400/v1798596813/Gemini_Generated_Image_88909086af281233_rzrl6x.jpg';
 
 const HumanInTheLoopPage: React.FC = () => {
     const { lang } = useLanguage();
     const es = lang === 'es';
+    const [imgSrc, setImgSrc] = useState(HITL_ILLUSTRATION_URL);
+
     useEffect(() => { document.title = es ? 'Human-in-the-Loop – AnImiKind' : 'Human-in-the-Loop – AnImiKind'; }, [lang]);
     const steps = es ? [
         ['1. Señal débil','La IA detecta cambios de tono y señales tempranas de riesgo.'],
@@ -25,7 +31,23 @@ const HumanInTheLoopPage: React.FC = () => {
             <section className="max-w-4xl mx-auto px-6 py-16">
                 <h1 className="text-4xl font-extrabold text-[#1d4c73] mb-6">Human-in-the-Loop</h1>
                 <p className="text-lg text-[#1d4c73]/80 leading-relaxed mb-10">{es ? 'La IA detecta y propone; la persona decide. Nada se envía a la familia ni a la escuela sin aprobación humana.' : 'The AI detects and proposes; the person decides. Nothing is sent to families or schools without human approval.'}</p>
-                <img src="https://res.cloudinary.com/djybwowo6/image/upload/v1798596813/Gemini_Generated_Image_88909086af281233_rzrl6x.jpg" alt={es ? 'Ilustración del flujo Human-in-the-Loop: la IA detecta y propone, el profesional revisa y aprueba antes de enviar' : 'Illustration of the Human-in-the-Loop flow: the AI detects and proposes, the professional reviews and approves before anything is sent'} loading="lazy" className="w-full rounded-3xl mb-12 shadow-lg" />
+                <figure className="mb-12 rounded-3xl overflow-hidden bg-[#0b2340] border border-[#e5eaf0] shadow-lg">
+                    <div className="aspect-[16/9] w-full overflow-hidden">
+                        <img
+                            src={imgSrc}
+                            alt={es ? 'Ilustración del flujo Human-in-the-Loop: la IA detecta y propone, el profesional revisa y aprueba antes de enviar' : 'Illustration of the Human-in-the-Loop flow: the AI detects and proposes, the professional reviews and approves before anything is sent'}
+                            loading="eager"
+                            decoding="async"
+                            fetchPriority="high"
+                            onError={() => {
+                                if (imgSrc !== cloudinaryMedia.ecosystem.emotionalAiInterfacePrimary) {
+                                    setImgSrc(cloudinaryMedia.ecosystem.emotionalAiInterfacePrimary);
+                                }
+                            }}
+                            className="w-full h-full object-cover"
+                        />
+                    </div>
+                </figure>
                 <div className="space-y-4 mb-12">
                     {steps.map(([t,b]) => (
                         <div key={t} className="p-5 rounded-2xl bg-[#f4f7fb] border border-[#e5eaf0]">

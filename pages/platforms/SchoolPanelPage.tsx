@@ -222,11 +222,11 @@ const SchoolPanelPage: React.FC = () => {
                         <h2 className="text-3xl font-extrabold text-white tracking-tight">
                             {es ? <>El pilar central de la <span className="text-[#0dc383]">integración Tri-App</span></> : <>The central pillar of <span className="text-[#0dc383]">Tri-App integration</span></>}
                         </h2>
-                        <p className="mt-3 text-white/65 max-w-2xl mx-auto">
-                            {es
-                                ? 'El School Panel cierra el bucle de salvaguarda gracias a su sinergia con los otros componentes.'
-                                : 'The School Panel closes the safeguarding loop through its synergy with the other components.'}
-                        </p>
+                            <p className="mt-3 text-white/75 max-w-2xl mx-auto">
+                                {es
+                                    ? 'El School Panel cierra el bucle de salvaguarda gracias a su sinergia con los otros componentes.'
+                                    : 'The School Panel closes the safeguarding loop through its synergy with the other components.'}
+                            </p>
                     </div>
 
                     <div className="grid md:grid-cols-2 gap-6">

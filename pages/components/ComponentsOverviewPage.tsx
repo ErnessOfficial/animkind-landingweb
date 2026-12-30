@@ -60,12 +60,12 @@ const ComponentsOverviewPage: React.FC = () => {
                             ? ['AnimiKind App · Students', 'School Panel · Staff', 'AnimiKdemi · CPD Training']
                             : ['AnimiKind App · Alumnos', 'School Panel · Personal', 'AnimiKdemi · Formación CPD']
                         ).map((tag, i) => (
-                            <span key={i} className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-white/85 text-xs font-semibold">
-                                <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
-                                {tag}
-                            </span>
+                                <span key={i} className="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white/10 border border-white/20 text-white/90 text-xs font-semibold">
+                                    <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
+                                    {tag}
+                                </span>
                         ))}
-                    </div>
+                            </div>
                 </div>
             </section>
 

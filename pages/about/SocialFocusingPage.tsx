@@ -269,7 +269,7 @@ const SocialFocusingPage: React.FC = () => {
                             </div>
                             <div className="text-6xl font-extrabold text-white mb-2 tabular-nums">{identifications.toLocaleString()}</div>
                             <h3 className="text-lg font-bold text-white/90 mb-3">{es ? 'Identificaciones Tempranas' : 'Early Identifications'}</h3>
-                            <p className="text-white/55 text-sm leading-relaxed">{es ? 'Posibles crisis emocionales señaladas proactivamente para intervención anticipada.' : 'Potential emotional crises flagged for proactive, early intervention.'}</p>
+                            <p className="text-white/70 text-sm leading-relaxed">{es ? 'Posibles crisis emocionales señaladas proactivamente para intervención anticipada.' : 'Potential emotional crises flagged for proactive, early intervention.'}</p>
                             <div className="mt-6 flex items-end gap-1 h-10">
                                 {[40, 55, 48, 62, 70, 66, 78, 85, 90, 95, 88, 100].map((h, i) => (
                                     <div key={i} className="flex-1 rounded-sm bg-[#0dc383]/40" style={{ height: `${h}%` }} />
@@ -285,7 +285,7 @@ const SocialFocusingPage: React.FC = () => {
                             </div>
                             <div className="text-6xl font-extrabold text-white mb-2 tabular-nums">{silenceReduction}%</div>
                             <h3 className="text-lg font-bold text-white/90 mb-3">{es ? 'Silencio Desmantelado' : 'Reported Silence Dismantled'}</h3>
-                            <p className="text-white/55 text-sm leading-relaxed mb-6">{es ? 'Reducción de alumnos que no informarían a un adulto sobre acoso.' : 'Reduction in pupils who say they would not tell an adult about bullying.'}</p>
+                            <p className="text-white/70 text-sm leading-relaxed mb-6">{es ? 'Reducción de alumnos que no informarían a un adulto sobre acoso.' : 'Reduction in pupils who say they would not tell an adult about bullying.'}</p>
                             <div className="space-y-3">
                                 <MiniBar pct={statsVisible ? 72 : 0} color="#7eb8d9" label={es ? 'Año 1' : 'Year 1'} />
                                 <MiniBar pct={statsVisible ? 85 : 0} color="#4a90b8" label={es ? 'Año 2' : 'Year 2'} />
@@ -301,7 +301,7 @@ const SocialFocusingPage: React.FC = () => {
                             </div>
                             <div className="text-6xl font-extrabold text-white mb-2 tabular-nums">{wellbeingGain}%</div>
                             <h3 className="text-lg font-bold text-white/90 mb-3">{es ? 'Mejora del Bienestar' : 'Improved Well-being Trends'}</h3>
-                            <p className="text-white/55 text-sm leading-relaxed mb-6">{es ? 'Mejora en el clima emocional escolar basada en datos de estado de ánimo agregados y anónimos.' : 'Improvement in school-wide emotional climate based on aggregated, anonymised mood-check data.'}</p>
+                            <p className="text-white/70 text-sm leading-relaxed mb-6">{es ? 'Mejora en el clima emocional escolar basada en datos de estado de ánimo agregados y anónimos.' : 'Improvement in school-wide emotional climate based on aggregated, anonymised mood-check data.'}</p>
                             <div className="flex items-center gap-5">
                                 <div className="relative w-[90px] h-[90px] shrink-0">
                                     <Donut pct={statsVisible ? wellbeingGain : 0} color="#eec843" />

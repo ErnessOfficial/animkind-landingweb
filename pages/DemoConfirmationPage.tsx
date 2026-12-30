@@ -80,11 +80,11 @@ const DemoConfirmationPage: React.FC = () => {
                     <h1 className="text-4xl md:text-5xl font-extrabold text-white tracking-tight leading-tight mb-4">
                         {es ? 'Tu sesión ha sido confirmada' : 'Your session has been confirmed'}
                     </h1>
-                    <p className="text-white/78 text-lg leading-relaxed max-w-3xl mx-auto">
-                        {es
-                            ? 'Gracias por coordinar una sesión privada con AnImiKind. A continuación puedes revisar los detalles recibidos en esta página.'
-                            : 'Thank you for arranging a private session with AnImiKind. Below you can review the details passed to this page.'}
-                    </p>
+                        <p className="text-white/90 text-lg leading-relaxed max-w-3xl mx-auto">
+                            {es
+                                ? 'Gracias por coordinar una sesión privada con AnImiKind. A continuación puedes revisar los detalles recibidos en esta página.'
+                                : 'Thank you for arranging a private session with AnImiKind. Below you can review the details passed to this page.'}
+                        </p>
                 </div>
             </section>
 

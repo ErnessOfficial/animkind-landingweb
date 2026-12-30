@@ -14,10 +14,7 @@ const HomePage: React.FC = () => {
     const t = content[lang];
 
     const blogPosts = useMemo(() => getAllBlogPosts(), []);
-    const featuredBlogPost = useMemo(
-        () => blogPosts.find((p) => p.featured) || blogPosts[0],
-        [blogPosts]
-    );
+    const featuredBlogPost = useMemo(() => blogPosts[0], [blogPosts]);
     const indexPreviewPosts = useMemo(
         () => blogPosts.filter((p) => p.slug !== featuredBlogPost?.slug).slice(0, 5),
         [blogPosts, featuredBlogPost]
@@ -506,7 +503,7 @@ const HomePage: React.FC = () => {
                                                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                                                     />
                                                     <span className="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-[#0b2340]/90 text-[#eec843] text-[10px] font-extrabold uppercase tracking-wider">
-                                                        {es ? 'Destacado' : 'Featured'}
+                                                        {es ? 'Más reciente' : 'Latest'}
                                                     </span>
                                                 </div>
                                                 <div className="p-4 flex flex-col justify-between">
@@ -633,8 +630,8 @@ const HomePage: React.FC = () => {
                                 </div >
                             </div >
 
-    {/* Right bottom */ }
-    < div className = "bg-white rounded-[2rem] border border-[#1d4c73]/10 p-7 shadow-sm hover:shadow-lg transition-shadow" >
+                            {/* Right bottom */}
+                            < div className="bg-white rounded-[2rem] border border-[#1d4c73]/10 p-7 shadow-sm hover:shadow-lg transition-shadow" >
                                 <h3 className="text-xl font-extrabold text-[#1e2c29] tracking-tight mb-3">The Kind Kit by AnimiKind</h3>
                                 <p className="text-[#1d4c73]/80 text-sm leading-relaxed mb-5">
                                     Access the interactive emotional wellbeing ecosystem from here, with smooth navigation and an experience consistent with the rest of the site.
@@ -659,24 +656,24 @@ const HomePage: React.FC = () => {
                 </div >
             </section >
 
-    {/* CTA Banner */ }
-    < section className = "py-16 bg-[#1e2c29]" >
-        <div className="max-w-4xl mx-auto px-4 text-center">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
-                {lang === 'en' ? "Ready to Transform Your School's Wellbeing?" : '¿Listo para Transformar el Bienestar de tu Escuela?'}
-            </h2>
-            <p className="text-[#f1f4f4]/80 text-lg mb-8 max-w-2xl mx-auto">
-                {lang === 'en'
-                    ? 'Discover how the AnImiKind ecosystem is being prepared for pilot validation to support emotional wellbeing and proactive safeguarding in schools.'
-                    : 'Descubre cómo el ecosistema AnImiKind se está preparando para su validación piloto con el fin de apoyar el bienestar emocional y la salvaguarda proactiva en las escuelas.'}
-            </p>
-            <Link
-                to="/demo/"
-                className="inline-block px-10 py-5 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0bb075] text-white text-xl font-bold hover:shadow-2xl hover:shadow-[#0dc383]/40 transition-all transform hover:-translate-y-1 active:scale-95"
-            >
-                {t.demoSection.buttonText}
-            </Link>
-        </div>
+            {/* CTA Banner */}
+            < section className="py-16 bg-[#1e2c29]" >
+                <div className="max-w-4xl mx-auto px-4 text-center">
+                    <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+                        {lang === 'en' ? "Ready to Transform Your School's Wellbeing?" : '¿Listo para Transformar el Bienestar de tu Escuela?'}
+                    </h2>
+                    <p className="text-[#f1f4f4]/80 text-lg mb-8 max-w-2xl mx-auto">
+                        {lang === 'en'
+                            ? 'Discover how the AnImiKind ecosystem is being prepared for pilot validation to support emotional wellbeing and proactive safeguarding in schools.'
+                            : 'Descubre cómo el ecosistema AnImiKind se está preparando para su validación piloto con el fin de apoyar el bienestar emocional y la salvaguarda proactiva en las escuelas.'}
+                    </p>
+                    <Link
+                        to="/demo/"
+                        className="inline-block px-10 py-5 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0bb075] text-white text-xl font-bold hover:shadow-2xl hover:shadow-[#0dc383]/40 transition-all transform hover:-translate-y-1 active:scale-95"
+                    >
+                        {t.demoSection.buttonText}
+                    </Link>
+                </div>
             </section >
         </>
     );

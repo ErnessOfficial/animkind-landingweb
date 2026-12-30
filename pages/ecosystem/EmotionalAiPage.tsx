@@ -198,7 +198,7 @@ const EmotionalAiPage: React.FC = () => {
                                         </div>
                                         <div>
                                             <p className="text-white font-bold text-sm mb-1">{pt.title}</p>
-                                            <p className="text-white/65 text-sm leading-relaxed">{pt.body}</p>
+                                            <p className="text-white/75 text-sm leading-relaxed">{pt.body}</p>
                                         </div>
                                     </div>
                                 ))}

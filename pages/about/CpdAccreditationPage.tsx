@@ -190,7 +190,7 @@ const CpdAccreditationPage: React.FC = () => {
                                 ).map((point, i) => (
                                     <div key={i} className="flex items-start gap-3">
                                         <BrandIcon name="CheckCircle" color="gold" size={20} weight="fill" />
-                                        <span className="text-white/85 text-sm leading-relaxed font-medium">{point}</span>
+                                        <span className="text-white/90 text-sm leading-relaxed font-medium">{point}</span>
                                     </div>
                                 ))}
                             </div>

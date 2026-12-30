@@ -284,7 +284,7 @@ const AnimikindAppPage: React.FC = () => {
                                     </div>
                                     <span className="text-[11px] font-extrabold tracking-widest uppercase text-white/50">{card.label}</span>
                                     <h3 className="text-xl font-extrabold text-white">{card.title}</h3>
-                                    <p className="text-white/55 text-sm">{card.subtitle}</p>
+                                    <p className="text-white/70 text-sm">{card.subtitle}</p>
                                     <ul className="mt-3 space-y-2 w-full">
                                         {card.features.map((f, j) => (
                                             <li key={j} className="flex items-center gap-2 text-sm text-white/80 font-medium">

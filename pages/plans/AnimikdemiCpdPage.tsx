@@ -189,7 +189,7 @@ const AnimikdemiCpdPage: React.FC = () => {
                                 ].map((s, i) => (
                                     <div key={i} className="rounded-2xl p-5 border border-white/15 text-center" style={{ background: 'rgba(255,255,255,0.07)' }}>
                                         <p className="text-3xl font-extrabold text-[#eec843]">{s.val}<span className="text-lg ml-1">{s.unit}</span></p>
-                                        <p className="text-white/55 text-xs font-semibold mt-1">{s.label}</p>
+                                        <p className="text-white/70 text-xs font-semibold mt-1">{s.label}</p>
                                     </div>
                                 ))}
                             </div>
