@@ -262,7 +262,7 @@ const HomePage: React.FC = () => {
                                 {[
                                     { label: lang === 'en' ? '⚙ Who We Are' : '⚙ Quiénes Somos', href: '/about/origins/' },
                                     { label: lang === 'en' ? '⚙ Our Social Focusing' : '⚙ Nuestro Enfoque Social', href: '/about/social-focusing/' },
-                                    { label: lang === 'en' ? '⚙ Our CPD Accreditation' : '⚙ Nuestra Acreditación CPD', href: '/platforms/animikdemi/' },
+                                    { label: lang === 'en' ? '⚙ Our CPD Accreditation' : '⚙ Nuestra Acreditación CPD', href: '/components/animikdemi/' },
                                 ].map((lnk, i) => (
                                     <Link
                                         key={i}
@@ -343,9 +343,9 @@ const HomePage: React.FC = () => {
                     </div>
                     <div className="grid md:grid-cols-3 gap-8">
                         {[
-                            { name: 'AnImiKind App', desc: lang === 'en' ? 'Proactive safeguarding for students & families' : 'Protección proactiva para estudiantes y familias', href: '/platforms/animikind-app/', img: cloudinaryMedia.home.animikindAppLogo },
-                            { name: 'School Panel', desc: lang === 'en' ? 'Complete wellbeing management for schools' : 'Gestión completa de bienestar para escuelas', href: '/platforms/school-panel/', img: cloudinaryMedia.home.schoolPanelLogo },
-                            { name: 'AnimiKdemi', desc: lang === 'en' ? 'Reflective learning simulator & CPD training' : 'Simulador de aprendizaje reflexivo y formación CPD', href: '/platforms/animikdemi/', img: cloudinaryMedia.home.animikdemiLogo },
+                            { name: 'AnImiKind App', desc: lang === 'en' ? 'Proactive safeguarding for students & families' : 'Protección proactiva para estudiantes y familias', href: '/components/animikind-app/', img: cloudinaryMedia.home.animikindAppLogo },
+                            { name: 'School Panel', desc: lang === 'en' ? 'Complete wellbeing management for schools' : 'Gestión completa de bienestar para escuelas', href: '/components/school-panel/', img: cloudinaryMedia.home.schoolPanelLogo },
+                            { name: 'AnimiKdemi', desc: lang === 'en' ? 'Reflective learning simulator & CPD training' : 'Simulador de aprendizaje reflexivo y formación CPD', href: '/components/animikdemi/', img: cloudinaryMedia.home.animikdemiLogo },
                         ].map((card, idx) => (
                             <Link
                                 key={idx}
@@ -437,9 +437,9 @@ const HomePage: React.FC = () => {
                         </p>
                         <div className="mt-6 flex flex-wrap justify-center gap-3">
                             {[
-                                { label: 'TheKindBlog', href: 'https://www.animikind.com/resources/blog/' },
-                                { label: 'Key Topic Briefs', href: 'https://www.animikind.com/resources/key-topics/' },
-                                { label: 'The Kind-Kit', href: 'https://www.animikind.com/resources/support-tools/' },
+                                { label: 'TheKindBlog', href: '/resources/blog' },
+                                { label: 'Key Topic Briefs', href: '/resources/key-topics' },
+                                { label: 'The Kind-Kit', href: '/resources/support-tools' },
                             ].map((item, idx) => (
                                 <a
                                     key={idx}
@@ -503,13 +503,13 @@ const HomePage: React.FC = () => {
                                 </div>
                                 <div className="flex flex-wrap gap-3">
                                     <a
-                                        href="https://www.animikind.com/resources/key-topics/"
+                                        href="/resources/key-topics"
                                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0dc383] text-white font-bold text-xs hover:shadow-lg hover:shadow-[#0dc383]/30 transition-all"
                                     >
                                         See all Topics
                                     </a>
                                     <a
-                                        href="https://www.animikind.com/resources/key-topics/?autoplay=tour#video-presentations"
+                                        href="/resources/key-topics?autoplay=tour#video-presentations"
                                         className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#1d4c73] text-white font-bold text-xs hover:bg-[#0b2340] transition-all"
                                     >
                                         Watch video
@@ -531,7 +531,7 @@ const HomePage: React.FC = () => {
                                     />
                                 </div>
                                 <a
-                                    href="https://www.animikind.com/resources/support-tools/"
+                                    href="/resources/support-tools"
                                     className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#0dc383] text-white font-bold text-sm hover:shadow-lg hover:shadow-[#0dc383]/30 transition-all"
                                 >
                                     Take a look Now
