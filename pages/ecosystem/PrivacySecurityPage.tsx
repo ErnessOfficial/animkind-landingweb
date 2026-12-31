@@ -49,8 +49,8 @@ const PrivacySecurityPage: React.FC = () => {
                     </h1>
                     <p className="text-white/80 text-lg leading-relaxed max-w-2xl mx-auto mb-8">
                         {es
-                            ? 'No solo monitorizamos a los alumnos — los empoderamos. AnimiKind integra detección IA en tiempo real, comunicación automatizada con tutores y cumplimiento legal riguroso en una red de seguridad digital de 360°.'
-                            : "We don't just monitor students — we empower them. AnimiKind integrates real-time AI detection, automated caregiver communication, and rigorous legal compliance into a 360° digital safety net."}
+                        ? 'No monitorizamos a los alumnos — los empoderamos. AnimiKind combina Inteligencia Artificial Ética basada en taxonomía, consentimiento activo liderado por el estudiante y salvaguardia con supervisión humana (Human-in-the-Loop) en una red de seguridad digital unificada.'
+                            : 'We don’t monitor students — we empower them. AnimiKind combines taxonomy-based Ethical AI, student-led active consent, and human-in-the-loop safeguarding into a unified digital safety net.'}
                     </p>
                     <div className="flex flex-wrap items-center justify-center gap-3">
                         {(es
@@ -513,30 +513,30 @@ const PrivacySecurityPage: React.FC = () => {
                                     ? 'Inteligencia Artificial Ética (EAI): Detección Temprana Basada en Taxonomía'
                                     : 'Ethical Artificial Intelligence (EAI): Taxonomy-Based Early Detection'}
                             </h2>
-                                <p className="text-[#1d4c73]/80 leading-relaxed text-base md:text-lg">
-                                    {es
+                            <p className="text-[#1d4c73]/80 leading-relaxed text-base md:text-lg">
+                                {es
                                     ? 'Las herramientas tradicionales de seguridad digital suelen depender del filtrado por palabras clave o esperar a que el estudiante presente una queja formal. En esta fase piloto, AnimiKind propone un enfoque distinto: un espacio de acompañamiento voluntario en la AnimiKind App (mediante el chat con la IA y el diario emocional) orientado a identificar posibles indicios de riesgo de forma temprana y no diagnóstica.'
                                     : 'Traditional digital safety tools often rely on keyword filtering or wait for the student to submit a formal complaint. In this pilot phase, AnimiKind proposes a different approach: a voluntary support space within the AnimiKind App (through the AI chat and emotional diary) designed to identify potential early risk cues in a non-diagnostic manner.'}
-                                </p>
-                                <div className="space-y-4">
-                                    {[
-                                        {
-                                            icon: 'Brain' as const, color: 'green' as const,
-                                            title: es
-                                                ? 'Contraste con Señales de Riesgo («Crisis Silenciosa»)'
-                                                : 'Cross-Referencing Risk Cues ("Silent Crisis")',
-                                            body: es
+                            </p>
+                            <div className="space-y-4">
+                                {[
+                                    {
+                                        icon: 'Brain' as const, color: 'green' as const,
+                                        title: es
+                                            ? 'Contraste con Señales de Riesgo («Crisis Silenciosa»)'
+                                            : 'Cross-Referencing Risk Cues ("Silent Crisis")',
+                                        body: es
                                             ? 'A partir de las interacciones del estudiante, la EAI analiza el contexto y contrasta la información con los criterios base del instrumento propietario «Taxonomía de conductas y situaciones asociadas a Bullying y Cyberbullying». Este proceso busca identificar indicadores sutiles de posible angustia emocional o situaciones compatibles con acoso y ciberacoso, incluso cuando el estudiante tiende a minimizarlos o normalizarlos.'
                                             : 'From the student\'s voluntary interactions, EAI analyses context and cross-references information against the core criteria of our proprietary instrument, the "Taxonomy of Behaviours and Situations Associated with Bullying and Cyberbullying." This process seeks to surface subtle indicators of potential emotional distress or situations consistent with bullying and cyberbullying, even when a student tends to minimise or normalise them.',
                                     },
                                     {
                                         icon: 'Heartbeat' as const, color: 'gold' as const,
-                                    title: es
-                                    ? 'Informes Referenciales, Soporte y Escalada con Consentimiento'
-                                    : 'Referential Reports, Support & Consent-Based Escalation',
-                                    body: es
-                                    ? 'Cuando se detecta una coincidencia con algún factor de riesgo de la taxonomía, la IA no emite diagnósticos ni ejecuta acciones autónomas: genera un informe referencial y argumentado y abre una incidencia dentro de la app. En paralelo, ofrece pautas básicas de bienestar y autocuidado, y recomienda al estudiante compartir el reporte con el School Panel. La escalada hacia el centro educativo solo se activa con el consentimiento expreso del estudiante, momento en el que el personal docente valida la información y decide si inicia un protocolo de intervención asistido (Human-in-the-Loop).'
-                                    : 'When a match with a taxonomy risk factor is detected, the AI neither issues diagnoses nor takes autonomous action: it generates a reasoned referential report and opens a case record inside the app. In parallel, it offers foundational wellbeing and self-care guidance and recommends sharing the report with the School Panel. Escalation to the school is only triggered with the student\'s explicit consent, at which point school staff validate the information and decide whether to initiate an assisted intervention protocol (Human-in-the-Loop).',
+                                        title: es
+                                            ? 'Informes Referenciales, Soporte y Escalada con Consentimiento'
+                                            : 'Referential Reports, Support & Consent-Based Escalation',
+                                        body: es
+                                            ? 'Cuando se detecta una coincidencia con algún factor de riesgo de la taxonomía, la IA no emite diagnósticos ni ejecuta acciones autónomas: genera un informe referencial y argumentado y abre una incidencia dentro de la app. En paralelo, ofrece pautas básicas de bienestar y autocuidado, y recomienda al estudiante compartir el reporte con el School Panel. La escalada hacia el centro educativo solo se activa con el consentimiento expreso del estudiante, momento en el que el personal docente valida la información y decide si inicia un protocolo de intervención asistido (Human-in-the-Loop).'
+                                            : 'When a match with a taxonomy risk factor is detected, the AI neither issues diagnoses nor takes autonomous action: it generates a reasoned referential report and opens a case record inside the app. In parallel, it offers foundational wellbeing and self-care guidance and recommends sharing the report with the School Panel. Escalation to the school is only triggered with the student\'s explicit consent, at which point school staff validate the information and decide whether to initiate an assisted intervention protocol (Human-in-the-Loop).',
                                     },
                                 ].map((pt, i) => (
                                     <div key={i} className="flex items-start gap-4 p-5 rounded-2xl bg-[#f4f7fb] border border-[#e5eaf0] hover:shadow-md transition-shadow animate-fadeSlideUp" style={{ animationDelay: `${i * 100}ms` }}>
@@ -549,7 +549,7 @@ const PrivacySecurityPage: React.FC = () => {
                                         </div>
                                     </div>
                                 ))}
-                                </div>
+                            </div>
                         </div>
 
                         {/* Visual: floating shield with EAI nodes */}
@@ -781,34 +781,34 @@ const PrivacySecurityPage: React.FC = () => {
 
                         {/* Bottom white band — buttons + compliance strips */}
                         <div className="bg-white px-10 pt-10 pb-12 flex flex-col items-center gap-8">
-                                {/* Action button */}
-                                <div className="flex justify-center">
-                                    <Link
-                                        to="/ecosystem/unified-safeguarding/"
-                                        className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all transform hover:-translate-y-1 shadow-md"
-                                    >
-                                        <BrandIcon name="Network" color="green" size={18} weight="bold" />
-                                        {es ? 'Ver Protección Unificada' : 'View Unified Safeguarding'}
-                                    </Link>
-                                </div>
-
-                                {/* Compliance badges row */}
-                                <div className="flex flex-wrap justify-center gap-3">
-                                    {['UK GDPR', 'OSA 2023', 'KCSIE 2026', "Children's Code", 'CPD #788968', 'Ofsted Ready'].map((badge, i) => (
-                                        <span key={i} className="flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#f4f7fb] border border-[#e5eaf0] text-[#1d4c73] text-xs font-bold shadow-sm">
-                                            <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
-                                            {badge}
-                                        </span>
-                                    ))}
-                                </div>
-
-                                <p className="text-[#1d4c73]/40 text-xs text-center">
-                                    {es ? 'AnimiKind — Red de Seguridad Emocional Digital · 360° · Diseñado para el sector educativo del RU' : 'AnimiKind — Digital Emotional Safety Net · 360° · Designed for the UK Education Sector'}
-                                </p>
+                            {/* Action button */}
+                            <div className="flex justify-center">
+                                <Link
+                                    to="/ecosystem/unified-safeguarding/"
+                                    className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all transform hover:-translate-y-1 shadow-md"
+                                >
+                                    <BrandIcon name="Network" color="green" size={18} weight="bold" />
+                                    {es ? 'Ver Protección Unificada' : 'View Unified Safeguarding'}
+                                </Link>
                             </div>
 
+                            {/* Compliance badges row */}
+                            <div className="flex flex-wrap justify-center gap-3">
+                                {['UK GDPR', 'OSA 2023', 'KCSIE 2026', "Children's Code", 'CPD #788968', 'Ofsted Ready'].map((badge, i) => (
+                                    <span key={i} className="flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#f4f7fb] border border-[#e5eaf0] text-[#1d4c73] text-xs font-bold shadow-sm">
+                                        <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
+                                        {badge}
+                                    </span>
+                                ))}
+                            </div>
+
+                            <p className="text-[#1d4c73]/40 text-xs text-center">
+                                {es ? 'AnimiKind — Red de Seguridad Emocional Digital · 360° · Diseñado para el sector educativo del RU' : 'AnimiKind — Digital Emotional Safety Net · 360° · Designed for the UK Education Sector'}
+                            </p>
                         </div>
+
                     </div>
+                </div>
             </section>
 
         </div>
