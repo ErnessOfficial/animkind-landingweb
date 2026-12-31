@@ -80,51 +80,325 @@ const PrivacySecurityPage: React.FC = () => {
             {/* ══ SECTION 1 — CONTEXT: PARADIGM SHIFT ══ */}
             <section className="py-20 bg-white">
                 <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
+                    {/* Introduction outside container */}
+                    <div className="max-w-4xl mx-auto text-center mb-12 animate-fadeSlideUp">
+                        <span className="inline-block px-4 py-1.5 rounded-full bg-[#0dc383]/10 border border-[#0dc383]/25 text-[#0b8e60] text-xs font-bold tracking-widest uppercase mb-4">
+                            {es ? 'El Nuevo Paradigma E-AI' : 'The New E-AI Paradigm'}
+                        </span>
+                        <p className="text-lg md:text-xl text-[#1e2c29] leading-relaxed font-medium">
+                            {es
+                                ? 'El nuevo paradigma de la Inteligencia Artificial Emocional (E-AI) de AnimiKind busca romper con los sistemas tradicionales de salvaguardia escolar (basados en el filtrado reactivo por palabras clave) para instaurar un modelo Proactivo basado en un enfoque predictivo, preventivo y centrado en la persona, diseñado esencialmente para la identificación temprana de conductas y situaciones que representen un potencial riesgo asociados al bullying y cyberbullying.'
+                                : "AnimiKind's new Emotional Artificial Intelligence (E-AI) paradigm seeks to move beyond traditional school safeguarding systems (reliant on reactive keyword filtering) to establish a Proactive model built on a predictive, preventive, and person-centred approach — designed essentially for the early identification of behaviours and situations representing potential risk associated with bullying and cyberbullying."}
+                        </p>
+                    </div>
+
                     <div className="grid lg:grid-cols-2 gap-0 rounded-[2rem] overflow-hidden shadow-2xl border border-[#e5eaf0]">
 
                         {/* Left — dark panel */}
-                        <div className="bg-[#1d4c73] p-12 lg:p-16 flex flex-col justify-center gap-7">
+                        <div className="bg-[#1d4c73] p-10 lg:p-14 flex flex-col justify-center gap-6">
                             <div className="flex items-center gap-4">
                                 <IconBadge name="ShieldCheck" color="green" size="lg" bg="rgba(13,195,131,0.15)" />
-                                <h2 className="text-3xl font-extrabold text-white tracking-tight">
-                                    {es ? 'El Cambio de Paradigma' : 'The Paradigm Shift'}
+                                <h2 className="text-2xl md:text-3xl font-extrabold text-white tracking-tight leading-snug">
+                                    {es
+                                        ? 'Del Keyword-Matching a la Prosodia Afectiva'
+                                        : 'From Keyword-Matching to Affective Prosody'}
                                 </h2>
                             </div>
-                            <p className="text-white/80 text-lg leading-relaxed">
+                            <p className="text-white/90 text-base md:text-lg leading-relaxed">
                                 {es
-                                    ? 'La seguridad digital dentro del ecosistema AnimiKind está diseñada alrededor del concepto de «Red de Seguridad Emocional Digital». Cambia fundamentalmente el modelo de gestión reactiva de crisis — donde las herramientas actúan como simples archivadores de daños ocurridos — a un modelo de prevención proactivo basado en datos.'
-                                    : "AnimiKind's digital safety is architected around the concept of a \"Digital Emotional Safety Net.\" It fundamentally shifts the paradigm from reactive crisis management — where tools merely act as filing cabinets for harm already done — to proactive, data-driven prevention."}
+                                    ? 'Los sistemas State-of-the-Art tradicionales basados en palabras clave sufren de un alto volumen de falsos positivos y no logran detectar los casos silenciosos de acoso o angustia.'
+                                    : 'Traditional State-of-the-Art keyword-based systems suffer from a high volume of false positives and fail to detect silent cases of bullying or emotional distress.'}
                             </p>
-                            <div className="rounded-2xl bg-[#0dc383]/15 border border-[#0dc383]/30 p-5">
-                                <p className="text-white/90 text-sm leading-relaxed italic font-medium">
-                                    {es
-                                        ? '"AnimiKind no solo monitoriza a los alumnos: los empodera. Integra detección IA en tiempo real, comunicación automatizada con cuidadores y cumplimiento legal riguroso, creando una red de seguridad de 360° que previene la escalada del daño."'
-                                        : '"AnimiKind does not just monitor students; it empowers them. By integrating real-time AI detection, automated caregiver communication, and rigorous legal compliance, it creates a 360° safety net that prevents harm from escalating."'}
-                                </p>
+                            <div className="space-y-4">
+                                <div className="rounded-2xl bg-[#0dc383]/15 border border-[#0dc383]/30 p-5">
+                                    <h3 className="text-[#0dc383] text-sm font-extrabold uppercase tracking-wider mb-1.5">
+                                        {es
+                                            ? 'Innovación mediante Prosodia Afectiva Longitudinal'
+                                            : 'Innovation via Longitudinal Affective Prosody'}
+                                    </h3>
+                                    <p className="text-white/90 text-sm leading-relaxed">
+                                        {es
+                                            ? 'AnimiKind utiliza el motor E-AI (modelos fundacionales ajustados con PEFT/LoRA) para evaluar la capa afectiva y los patrones emocionales a lo largo del tiempo, identificando cambios sutiles en el tono o retraimiento emocional.'
+                                            : 'AnimiKind uses the E-AI engine (foundational models fine-tuned with PEFT/LoRA) to evaluate the affective layer and emotional patterns over time, identifying subtle shifts in tone or emotional withdrawal.'}
+                                    </p>
+                                </div>
+                                <div className="rounded-2xl bg-white/10 border border-white/20 p-5">
+                                    <h3 className="text-[#eec843] text-sm font-extrabold uppercase tracking-wider mb-1.5">
+                                        {es
+                                            ? 'Reducción de la fricción operativa'
+                                            : 'Reducing Operational Friction'}
+                                    </h3>
+                                    <p className="text-white/90 text-sm leading-relaxed">
+                                        {es
+                                            ? 'Al analizar el contexto y la evolución longitudinal, el sistema busca filtrar el ruido cotidiano para reducir las falsas alarmas que saturan a los equipos escolares.'
+                                            : 'By analysing context and longitudinal evolution, the system seeks to filter everyday noise in order to reduce the false alarms that overwhelm school teams.'}
+                                    </p>
+                                </div>
                             </div>
                         </div>
 
                         {/* Right — stat cards */}
-                        <div className="bg-[#f4f7fb] p-12 lg:p-16 flex flex-col justify-center gap-5">
+                        <div className="bg-[#f4f7fb] p-10 lg:p-14 flex flex-col justify-center gap-4">
                             <h3 className="text-xl font-bold text-[#1e2c29] mb-1">
                                 {es ? 'Por qué Importa' : 'Why It Matters'}
                             </h3>
                             {[
-                                { val: '20%', label: es ? 'del abuso online nunca se denuncia verbalmente' : 'of online abuse never verbally reported', icon: 'EyeSlash' as const, color: 'navy' as const },
-                                { val: '25%+', label: es ? 'de alumnos RU reportan acoso (2024–25)' : 'of UK pupils report being bullied (2024–25)', icon: 'Warning' as const, color: 'green' as const },
-                                { val: '100%', label: es ? 'alineación con KCSIE 2026 y OSA' : 'alignment with KCSIE 2026 & OSA', icon: 'ShieldCheck' as const, color: 'navy' as const },
-                                { val: '40%', label: es ? 'capacidad del personal DSL recuperada' : 'DSL staff capacity reclaimed', icon: 'TrendUp' as const, color: 'green' as const },
+                                {
+                                    val: es ? '~18,1%' : '~18.1%',
+                                    label: es
+                                        ? 'Cerca del 18,1% de los niños, niñas y adolescentes que sufren acoso online no se lo cuentan a nadie.'
+                                        : 'Around 18.1% of children and young people experiencing online bullying do not tell anyone.',
+                                    source: 'ONS, 2024',
+                                    icon: 'EyeSlash' as const,
+                                    color: 'navy' as const,
+                                    badge: null,
+                                },
+                                {
+                                    val: '21%–25%',
+                                    label: es
+                                        ? 'En Inglaterra, el 21% del alumnado de secundaria (Years 7–13) —y hasta el 25% en Key Stage 3— reportó haber sufrido acoso en los últimos 12 meses.'
+                                        : 'In England, 21% of secondary pupils (Years 7–13) — and up to 25% in Key Stage 3 — reported experiencing bullying in the previous 12 months.',
+                                    source: 'DfE, 2025',
+                                    icon: 'Warning' as const,
+                                    color: 'green' as const,
+                                    badge: null,
+                                },
+                                {
+                                    val: '55%',
+                                    label: es
+                                        ? 'Más de la mitad (55%) de los DSLs describen su carga de trabajo como un riesgo estratégico significativo.'
+                                        : 'More than half (55%) of DSLs describe their workload as a significant strategic risk.',
+                                    source: es ? 'Education News, mayo 2026' : 'Education News, May 2026',
+                                    icon: 'ShieldCheck' as const,
+                                    color: 'navy' as const,
+                                    badge: null,
+                                },
+                                {
+                                    val: es ? 'Hasta 40%' : 'Up to 40%',
+                                    label: es
+                                        ? 'Objetivo de AnimiKind: recuperar hasta un 40% de capacidad administrativa en los DSLs reduciendo falsos positivos, un indicador que se medirá durante la fase piloto.'
+                                        : 'AnimiKind target: reclaim up to 40% of DSL administrative capacity by reducing false positives — an indicator to be measured during the pilot phase.',
+                                    source: es ? 'Indicador objetivo · Fase Piloto' : 'Target KPI · Pilot Phase',
+                                    icon: 'TrendUp' as const,
+                                    color: 'green' as const,
+                                    badge: es ? 'Objetivo Piloto' : 'Pilot Target',
+                                },
                             ].map((s, i) => (
-                                <div key={i} className="flex items-center gap-4 bg-white rounded-2xl p-4 border border-[#e5eaf0] shadow-sm hover:shadow-md transition-shadow animate-fadeSlideUp" style={{ animationDelay: `${i * 70}ms` }}>
-                                    <IconBadge name={s.icon} color={s.color} size="sm" />
-                                    <div>
-                                        <span className="text-2xl font-extrabold text-[#1e2c29]">{s.val}</span>
-                                        <p className="text-xs text-[#1d4c73]/65 font-semibold leading-tight mt-0.5">{s.label}</p>
+                                <div key={i} className="flex items-start gap-4 bg-white rounded-2xl p-4 border border-[#e5eaf0] shadow-sm hover:shadow-md transition-shadow animate-fadeSlideUp" style={{ animationDelay: `${i * 70}ms` }}>
+                                    <div className="mt-0.5 flex-shrink-0">
+                                        <IconBadge name={s.icon} color={s.color} size="sm" />
+                                    </div>
+                                    <div className="flex-1 min-w-0">
+                                        <div className="flex flex-wrap items-center gap-2">
+                                            <span className="text-2xl font-extrabold text-[#1e2c29]">{s.val}</span>
+                                            {s.badge && (
+                                                <span className="px-2.5 py-0.5 rounded-full bg-[#0dc383]/10 border border-[#0dc383]/30 text-[#0b8e60] text-[10px] font-extrabold uppercase tracking-wider">
+                                                    {s.badge}
+                                                </span>
+                                            )}
+                                        </div>
+                                        <p className="text-xs text-[#1d4c73]/80 font-medium leading-relaxed mt-1">{s.label}</p>
+                                        <p className="text-[11px] text-[#1d4c73]/50 font-semibold mt-1">{s.source}</p>
                                     </div>
                                 </div>
                             ))}
+                            <p className="text-[11px] text-[#1d4c73]/60 leading-relaxed pt-2 border-t border-[#dfe6ee]">
+                                {es
+                                    ? 'Fuentes: Office for National Statistics (ONS, 2024); Department for Education (DfE, 2025); Education News (mayo 2026). El indicador de recuperación de capacidad DSL (hasta 40%) corresponde al objetivo a validar durante la fase piloto de AnimiKind.'
+                                    : 'Sources: Office for National Statistics (ONS, 2024); Department for Education (DfE, 2025); Education News (May 2026). The DSL administrative capacity target (up to 40%) is a pilot-phase validation metric.'}
+                            </p>
                         </div>
 
+                    </div>
+                </div>
+            </section>
+
+            {/* ══ SECTION 1B — EAI PARADIGM OPERATION (PILOT FOCUS) ══ */}
+            <section className="py-20 bg-gradient-to-b from-[#f4f7fb] via-[#f8fafc] to-white border-t border-[#e5eaf0]">
+                <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
+                    {/* Header */}
+                    <div className="text-center max-w-4xl mx-auto mb-12 animate-fadeSlideUp">
+                        <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#0dc383]/10 border border-[#0dc383]/25 text-[#0b8e60] text-xs font-bold tracking-widest uppercase mb-4">
+                            <BrandIcon name="Brain" color="green" size={13} weight="bold" />
+                            {es ? 'Enfoque para Piloto' : 'Pilot Focus'}
+                        </span>
+                        <h2 className="text-3xl md:text-4xl font-extrabold text-[#1e2c29] tracking-tight">
+                            {es
+                                ? 'Funcionamiento del Paradigma EAI de AnimiKind'
+                                : "How AnimiKind's EAI Paradigm Operates"}
+                        </h2>
+                        <p className="mt-3 text-[#1d4c73]/75 text-base md:text-lg leading-relaxed">
+                            {es
+                                ? 'Arquitectura operativa diseñada para validación piloto: análisis afectivo longitudinal, valoración no diagnóstica y control humano en cada decisión.'
+                                : 'Operational architecture designed for pilot validation: longitudinal affective analysis, non-diagnostic risk framing, and human oversight at every step.'}
+                        </p>
+                    </div>
+
+                    {/* 3 Foundational Pillars */}
+                    <div className="grid md:grid-cols-3 gap-6 mb-12">
+                        {[
+                            {
+                                icon: 'TrendUp' as const,
+                                color: 'green' as const,
+                                accentHex: '#0dc383',
+                                title: es ? 'Reducción de la fricción operativa' : 'Reducing Operational Friction',
+                                body: es
+                                    ? 'El análisis contextual y longitudinal de la IA busca filtrar el ruido cotidiano y reducir de forma significativa las falsas alarmas que saturan a los equipos escolares.'
+                                    : 'Contextual and longitudinal AI analysis is designed to filter everyday noise and significantly reduce the false alarms that overwhelm school teams.',
+                            },
+                            {
+                                icon: 'Brain' as const,
+                                color: 'navy' as const,
+                                accentHex: '#1d4c73',
+                                title: es ? 'Modelo de Inteligencia Artificial Ética (EAI)' : 'Ethical Artificial Intelligence (EAI) Model',
+                                body: es
+                                    ? 'Se fundamenta en la «Taxonomía de conductas y situaciones asociadas a Bullying y Cyberbullying» para evaluar riesgos bajo principios de empatía, objetividad, legalidad y seguridad, emitiendo valoraciones no diagnósticas.'
+                                    : 'Grounded in the "Taxonomy of Behaviours and Situations Associated with Bullying and Cyberbullying" to assess potential risks under principles of empathy, objectivity, legality, and safety, issuing non-diagnostic assessments.',
+                            },
+                            {
+                                icon: 'ShieldCheck' as const,
+                                color: 'green' as const,
+                                accentHex: '#0dc383',
+                                title: es ? 'Fase de Detección Temprana' : 'Early Detection Phase',
+                                body: es
+                                    ? 'Primer paso del flujo operativo de cuatro fases que inicia de forma voluntaria en la aplicación AnimiKind y que será evaluado junto a centros educativos durante la fase piloto.'
+                                    : 'The opening stage of a four-phase operational workflow initiated voluntarily inside the AnimiKind App and designed to be validated with schools during the pilot phase.',
+                            },
+                        ].map((pillar, i) => (
+                            <div
+                                key={i}
+                                className="group bg-white rounded-[1.75rem] p-7 border border-[#e5eaf0] shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 animate-fadeSlideUp flex flex-col"
+                                style={{ animationDelay: `${i * 80}ms` }}
+                            >
+                                <div className="mb-4">
+                                    <IconBadge name={pillar.icon} color={pillar.color} size="md" />
+                                </div>
+                                <h3 className="text-lg font-extrabold text-[#1e2c29] mb-2.5 leading-snug">
+                                    {pillar.title}
+                                </h3>
+                                <p className="text-sm text-[#1d4c73]/75 leading-relaxed flex-1">
+                                    {pillar.body}
+                                </p>
+                                <div
+                                    className="mt-5 h-[2px] w-10 group-hover:w-full transition-all duration-500 rounded-full"
+                                    style={{ background: pillar.accentHex }}
+                                />
+                            </div>
+                        ))}
+                    </div>
+
+                    {/* Language-specific EAI Workflow Visual */}
+                    <figure className="max-w-5xl mx-auto mb-14 animate-fadeSlideUp">
+                        <div className="rounded-[2rem] overflow-hidden bg-white border border-[#e5eaf0] shadow-2xl">
+                            <img
+                                src={
+                                    es
+                                        ? 'https://res.cloudinary.com/djybwowo6/image/upload/v1798681684/Screenshot_2026-12-31_at_00.50.10_hceu21.png'
+                                        : 'https://res.cloudinary.com/djybwowo6/image/upload/v1798681844/Gemini_Generated_Image_5be5b69ed8b9d0a5_ej4get.jpg'
+                                }
+                                alt={
+                                    es
+                                        ? 'Diagrama del flujo operativo de cuatro fases del paradigma EAI de AnimiKind'
+                                        : 'Four-phase operational workflow diagram of the AnimiKind EAI paradigm'
+                                }
+                                loading="eager"
+                                decoding="async"
+                                className="w-full h-auto block"
+                            />
+                        </div>
+                        <figcaption className="mt-3 text-center text-xs text-[#1d4c73]/60 font-medium">
+                            {es
+                                ? 'Esquema ilustrativo del flujo operativo en cuatro fases previsto para validación piloto con centros educativos.'
+                                : 'Illustrative overview of the four-phase operational workflow prepared for pilot validation with partner schools.'}
+                        </figcaption>
+                    </figure>
+
+                    {/* 4 Phases of the Operational Workflow */}
+                    <div className="max-w-6xl mx-auto">
+                        <div className="text-center mb-10">
+                            <span className="inline-block px-3.5 py-1 rounded-full bg-[#1d4c73]/10 border border-[#1d4c73]/20 text-[#1d4c73] text-xs font-bold tracking-widest uppercase mb-3">
+                                {es ? 'Flujo Operativo · 4 Fases' : 'Operational Workflow · 4 Phases'}
+                            </span>
+                            <h3 className="text-2xl md:text-3xl font-extrabold text-[#1e2c29] tracking-tight">
+                                {es ? 'Las Fases del Flujo Operativo' : 'The Four Operational Phases'}
+                            </h3>
+                        </div>
+
+                        <div className="grid md:grid-cols-2 gap-6">
+                            {[
+                                {
+                                    num: '01',
+                                    badge: 'AnimiKind App',
+                                    accentHex: '#0dc383',
+                                    icon: 'DeviceMobile' as const,
+                                    color: 'green' as const,
+                                    title: es ? 'Detección temprana (AnimiKind App)' : 'Early Detection (AnimiKind App)',
+                                    body: es
+                                        ? 'A través del chat de acompañamiento o el diario emocional, la Inteligencia Artificial Ética (EAI) analiza de forma voluntaria lo que expresa el estudiante y lo contrasta con los criterios de nuestra «Taxonomía de conductas y situaciones asociadas a Bullying y Cyberbullying» para identificar posibles señales de riesgo.'
+                                        : 'Through the companion chat or emotional diary, Ethical Artificial Intelligence (EAI) voluntarily analyses what the student expresses and cross-references it against our "Taxonomy of Behaviours and Situations Associated with Bullying and Cyberbullying" to identify potential risk signals.',
+                                },
+                                {
+                                    num: '02',
+                                    badge: es ? 'Consentimiento Expreso' : 'Explicit Consent',
+                                    accentHex: '#1d4c73',
+                                    icon: 'ShieldCheck' as const,
+                                    color: 'navy' as const,
+                                    title: es ? 'Informe referencial y consentimiento' : 'Referential Report & Consent',
+                                    body: es
+                                        ? 'Si detecta indicios alineados con algún factor de riesgo, la app genera un reporte argumentado (no diagnóstico), ofrece recomendaciones básicas de bienestar y seguridad, y sugiere compartir el caso con el centro educativo. Nada se envía sin la aceptación expresa del estudiante.'
+                                        : 'When cues align with a risk factor, the app generates a reasoned, non-diagnostic referential report, offers foundational wellbeing and safety guidance, and suggests sharing the case with the school. Nothing is sent without the student\'s explicit agreement.',
+                                },
+                                {
+                                    num: '03',
+                                    badge: 'School Panel · Human-in-the-Loop',
+                                    accentHex: '#0dc383',
+                                    icon: 'PresentationChart' as const,
+                                    color: 'green' as const,
+                                    title: es ? 'Validación y plan de acción (School Panel)' : 'Validation & Action Plan (School Panel)',
+                                    body: es
+                                        ? 'El personal docente revisa el informe en el panel y decide si procede intervenir. Si activa un protocolo de actuación, la EAI le asiste con recomendaciones seguras y estructuradas paso a paso, manteniendo siempre el control en manos humanas (Human-in-the-Loop).'
+                                        : 'School staff review the report in the School Panel and decide whether intervention is appropriate. If an action protocol is activated, EAI assists with safe, structured step-by-step recommendations while keeping full decision-making control in human hands (Human-in-the-Loop).',
+                                },
+                                {
+                                    num: '04',
+                                    badge: es ? 'Aprendizaje y Prevención' : 'Learning & Prevention',
+                                    accentHex: '#1d4c73',
+                                    icon: 'TrendUp' as const,
+                                    color: 'navy' as const,
+                                    title: es ? 'Seguimiento y medición' : 'Follow-up & Measurement',
+                                    body: es
+                                        ? 'El centro educativo registra cada acción y su evolución en un solo lugar. La EAI facilita el seguimiento con recordatorios, genera reportes y analiza la efectividad de cada intervención frente a casos anteriores para mejorar la prevención escolar durante la fase piloto.'
+                                        : 'The school records every action and its progress in one place. EAI supports follow-up with reminders, generates structured reports, and analyses the effectiveness of each intervention against previous cases to strengthen school prevention during the pilot phase.',
+                                },
+                            ].map((phase, i) => (
+                                <div
+                                    key={phase.num}
+                                    className="bg-white rounded-[1.75rem] p-7 border-2 shadow-sm hover:shadow-xl transition-all duration-300 animate-fadeSlideUp flex flex-col"
+                                    style={{ borderColor: `${phase.accentHex}26`, animationDelay: `${i * 75}ms` }}
+                                >
+                                    <div className="flex items-center justify-between gap-3 mb-4">
+                                        <div className="flex items-center gap-3">
+                                            <span
+                                                className="inline-flex items-center justify-center w-10 h-10 rounded-xl text-sm font-extrabold text-white shadow-sm"
+                                                style={{ background: phase.accentHex }}
+                                            >
+                                                {phase.num}
+                                            </span>
+                                            <span className="px-3 py-1 rounded-full bg-[#f4f7fb] border border-[#dfe6ee] text-[11px] font-bold text-[#1d4c73]">
+                                                {phase.badge}
+                                            </span>
+                                        </div>
+                                        <IconBadge name={phase.icon} color={phase.color} size="sm" />
+                                    </div>
+                                    <h4 className="text-lg font-extrabold text-[#1e2c29] mb-2.5 leading-snug">
+                                        {phase.title}
+                                    </h4>
+                                    <p className="text-sm text-[#1d4c73]/80 leading-relaxed flex-1">
+                                        {phase.body}
+                                    </p>
+                                </div>
+                            ))}
+                        </div>
                     </div>
                 </div>
             </section>
@@ -235,28 +509,34 @@ const PrivacySecurityPage: React.FC = () => {
                                 {es ? 'Detección Proactiva' : 'Proactive Detection'}
                             </span>
                             <h2 className="text-3xl md:text-4xl font-extrabold text-[#1e2c29] tracking-tight">
-                                {es ? 'IA Emocional: "Robótica Empática"' : 'Emotional AI: "Empathetic Robotics"'}
-                            </h2>
-                            <p className="text-[#1d4c73]/75 leading-relaxed text-lg">
                                 {es
-                                    ? 'Las herramientas de seguridad digital tradicionales dependen de la vigilancia invasiva de palabras clave o requieren que el alumno inicie una queja formal. AnimiKind lo reemplaza con un compañero empático que detecta el sufrimiento antes de que lo haga el alumno.'
-                                    : 'Traditional digital safety tools rely on invasive keyword surveillance or require the student to file a formal complaint. AnimiKind replaces this with an empathetic companion that detects distress before the student even articulates it.'}
-                            </p>
-                            <div className="space-y-4">
-                                {[
-                                    {
-                                        icon: 'Brain' as const, color: 'green' as const,
-                                        title: es ? 'Detectando la «Crisis Silenciosa»' : 'Detecting the "Silent Crisis"',
-                                        body: es
-                                            ? '«Ani» analiza el sentimiento del alumno en tiempo real. Detecta señales de angustia de bajo nivel y riesgos asociados con el ciberacoso o daño emocional, incluso si el alumno intenta minimizar o normalizar su experiencia.'
-                                            : '"Ani" analyses the pupil\'s sentiment in real-time. It detects low-level distress cues and risk signals associated with cyberbullying or emotional harm, even if the student attempts to minimise or normalise their experience.',
+                                    ? 'Inteligencia Artificial Ética (EAI): Detección Temprana Basada en Taxonomía'
+                                    : 'Ethical Artificial Intelligence (EAI): Taxonomy-Based Early Detection'}
+                            </h2>
+                                <p className="text-[#1d4c73]/80 leading-relaxed text-base md:text-lg">
+                                    {es
+                                    ? 'Las herramientas tradicionales de seguridad digital suelen depender del filtrado por palabras clave o esperar a que el estudiante presente una queja formal. En esta fase piloto, AnimiKind propone un enfoque distinto: un espacio de acompañamiento voluntario en la AnimiKind App (mediante el chat con la IA y el diario emocional) orientado a identificar posibles indicios de riesgo de forma temprana y no diagnóstica.'
+                                    : 'Traditional digital safety tools often rely on keyword filtering or wait for the student to submit a formal complaint. In this pilot phase, AnimiKind proposes a different approach: a voluntary support space within the AnimiKind App (through the AI chat and emotional diary) designed to identify potential early risk cues in a non-diagnostic manner.'}
+                                </p>
+                                <div className="space-y-4">
+                                    {[
+                                        {
+                                            icon: 'Brain' as const, color: 'green' as const,
+                                            title: es
+                                                ? 'Contraste con Señales de Riesgo («Crisis Silenciosa»)'
+                                                : 'Cross-Referencing Risk Cues ("Silent Crisis")',
+                                            body: es
+                                            ? 'A partir de las interacciones del estudiante, la EAI analiza el contexto y contrasta la información con los criterios base del instrumento propietario «Taxonomía de conductas y situaciones asociadas a Bullying y Cyberbullying». Este proceso busca identificar indicadores sutiles de posible angustia emocional o situaciones compatibles con acoso y ciberacoso, incluso cuando el estudiante tiende a minimizarlos o normalizarlos.'
+                                            : 'From the student\'s voluntary interactions, EAI analyses context and cross-references information against the core criteria of our proprietary instrument, the "Taxonomy of Behaviours and Situations Associated with Bullying and Cyberbullying." This process seeks to surface subtle indicators of potential emotional distress or situations consistent with bullying and cyberbullying, even when a student tends to minimise or normalise them.',
                                     },
                                     {
                                         icon: 'Heartbeat' as const, color: 'gold' as const,
-                                        title: es ? 'Planes de Acción Inmediatos' : 'Immediate Action Plans',
-                                        body: es
-                                            ? 'Al detectar un riesgo, la IA genera un «Plan de Acción» personalizado: estrategias de regulación emocional si no hay riesgo severo, o orientación para una escalada segura y empática si el riesgo es significativo.'
-                                            : 'Upon detecting a risk, the AI generates a personalised "Action Plan" — emotional regulation strategies if no severe risk, or guidance for a safe, empathetic management escalation if significant risk is present.',
+                                    title: es
+                                    ? 'Informes Referenciales, Soporte y Escalada con Consentimiento'
+                                    : 'Referential Reports, Support & Consent-Based Escalation',
+                                    body: es
+                                    ? 'Cuando se detecta una coincidencia con algún factor de riesgo de la taxonomía, la IA no emite diagnósticos ni ejecuta acciones autónomas: genera un informe referencial y argumentado y abre una incidencia dentro de la app. En paralelo, ofrece pautas básicas de bienestar y autocuidado, y recomienda al estudiante compartir el reporte con el School Panel. La escalada hacia el centro educativo solo se activa con el consentimiento expreso del estudiante, momento en el que el personal docente valida la información y decide si inicia un protocolo de intervención asistido (Human-in-the-Loop).'
+                                    : 'When a match with a taxonomy risk factor is detected, the AI neither issues diagnoses nor takes autonomous action: it generates a reasoned referential report and opens a case record inside the app. In parallel, it offers foundational wellbeing and self-care guidance and recommends sharing the report with the School Panel. Escalation to the school is only triggered with the student\'s explicit consent, at which point school staff validate the information and decide whether to initiate an assisted intervention protocol (Human-in-the-Loop).',
                                     },
                                 ].map((pt, i) => (
                                     <div key={i} className="flex items-start gap-4 p-5 rounded-2xl bg-[#f4f7fb] border border-[#e5eaf0] hover:shadow-md transition-shadow animate-fadeSlideUp" style={{ animationDelay: `${i * 100}ms` }}>
@@ -265,11 +545,11 @@ const PrivacySecurityPage: React.FC = () => {
                                         </div>
                                         <div>
                                             <p className="font-bold text-[#1e2c29] text-sm mb-1">{pt.title}</p>
-                                            <p className="text-[#1d4c73]/65 text-sm leading-relaxed">{pt.body}</p>
+                                            <p className="text-[#1d4c73]/80 text-sm leading-relaxed">{pt.body}</p>
                                         </div>
                                     </div>
                                 ))}
-                            </div>
+                                </div>
                         </div>
 
                         {/* Visual: floating shield with EAI nodes */}
@@ -457,8 +737,8 @@ const PrivacySecurityPage: React.FC = () => {
                 <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-16">
                     <div className="animate-fadeSlideUp">
                         <img
-                            src={cloudinaryMedia.ecosystem.privacyBelowHumanFactor}
-                            alt="Human factor is irreplaceable visual"
+                            src="https://res.cloudinary.com/djybwowo6/image/upload/v1773856987/ani5_vntbba.png"
+                            alt={es ? 'Ilustración de Ani y el factor humano en AnimiKind' : 'Ani and the human factor in AnimiKind'}
                             className="w-full h-auto rounded-[2rem] shadow-2xl border border-[#e5eaf0]"
                         />
                     </div>
@@ -501,41 +781,34 @@ const PrivacySecurityPage: React.FC = () => {
 
                         {/* Bottom white band — buttons + compliance strips */}
                         <div className="bg-white px-10 pt-10 pb-12 flex flex-col items-center gap-8">
-                            {/* Action buttons */}
-                            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                                <Link
-                                    to="/demo/"
-                                    className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-gradient-to-r from-[#0dc383] to-[#0aa872] text-white font-bold text-base hover:shadow-2xl hover:shadow-[#0dc383]/40 transition-all transform hover:-translate-y-1 active:scale-95"
-                                >
-                                    <BrandIcon name="Calendar" color="white" size={18} weight="bold" />
-                                    {es ? 'Saber Más' : 'Learn More'}
-                                </Link>
-                                <Link
-                                    to="/ecosystem/unified-safeguarding/"
-                                    className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all transform hover:-translate-y-1 shadow-md"
-                                >
-                                    <BrandIcon name="Network" color="green" size={18} weight="bold" />
-                                    {es ? 'Ver Protección Unificada' : 'View Unified Safeguarding'}
-                                </Link>
+                                {/* Action button */}
+                                <div className="flex justify-center">
+                                    <Link
+                                        to="/ecosystem/unified-safeguarding/"
+                                        className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all transform hover:-translate-y-1 shadow-md"
+                                    >
+                                        <BrandIcon name="Network" color="green" size={18} weight="bold" />
+                                        {es ? 'Ver Protección Unificada' : 'View Unified Safeguarding'}
+                                    </Link>
+                                </div>
+
+                                {/* Compliance badges row */}
+                                <div className="flex flex-wrap justify-center gap-3">
+                                    {['UK GDPR', 'OSA 2023', 'KCSIE 2026', "Children's Code", 'CPD #788968', 'Ofsted Ready'].map((badge, i) => (
+                                        <span key={i} className="flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#f4f7fb] border border-[#e5eaf0] text-[#1d4c73] text-xs font-bold shadow-sm">
+                                            <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
+                                            {badge}
+                                        </span>
+                                    ))}
+                                </div>
+
+                                <p className="text-[#1d4c73]/40 text-xs text-center">
+                                    {es ? 'AnimiKind — Red de Seguridad Emocional Digital · 360° · Diseñado para el sector educativo del RU' : 'AnimiKind — Digital Emotional Safety Net · 360° · Designed for the UK Education Sector'}
+                                </p>
                             </div>
 
-                            {/* Compliance badges row */}
-                            <div className="flex flex-wrap justify-center gap-3">
-                                {['UK GDPR', 'OSA 2023', 'KCSIE 2026', "Children's Code", 'CPD #788968', 'Ofsted Ready'].map((badge, i) => (
-                                    <span key={i} className="flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#f4f7fb] border border-[#e5eaf0] text-[#1d4c73] text-xs font-bold shadow-sm">
-                                        <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
-                                        {badge}
-                                    </span>
-                                ))}
-                            </div>
-
-                            <p className="text-[#1d4c73]/40 text-xs text-center">
-                                {es ? 'AnimiKind — Red de Seguridad Emocional Digital · 360° · Diseñado para el sector educativo del RU' : 'AnimiKind — Digital Emotional Safety Net · 360° · Designed for the UK Education Sector'}
-                            </p>
                         </div>
-
                     </div>
-                </div>
             </section>
 
         </div>
