@@ -25,6 +25,7 @@ import ProactiveApproachPage from './pages/ecosystem/ProactiveApproachPage';
 import EmotionalAiPage from './pages/ecosystem/EmotionalAiPage';
 import PrivacySecurityPage from './pages/ecosystem/PrivacySecurityPage';
 import HumanInTheLoopPage from './pages/ecosystem/HumanInTheLoopPage';
+import TaxonomyPage from './pages/ecosystem/TaxonomyPage';
 
 // Components (formerly Platforms)
 import ComponentsOverviewPage from './pages/components/ComponentsOverviewPage';
@@ -83,6 +84,8 @@ const AppRouter: React.FC = () => {
                         <Route path="/ecosystem/privacy-security/" element={<PrivacySecurityPage />} />
                         <Route path="/ecosystem/human-in-the-loop" element={<HumanInTheLoopPage />} />
                         <Route path="/ecosystem/human-in-the-loop/" element={<HumanInTheLoopPage />} />
+                        <Route path="/ecosystem/taxonomy" element={<TaxonomyPage />} />
+                        <Route path="/ecosystem/taxonomy/" element={<TaxonomyPage />} />
 
                         {/* Components (new URL structure) */}
                         <Route path="/components/overview" element={<ComponentsOverviewPage />} />

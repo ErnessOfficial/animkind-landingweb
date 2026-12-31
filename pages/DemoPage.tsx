@@ -65,11 +65,11 @@ const DemoPage: React.FC = () => {
                                     ? 'Disponible Próximamente — Inicio de la Fase Comercial'
                                     : 'Available Soon — Launching with the Commercial Phase'}
                             </h1>
-                            <p className="text-white/78 text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
-                                {es
-                                    ? 'Esta funcionalidad se habilitará próximamente cuando inicie la fase comercial de la plataforma AnImiKind. Mientras tanto, descubre los pilares del ecosistema y cómo apoyará el bienestar emocional escolar.'
-                                    : 'This feature will be enabled soon when the commercial phase of the AnImiKind platform begins. In the meantime, explore the ecosystem overview and how it is designed to support early identification, safeguarding, and emotional wellbeing in schools.'}
-                            </p>
+                                <p className="text-white/90 text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                                    {es
+                                        ? 'Esta funcionalidad se habilitará próximamente cuando inicie la fase comercial de la plataforma AnImiKind. Mientras tanto, descubre los pilares del ecosistema y cómo apoyará el bienestar emocional escolar.'
+                                        : 'This feature will be enabled soon when the commercial phase of the AnImiKind platform begins. In the meantime, explore the ecosystem overview and how it is designed to support early identification, safeguarding, and emotional wellbeing in schools.'}
+                                </p>
                         </div>
 
                         <div className="relative flex justify-center lg:justify-end">

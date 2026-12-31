@@ -5,6 +5,15 @@ interface MarkdownArticleProps {
     content: string;
 }
 
+export function slugifyHeading(text: string): string {
+    return text
+        .toLowerCase()
+        .normalize('NFD')
+        .replace(/[\u0300-\u036f]/g, '')
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '');
+}
+
 function renderInline(text: string, keyPrefix: string): React.ReactNode[] {
     const nodes: React.ReactNode[] = [];
     // Matches links [label](url), bold **text**, italic *text*, or inline code `code`
@@ -129,11 +138,13 @@ const MarkdownArticle: React.FC<MarkdownArticleProps> = ({ content }) => {
         if (headingMatch) {
             const level = headingMatch[1].length;
             const text = headingMatch[2].trim();
+            const headingId = slugifyHeading(text);
             if (level === 1 || level === 2) {
                 blocks.push(
                     <h2
                         key={`h2-${i}`}
-                        className="mt-10 mb-4 text-2xl md:text-[1.65rem] font-extrabold text-[#1e2c29] tracking-tight leading-snug"
+                        id={headingId}
+                        className="mt-10 mb-4 text-2xl md:text-[1.65rem] font-extrabold text-[#1e2c29] tracking-tight leading-snug scroll-mt-24"
                     >
                         {renderInline(text, `h2-${i}`)}
                     </h2>,
@@ -142,7 +153,8 @@ const MarkdownArticle: React.FC<MarkdownArticleProps> = ({ content }) => {
                 blocks.push(
                     <h3
                         key={`h3-${i}`}
-                        className="mt-8 mb-3 text-xl font-extrabold text-[#1d4c73] tracking-tight leading-snug"
+                        id={headingId}
+                        className="mt-8 mb-3 text-xl font-extrabold text-[#1d4c73] tracking-tight leading-snug scroll-mt-24"
                     >
                         {renderInline(text, `h3-${i}`)}
                     </h3>,
@@ -151,7 +163,8 @@ const MarkdownArticle: React.FC<MarkdownArticleProps> = ({ content }) => {
                 blocks.push(
                     <h4
                         key={`h4-${i}`}
-                        className="mt-6 mb-2 text-lg font-bold text-[#1d4c73] leading-snug"
+                        id={headingId}
+                        className="mt-6 mb-2 text-lg font-bold text-[#1d4c73] leading-snug scroll-mt-24"
                     >
                         {renderInline(text, `h4-${i}`)}
                     </h4>,

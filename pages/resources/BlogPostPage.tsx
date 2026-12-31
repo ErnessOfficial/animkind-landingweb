@@ -106,7 +106,7 @@ const BlogPostPage: React.FC = () => {
 
                 <div className="relative z-10 max-w-4xl mx-auto px-6 sm:px-10 py-14 md:py-16">
                     {/* Breadcrumb */}
-                    <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-white/65 mb-6">
+                    <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-white/80 mb-6">
                         <Link to="/resources/blog/" className="inline-flex items-center gap-1.5 text-[#0dc383] hover:underline">
                             <ArrowLeft className="w-3.5 h-3.5" />
                             TheKindBlog
@@ -144,7 +144,7 @@ const BlogPostPage: React.FC = () => {
                             )}
                             <div>
                                 <p className="text-sm font-extrabold text-white">{post.author}</p>
-                                <p className="text-xs text-white/65">
+                                <p className="text-xs text-white/80">
                                     {es ? post.authorRoleEs : post.authorRoleEn}
                                 </p>
                             </div>

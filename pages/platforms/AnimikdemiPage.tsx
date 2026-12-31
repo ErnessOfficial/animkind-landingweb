@@ -267,11 +267,11 @@ const AnimikdemiPage: React.FC = () => {
                         <h2 className="text-3xl font-extrabold text-white tracking-tight">
                             {es ? <>AnimiKdemi: el <span className="text-[#eec843]">motor de educación y prevención</span></> : <>AnimiKdemi: the <span className="text-[#eec843]">engine of education & prevention</span></>}
                         </h2>
-                        <p className="mt-3 text-white/65 max-w-2xl mx-auto">
-                            {es
-                                ? 'Completa la "Integración Backend Tri-App" sin operar de forma aislada.'
-                                : 'AnimiKdemi completes the "Tri-App Backend Integration" without operating in isolation.'}
-                        </p>
+                            <p className="mt-3 text-white/75 max-w-2xl mx-auto">
+                                {es
+                                    ? 'Completa la "Integración Backend Tri-App" sin operar de forma aislada.'
+                                    : 'AnimiKdemi completes the "Tri-App Backend Integration" without operating in isolation.'}
+                            </p>
                     </div>
 
                     <div className="grid md:grid-cols-2 gap-6 mb-10">

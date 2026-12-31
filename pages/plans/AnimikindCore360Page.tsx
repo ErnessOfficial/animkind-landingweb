@@ -212,7 +212,7 @@ const AnimikindCore360Page: React.FC = () => {
                                 </div>
                                 <div>
                                     <h3 className="text-base font-extrabold text-white mb-2">{feat.title}</h3>
-                                    <p className="text-white/65 text-sm leading-relaxed">{feat.body}</p>
+                                    <p className="text-white/75 text-sm leading-relaxed">{feat.body}</p>
                                 </div>
                             </div>
                         ))}
