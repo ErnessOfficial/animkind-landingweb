@@ -407,16 +407,16 @@ const PrivacySecurityPage: React.FC = () => {
                 <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
                     <div className="text-center mb-14">
                         <span className="inline-block px-4 py-1.5 rounded-full bg-[#1d4c73]/10 border border-[#1d4c73]/20 text-[#1d4c73] text-xs font-bold tracking-widest uppercase mb-4">
-                            {es ? 'Cumplimiento Estatutario' : 'Statutory Compliance'}
+                            {es ? 'Alineación Normativa · Diseño para Piloto' : 'Regulatory Alignment · Pilot Design'}
                         </span>
                         <h2 className="text-3xl md:text-4xl font-extrabold text-[#1e2c29] tracking-tight">
                             {es ? '"Safety by Design" — Nativo en el Código' : '"Safety by Design" — Native to the Code'}
                         </h2>
-                        <p className="mt-3 text-[#1d4c73]/70 max-w-2xl mx-auto">
-                            {es
-                                ? 'La seguridad digital en AnimiKind es intrínseca a su arquitectura, asegurando que las escuelas cumplan automáticamente con los marcos reguladores del Reino Unido.'
-                                : 'Digital safety in AnimiKind is native to its architecture, ensuring schools automatically align with stringent UK regulatory frameworks.'}
-                        </p>
+                            <p className="mt-3 text-[#1d4c73]/75 max-w-2xl mx-auto">
+                                {es
+                                ? 'La seguridad digital en AnimiKind se concibe desde la base de su arquitectura, orientando el prototipo hacia los marcos reguladores del Reino Unido que se pondrán a prueba durante la fase piloto.'
+                                : 'Digital safety in AnimiKind is built into the architecture from the ground up, aligning the prototype with UK regulatory frameworks for evaluation during the pilot phase.'}
+                            </p>
                     </div>
 
                     <div className="grid md:grid-cols-3 gap-8">
@@ -425,60 +425,60 @@ const PrivacySecurityPage: React.FC = () => {
                                 icon: 'Scales' as const, color: 'green' as const,
                                 accentHex: '#0dc383',
                                 title: es ? 'Ley de Seguridad Online (OSA)' : 'Online Safety Act (OSA)',
-                                subtitle: es ? 'Deber de Cuidado + Retirada y Notificación' : 'Duty of Care + Takedown & Reporting',
+                                subtitle: es ? 'Alineación con el Deber de Cuidado y Notificación' : 'Duty of Care & Reporting Alignment',
                                 body: es
-                                    ? 'El ecosistema cumple el deber de cuidado estatutario mitigando activamente los riesgos. La función de «Reporte con un Clic» (Comunikind) cumple el mandato de Retirada y Notificación de forma inmediata y sin fricción.'
-                                    : 'The ecosystem fulfils the statutory Duty of Care by actively mitigating risks. The "One-Click Reporting" function (Comunikind) fulfils the Takedown & Reporting mandate instantly and without friction.',
-                                tags: ['OSA 2023', es ? 'Un Clic' : 'One-Click', es ? 'Deber de Cuidado' : 'Duty of Care'],
+                                    ? 'El prototipo se diseña en alineación con los principios de deber de cuidado de la OSA para apoyar la mitigación temprana de riesgos. El flujo de «Reporte con un Clic» busca facilitar la notificación voluntaria y sin fricción hacia el centro educativo, sujeto a validación operativa durante el piloto.'
+                                : 'The prototype is designed in alignment with the OSA’s duty-of-care principles to support early risk mitigation. The "One-Click Reporting" workflow aims to streamline voluntary, consent-based reporting to school staff, subject to operational validation during the pilot.',
+                            tags: ['OSA 2023', es ? 'Reporte 1-Clic' : 'One-Click Flow', es ? 'Enfoque Piloto' : 'Pilot Scope'],
                             },
-                            {
-                                icon: 'Certificate' as const, color: 'navy' as const,
-                                accentHex: '#1d4c73',
-                                title: es ? 'KCSIE y Preparación para Ofsted' : 'KCSIE & Ofsted Readiness',
-                                subtitle: es ? 'Evidencia Digital Lista para Inspección' : 'Inspection-Ready Digital Evidence',
-                                body: es
-                                    ? 'Los motores de detección de riesgos y las herramientas de gestión de casos cronológicos están mapeados directamente a los requisitos de KCSIE, proporcionando las pistas de auditoría digital exactas que los inspectores de Ofsted necesitan para evaluar la provisión de salvaguarda.'
-                                    : "The platform's risk-detection engines and chronological case management tools are mapped directly to KCSIE requirements, providing the exact digital audit trails Ofsted inspectors require to evaluate a school's safeguarding provision.",
-                                tags: ['KCSIE 2026', 'Ofsted', es ? 'Auditoría Digital' : 'Digital Audit'],
+                        {
+                            icon: 'Certificate' as const, color: 'navy' as const,
+                        accentHex: '#1d4c73',
+                        title: es ? 'Alineación con KCSIE y Trazabilidad' : 'KCSIE Alignment & Traceability',
+                        subtitle: es ? 'Registros Cronológicos para Revisión Escolar' : 'Chronological Records for School Review',
+                        body: es
+                        ? 'Los criterios de detección y la gestión cronológica de incidencias se están estructurando conforme a las orientaciones de KCSIE, con el objetivo de ofrecer trazabilidad documental útil para los equipos de salvaguarda y contrastar su utilidad práctica junto a los DSLs en la fase piloto.'
+                        : 'Risk-detection criteria and chronological case logging are being structured around KCSIE guidance, aiming to provide clear audit trails that support safeguarding documentation and can be evaluated with DSLs during the pilot phase.',
+                        tags: ['KCSIE 2026', es ? 'Trazabilidad' : 'Audit Trail', es ? 'Validación DSL' : 'DSL Evaluation'],
                             },
-                            {
-                                icon: 'Lock' as const, color: 'green' as const,
-                                accentHex: '#0dc383',
-                                title: es ? 'Protección de Datos Estricta' : 'Strict Data Protection',
-                                subtitle: es ? 'UK GDPR + Código de los Niños' : 'UK GDPR + The Children\'s Code',
-                                body: es
-                                    ? 'AnimiKind trata los datos de los alumnos como un tesoro sagrado. Emplea Cifrado de Acceso Cero (solo los «Adultos de Confianza» autorizados acceden a los expedientes) y aplica Minimización de Datos estricta conforme al Código de Diseño Apropiado para la Edad.'
-                                    : 'AnimiKind treats student data as a sacred trust. It employs Zero-Access Encryption (only authorised "Trusted Adults" can access case files) and enforces strict Data Minimisation in compliance with the Age Appropriate Design Code.',
-                                tags: ['UK GDPR', es ? 'Cifrado Cero' : 'Zero-Access', es ? 'Código de los Niños' : "Children's Code"],
+                        {
+                            icon: 'Lock' as const, color: 'green' as const,
+                        accentHex: '#0dc383',
+                        title: es ? 'Protección de Datos desde el Diseño' : 'Data Protection by Design',
+                        subtitle: es ? 'UK GDPR + Código de los Niños' : "UK GDPR + The Children's Code",
+                        body: es
+                        ? 'La arquitectura del proyecto incorpora principios de privacidad desde el diseño: control de acceso restringido a personal escolar autorizado, cifrado de datos y minimización estricta de la información, en coherencia con el UK GDPR y el Código de Diseño Apropiado para la Edad para su despliegue piloto.'
+                        : 'The project architecture embeds privacy-by-design safeguards: role-restricted access for authorised school staff, data encryption, and strict data minimisation aligned with UK GDPR and the Age Appropriate Design Code ahead of pilot deployment.',
+                        tags: ['UK GDPR', es ? 'Acceso Restringido' : 'Restricted Access', es ? 'Código de los Niños' : "Children's Code"],
                             },
                         ].map((card, i) => (
-                            <div
-                                key={i}
-                                className="group flex flex-col bg-white rounded-[1.75rem] border-2 overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 animate-fadeSlideUp"
-                                style={{ borderColor: `${card.accentHex}44`, animationDelay: `${i * 100}ms` }}
-                            >
-                                <div className="flex items-center justify-center px-6 py-9" style={{ background: '#1d4c73' }}>
-                                    <div
-                                        className="w-20 h-20 rounded-2xl flex items-center justify-center shadow-lg"
-                                        style={card.color === 'navy'
-                                            ? { background: 'rgba(255,255,255,0.12)', border: '2px solid rgba(255,255,255,0.25)' }
-                                            : { background: `${card.accentHex}22`, border: `2px solid ${card.accentHex}55` }}
-                                    >
-                                        <BrandIcon name={card.icon} color={card.color === 'navy' ? 'white' : card.color} size={38} weight="duotone" />
-                                    </div>
+                        <div
+                            key={i}
+                            className="group flex flex-col bg-white rounded-[1.75rem] border-2 overflow-hidden hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 animate-fadeSlideUp"
+                            style={{ borderColor: `${card.accentHex}44`, animationDelay: `${i * 100}ms` }}
+                        >
+                            <div className="flex items-center justify-center px-6 py-9" style={{ background: '#1d4c73' }}>
+                                <div
+                                    className="w-20 h-20 rounded-2xl flex items-center justify-center shadow-lg"
+                                    style={card.color === 'navy'
+                                        ? { background: 'rgba(255,255,255,0.12)', border: '2px solid rgba(255,255,255,0.25)' }
+                                        : { background: `${card.accentHex}22`, border: `2px solid ${card.accentHex}55` }}
+                                >
+                                    <BrandIcon name={card.icon} color={card.color === 'navy' ? 'white' : card.color} size={38} weight="duotone" />
                                 </div>
-                                <div className="flex flex-col flex-1 px-7 py-6">
-                                    <span className="text-[11px] font-extrabold tracking-widest uppercase mb-2" style={{ color: card.accentHex }}>{card.subtitle}</span>
-                                    <h3 className="text-lg font-extrabold text-[#1e2c29] mb-3 leading-snug">{card.title}</h3>
-                                    <p className="text-[#1d4c73]/70 text-sm leading-relaxed flex-1 mb-5">{card.body}</p>
-                                    <div className="flex flex-wrap gap-2 mt-auto">
-                                        {card.tags.map((tag, j) => (
-                                            <span key={j} className="px-2.5 py-1 rounded-full text-[11px] font-bold border" style={{ color: card.accentHex, background: `${card.accentHex}12`, borderColor: `${card.accentHex}40` }}>{tag}</span>
-                                        ))}
-                                    </div>
-                                </div>
-                                <div className="h-[3px] w-full scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" style={{ background: `linear-gradient(to right, ${card.accentHex}, ${card.accentHex}44)` }} />
                             </div>
+                            <div className="flex flex-col flex-1 px-7 py-6">
+                                <span className="text-[11px] font-extrabold tracking-widest uppercase mb-2" style={{ color: card.accentHex }}>{card.subtitle}</span>
+                                <h3 className="text-lg font-extrabold text-[#1e2c29] mb-3 leading-snug">{card.title}</h3>
+                                <p className="text-[#1d4c73]/70 text-sm leading-relaxed flex-1 mb-5">{card.body}</p>
+                                <div className="flex flex-wrap gap-2 mt-auto">
+                                    {card.tags.map((tag, j) => (
+                                        <span key={j} className="px-2.5 py-1 rounded-full text-[11px] font-bold border" style={{ color: card.accentHex, background: `${card.accentHex}12`, borderColor: `${card.accentHex}40` }}>{tag}</span>
+                                    ))}
+                                </div>
+                            </div>
+                            <div className="h-[3px] w-full scale-x-0 group-hover:scale-x-100 transition-transform duration-500 origin-left" style={{ background: `linear-gradient(to right, ${card.accentHex}, ${card.accentHex}44)` }} />
+                        </div>
                         ))}
                     </div>
                 </div>
@@ -637,266 +637,266 @@ const PrivacySecurityPage: React.FC = () => {
                         </p>
                     </div>
 
-                        <div className="space-y-5">
-                            {[
-                                {
-                                    num: '01', icon: 'DeviceMobile' as const, color: 'green' as const,
-                                    accentHex: '#0dc383', tileBg: 'rgba(13,195,131,0.18)', tileBorder: 'rgba(13,195,131,0.4)',
-                                    label: es ? 'Inicio en AnimiKind App' : 'Entry in AnimiKind App',
-                                    title: es ? 'Acceso a perfil y funciones' : 'Profile Access & Features',
-                                    body: es
-                                                ? 'El alumno es el usuario inicial y puede acceder a su perfil en AnimiKind App para utilizar funciones de aprendizaje y soporte sobre bienestar emocional y seguridad.'
+                    <div className="space-y-5">
+                        {[
+                            {
+                                num: '01', icon: 'DeviceMobile' as const, color: 'green' as const,
+                                accentHex: '#0dc383', tileBg: 'rgba(13,195,131,0.18)', tileBorder: 'rgba(13,195,131,0.4)',
+                                label: es ? 'Inicio en AnimiKind App' : 'Entry in AnimiKind App',
+                                title: es ? 'Acceso a perfil y funciones' : 'Profile Access & Features',
+                                body: es
+                                    ? 'El alumno es el usuario inicial y puede acceder a su perfil en AnimiKind App para utilizar funciones de aprendizaje y soporte sobre bienestar emocional y seguridad.'
                                     : 'The student is the initial user and can access their profile in the AnimiKind App to use learning and support features focused on emotional wellbeing and safety.',
                                 tags: es ? ['Usuario inicial', 'AnimiKind App', 'Bienestar y seguridad'] : ['Initial User', 'AnimiKind App', 'Wellbeing & Safety'],
-                                        },
+                            },
                             {
-                            num: '02', icon: 'Heartbeat' as const, color: 'gold' as const,
-                            accentHex: '#b07d1f', tileBg: 'rgba(238,200,67,0.18)', tileBorder: 'rgba(238,200,67,0.4)',
-                            label: es ? 'Acompañamiento Empático' : 'Empathetic Support',
-                            title: es ? 'Interacción con la IA «Ani»' : 'Interaction with "Ani" AI',
-                            body: es
-                            ? 'Permite interactuar en tiempo real para compartir situaciones que afecten su bienestar, recibiendo apoyo motivacional, refuerzo de autoconocimiento y autoconfianza de forma empática, respetuosa y no clínica.'
-                            : 'Enables real-time interaction to share situations affecting their wellbeing, receiving motivational support and reinforcement of self-awareness and self-confidence in an empathetic, respectful, and non-clinical way.',
-                            tags: es ? ['Tiempo real', 'Apoyo motivacional', 'No clínico'] : ['Real-Time', 'Motivational Support', 'Non-Clinical'],
-                                        },
+                                num: '02', icon: 'Heartbeat' as const, color: 'gold' as const,
+                                accentHex: '#b07d1f', tileBg: 'rgba(238,200,67,0.18)', tileBorder: 'rgba(238,200,67,0.4)',
+                                label: es ? 'Acompañamiento Empático' : 'Empathetic Support',
+                                title: es ? 'Interacción con la IA «Ani»' : 'Interaction with "Ani" AI',
+                                body: es
+                                    ? 'Permite interactuar en tiempo real para compartir situaciones que afecten su bienestar, recibiendo apoyo motivacional, refuerzo de autoconocimiento y autoconfianza de forma empática, respetuosa y no clínica.'
+                                    : 'Enables real-time interaction to share situations affecting their wellbeing, receiving motivational support and reinforcement of self-awareness and self-confidence in an empathetic, respectful, and non-clinical way.',
+                                tags: es ? ['Tiempo real', 'Apoyo motivacional', 'No clínico'] : ['Real-Time', 'Motivational Support', 'Non-Clinical'],
+                            },
                             {
-                            num: '03', icon: 'BookOpen' as const, color: 'white' as const,
-                            accentHex: '#1d4c73', tileBg: 'rgba(255,255,255,0.12)', tileBorder: 'rgba(255,255,255,0.25)',
-                            label: es ? 'Registro Emocional Voluntario' : 'Voluntary Emotional Log',
-                            title: es ? 'Diario Emocional' : 'Emotional Diary',
-                            body: es
-                            ? 'El usuario puede dejar notas y registrar entradas sobre su percepción emocional o eventos que le impacten.'
-                            : 'The user can leave notes and log entries about their emotional perceptions or events that impact them.',
-                            tags: es ? ['Notas privadas', 'Percepción emocional', 'Eventos relevantes'] : ['Private Notes', 'Emotional Perception', 'Key Events'],
-                                        },
+                                num: '03', icon: 'BookOpen' as const, color: 'white' as const,
+                                accentHex: '#1d4c73', tileBg: 'rgba(255,255,255,0.12)', tileBorder: 'rgba(255,255,255,0.25)',
+                                label: es ? 'Registro Emocional Voluntario' : 'Voluntary Emotional Log',
+                                title: es ? 'Diario Emocional' : 'Emotional Diary',
+                                body: es
+                                    ? 'El usuario puede dejar notas y registrar entradas sobre su percepción emocional o eventos que le impacten.'
+                                    : 'The user can leave notes and log entries about their emotional perceptions or events that impact them.',
+                                tags: es ? ['Notas privadas', 'Percepción emocional', 'Eventos relevantes'] : ['Private Notes', 'Emotional Perception', 'Key Events'],
+                            },
                             {
-                            num: '04', icon: 'Brain' as const, color: 'green' as const,
-                            accentHex: '#0dc383', tileBg: 'rgba(13,195,131,0.18)', tileBorder: 'rgba(13,195,131,0.4)',
-                            label: es ? 'Identificación Temprana EAI' : 'EAI Early Identification',
-                            title: es ? 'Detección y Avisos' : 'Detection & Private Prompts',
-                            body: es
-                            ? 'Si la IAE identifica situaciones que requieran valoración del personal escolar, notifica al alumno en su interfaz de forma privada el motivo y recomendará comunicarlo al personal de la escuela.'
-                            : 'If EAI identifies situations that may warrant review by school staff, it notifies the student privately within their interface, explains why, and recommends sharing it with school staff.',
-                            tags: es ? ['Aviso privado', 'Motivo explicado', 'Orientación escolar'] : ['Private Notice', 'Clear Rationale', 'School Guidance'],
-                                        },
+                                num: '04', icon: 'Brain' as const, color: 'green' as const,
+                                accentHex: '#0dc383', tileBg: 'rgba(13,195,131,0.18)', tileBorder: 'rgba(13,195,131,0.4)',
+                                label: es ? 'Identificación Temprana EAI' : 'EAI Early Identification',
+                                title: es ? 'Detección y Avisos' : 'Detection & Private Prompts',
+                                body: es
+                                    ? 'Si la IAE identifica situaciones que requieran valoración del personal escolar, notifica al alumno en su interfaz de forma privada el motivo y recomendará comunicarlo al personal de la escuela.'
+                                    : 'If EAI identifies situations that may warrant review by school staff, it notifies the student privately within their interface, explains why, and recommends sharing it with school staff.',
+                                tags: es ? ['Aviso privado', 'Motivo explicado', 'Orientación escolar'] : ['Private Notice', 'Clear Rationale', 'School Guidance'],
+                            },
                             {
                                 num: '05', icon: 'Network' as const, color: 'gold' as const,
-                            accentHex: '#b07d1f', tileBg: 'rgba(238,200,67,0.18)', tileBorder: 'rgba(238,200,67,0.4)',
-                            label: es ? 'Autorización del Estudiante' : 'Student Authorisation',
-                            title: es ? 'Alertas y «Reporte con un Clic»' : 'Reminders & "One-Click Reporting"',
-                            body: es
-                            ? 'La app envía recordatorios empáticos sobre la importancia de comunicar los hallazgos y habilita la opción de compartir la información esencial con el School Panel tras la autorización del alumno.'
-                            : 'The app sends empathetic reminders about the importance of sharing findings and enables the option to share essential information with the School Panel following the student\'s explicit authorisation.',
-                            tags: es ? ['Recordatorios empáticos', '1-Clic', 'Consentimiento expreso'] : ['Empathetic Reminders', 'One-Click', 'Explicit Consent'],
-                                        },
+                                accentHex: '#b07d1f', tileBg: 'rgba(238,200,67,0.18)', tileBorder: 'rgba(238,200,67,0.4)',
+                                label: es ? 'Autorización del Estudiante' : 'Student Authorisation',
+                                title: es ? 'Alertas y «Reporte con un Clic»' : 'Reminders & "One-Click Reporting"',
+                                body: es
+                                    ? 'La app envía recordatorios empáticos sobre la importancia de comunicar los hallazgos y habilita la opción de compartir la información esencial con el School Panel tras la autorización del alumno.'
+                                    : 'The app sends empathetic reminders about the importance of sharing findings and enables the option to share essential information with the School Panel following the student\'s explicit authorisation.',
+                                tags: es ? ['Recordatorios empáticos', '1-Clic', 'Consentimiento expreso'] : ['Empathetic Reminders', 'One-Click', 'Explicit Consent'],
+                            },
                             {
                                 num: '06', icon: 'ShieldCheck' as const, color: 'white' as const,
-                            accentHex: '#1d4c73', tileBg: 'rgba(255,255,255,0.12)', tileBorder: 'rgba(255,255,255,0.25)',
-                            label: es ? 'Documentación Descriptiva' : 'Descriptive Documentation',
-                            title: es ? 'Reportes No Diagnósticos' : 'Non-Diagnostic Reports',
-                            body: es
-                            ? 'Al ser autorizado, el sistema elabora un reporte descriptivo (no diagnóstico) con recomendaciones de atención, evaluación de riesgos y resumen de incidentes para facilitar las intervenciones del personal escolar.'
-                            : 'Once authorised, the system generates a descriptive, non-diagnostic report with care guidance, risk framing, and an incident summary to facilitate school staff interventions.',
-                            tags: es ? ['No diagnóstico', 'Evaluación de riesgos', 'Resumen de incidentes'] : ['Non-Diagnostic', 'Risk Framing', 'Incident Summary'],
-                                        },
+                                accentHex: '#1d4c73', tileBg: 'rgba(255,255,255,0.12)', tileBorder: 'rgba(255,255,255,0.25)',
+                                label: es ? 'Documentación Descriptiva' : 'Descriptive Documentation',
+                                title: es ? 'Reportes No Diagnósticos' : 'Non-Diagnostic Reports',
+                                body: es
+                                    ? 'Al ser autorizado, el sistema elabora un reporte descriptivo (no diagnóstico) con recomendaciones de atención, evaluación de riesgos y resumen de incidentes para facilitar las intervenciones del personal escolar.'
+                                    : 'Once authorised, the system generates a descriptive, non-diagnostic report with care guidance, risk framing, and an incident summary to facilitate school staff interventions.',
+                                tags: es ? ['No diagnóstico', 'Evaluación de riesgos', 'Resumen de incidentes'] : ['Non-Diagnostic', 'Risk Framing', 'Incident Summary'],
+                            },
                             {
                                 num: '07', icon: 'PresentationChart' as const, color: 'green' as const,
-                            accentHex: '#0dc383', tileBg: 'rgba(13,195,131,0.18)', tileBorder: 'rgba(13,195,131,0.4)',
-                            label: es ? 'Supervisión Humana Escolar' : 'Human School Oversight',
-                            title: es ? 'Gestión en el School Panel' : 'Management in the School Panel',
-                            body: es
-                            ? 'La IA, gracias al backend y la vinculación previa de AnimiKind App con el School Panel del centro educativo, crea y envía una alerta para el administrador del panel en la escuela, quien puede revisar el caso o derivarlo según la configuración asignada en la plataforma.'
-                            : 'Through the backend and prior linking of the AnimiKind App with the school\'s School Panel, the AI creates and sends an alert to the school\'s panel administrator, who can review the case or route it according to the school\'s platform configuration.',
-                            tags: es ? ['Backend vinculado', 'Alerta al administrador', 'Human-in-the-Loop'] : ['Linked Backend', 'Admin Alert', 'Human-in-the-Loop'],
-                                        },
-                                    ].map((card, i) => (
+                                accentHex: '#0dc383', tileBg: 'rgba(13,195,131,0.18)', tileBorder: 'rgba(13,195,131,0.4)',
+                                label: es ? 'Supervisión Humana Escolar' : 'Human School Oversight',
+                                title: es ? 'Gestión en el School Panel' : 'Management in the School Panel',
+                                body: es
+                                    ? 'La IA, gracias al backend y la vinculación previa de AnimiKind App con el School Panel del centro educativo, crea y envía una alerta para el administrador del panel en la escuela, quien puede revisar el caso o derivarlo según la configuración asignada en la plataforma.'
+                                    : 'Through the backend and prior linking of the AnimiKind App with the school\'s School Panel, the AI creates and sends an alert to the school\'s panel administrator, who can review the case or route it according to the school\'s platform configuration.',
+                                tags: es ? ['Backend vinculado', 'Alerta al administrador', 'Human-in-the-Loop'] : ['Linked Backend', 'Admin Alert', 'Human-in-the-Loop'],
+                            },
+                        ].map((card, i) => (
                             <div
                                 key={card.num}
                                 className="grid lg:grid-cols-[auto_1fr] gap-0 rounded-[2rem] overflow-hidden border-2 bg-white shadow-lg hover:shadow-2xl transition-shadow animate-fadeSlideUp"
                                 style={{ borderColor: `${card.accentHex}33`, animationDelay: `${i * 60}ms` }}
                             >
-                                        <div className="flex flex-col items-center justify-center px-8 py-8 gap-3" style={{ background: '#1d4c73', minWidth: '150px' }}>
-                                            <div className="w-14 h-14 rounded-2xl flex items-center justify-center shadow-lg" style={{ background: card.tileBg, border: `2px solid ${card.tileBorder}` }}>
-                                                <BrandIcon name={card.icon} color={card.color} size={28} weight="duotone" />
-                                            </div>
-                                            <span className="font-extrabold text-2xl" style={{ color: card.accentHex === '#1d4c73' ? '#ffffff' : card.accentHex === '#b07d1f' ? '#eec843' : '#0dc383' }}>{card.num}</span>
-                                        </div>
-                                            <div className="p-6 lg:p-8">
-                                                <span className="text-[11px] font-extrabold tracking-widest uppercase mb-1 block" style={{ color: card.accentHex }}>{card.label}</span>
-                                                <h3 className="text-xl font-extrabold text-[#1e2c29] mb-2.5">{card.title}</h3>
-                                                <p className="text-[#1d4c73]/80 text-sm leading-relaxed mb-4">{card.body}</p>
-                                                <div className="flex flex-wrap gap-2">
-                                                    {card.tags.map((tag, j) => (
-                                                        <span key={j} className="px-2.5 py-1 rounded-full text-[11px] font-bold border" style={{ color: card.accentHex, background: `${card.accentHex}12`, borderColor: `${card.accentHex}40` }}>{tag}</span>
-                                                    ))}
-                                                </div>
-                                            </div>
-                                        </div>
-                                    ))}
+                                <div className="flex flex-col items-center justify-center px-8 py-8 gap-3" style={{ background: '#1d4c73', minWidth: '150px' }}>
+                                    <div className="w-14 h-14 rounded-2xl flex items-center justify-center shadow-lg" style={{ background: card.tileBg, border: `2px solid ${card.tileBorder}` }}>
+                                        <BrandIcon name={card.icon} color={card.color} size={28} weight="duotone" />
                                     </div>
-
-                                    {/* Language-specific diagram below the 7 steps */}
-                                    <figure className="max-w-5xl mx-auto mt-14 animate-fadeSlideUp">
-                                        <div className="rounded-[2rem] overflow-hidden bg-white border border-[#e5eaf0] shadow-2xl">
-                                            <img
-                                                src={
-                                                    es
-                                                        ? 'https://res.cloudinary.com/djybwowo6/image/upload/v1798712871/Gemini_Generated_Image_81ae1fb5b3057f45_gbaidb.jpg'
-                                                        : 'https://res.cloudinary.com/djybwowo6/image/upload/v1798712869/Gemini_Generated_Image_72ee4723f8db4794_kqbncy.jpg'
-                                                }
-                                                alt={
-                                                    es
-                                                        ? 'Diagrama del recorrido unificado de 7 pasos entre AnimiKind App y School Panel'
-                                                        : 'Diagram of the 7-step unified journey connecting AnimiKind App and School Panel'
-                                                }
-                                                loading="eager"
-                                                decoding="async"
-                                                className="w-full h-auto block"
-                                            />
-                                        </div>
-                                    </figure>
+                                    <span className="font-extrabold text-2xl" style={{ color: card.accentHex === '#1d4c73' ? '#ffffff' : card.accentHex === '#b07d1f' ? '#eec843' : '#0dc383' }}>{card.num}</span>
                                 </div>
-                            </section>
-
-                            {/* ══ SECTION 5 — ETHICAL AI (PILOT APPROACH) ══ */}
-                            <section className="py-20 bg-white">
-                                <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
-                                    <div className="text-center mb-14">
-                                        <span className="inline-block px-4 py-1.5 rounded-full bg-[#0dc383]/10 border border-[#0dc383]/20 text-[#0dc383] text-xs font-bold tracking-widest uppercase mb-4">
-                                            {es ? 'IA Ética y el Factor Humano · Enfoque Piloto' : 'Ethical AI & The Human Factor · Pilot Approach'}
-                                        </span>
-                                        <h2 className="text-3xl font-extrabold text-[#1e2c29] tracking-tight">
-                                            {es ? '"El Factor Humano es Irremplazable"' : '"The Human Factor is Irreplaceable"'}
-                                        </h2>
-                                            <p className="mt-3 text-[#1d4c73]/75 max-w-2xl mx-auto">
-                                                {es
-                                                ? 'Un principio rector en el diseño piloto de AnimiKind para la seguridad digital es que la IA debe apoyar a los profesionales humanos, nunca sustituirlos.'
-                                            : 'A guiding principle of AnimiKind\'s pilot-stage design for digital safety is that AI must support human professionals — never replace them.'}
-                                            </p>
-                                    </div>
-
-                                    <div className="grid md:grid-cols-3 gap-8">
-                                        {[
-                                            {
-                                                icon: 'UsersThree' as const, color: 'green' as const, accentHex: '#0dc383',
-                                                title: es ? 'Aumentación de la Inteligencia' : 'Intelligence Augmentation',
-                                                body: es
-                                                ? 'En este enfoque piloto, la IA está concebida y delimitada para no emitir diagnósticos ni tomar decisiones clínicas o disciplinarias. Su propósito es acercar información contextualizada y estructurada a docentes y familias para que puedan valorar e intervenir con mayor respaldo humano, un principio que se evaluará junto a los centros participantes.'
-                                                : 'Within this pilot approach, the AI is designed and bounded not to issue diagnoses or make clinical or disciplinary decisions. Its purpose is to surface structured, contextualised information to educators and families so they can assess and respond with stronger human judgement — a model to be evaluated alongside participating schools.',
-                                        },
-                                        {
-                                            icon: 'Scales' as const, color: 'navy' as const, accentHex: '#1d4c73',
-                                        title: es ? 'Algoritmos No Discriminatorios' : 'Non-Discriminatory Algorithms',
-                                        body: es
-                                        ? 'Para avanzar hacia una seguridad digital equitativa desde la etapa de prototipo y piloto, el proyecto contempla revisiones y pruebas progresivas orientadas a identificar y mitigar posibles sesgos de género, origen, idioma o contexto, buscando una protección justa e inclusiva para todo el alumnado.'
-                                        : 'To work towards equitable digital safety from the prototype and pilot stages onwards, the project incorporates ongoing reviews and testing aimed at identifying and mitigating potential biases linked to gender, background, language, or context — aiming for fair, inclusive protection for every pupil.',
-                                        },
-                                        {
-                                            icon: 'Eye' as const, color: 'green' as const, accentHex: '#0dc383',
-                                        title: es ? 'Transparencia Total' : 'Full Transparency',
-                                        body: es
-                                        ? 'El proyecto rechaza los modelos opacos de «Caja Negra». Los criterios con los que la EAI clasifica y pondera las señales de riesgo se documentan de forma abierta y explicable —a partir de nuestra taxonomía de referencia— para que escuelas, familias y especialistas puedan revisarlos y contrastarlos durante el piloto.'
-                                        : 'The project rejects opaque "Black Box" models. The criteria by which EAI classifies and weights risk cues are openly documented and explainable — anchored in our reference taxonomy — so schools, families, and safeguarding specialists can review and test them throughout the pilot.',
-                                        },
-                                    ].map((card, i) => (
-                                        <div
-                                            key={i}
-                                            className="group p-8 rounded-[1.75rem] bg-[#f4f7fb] border-2 hover:bg-white hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 animate-fadeSlideUp"
-                                            style={{ borderColor: `${card.accentHex}33`, animationDelay: `${i * 100}ms` }}
-                                        >
-                                            <div className="flex items-center gap-4 mb-5">
-                                                <IconBadge name={card.icon} color={card.color} size="md" />
-                                                <h3 className="text-lg font-extrabold text-[#1e2c29] leading-snug">{card.title}</h3>
-                                            </div>
-                                            <p className="text-[#1d4c73]/80 text-sm leading-relaxed">{card.body}</p>
-                                            <div className="mt-5 h-[2px] w-0 group-hover:w-full transition-all duration-500 rounded-full" style={{ background: card.accentHex }} />
-                                        </div>
-                                    ))}
+                                <div className="p-6 lg:p-8">
+                                    <span className="text-[11px] font-extrabold tracking-widest uppercase mb-1 block" style={{ color: card.accentHex }}>{card.label}</span>
+                                    <h3 className="text-xl font-extrabold text-[#1e2c29] mb-2.5">{card.title}</h3>
+                                    <p className="text-[#1d4c73]/80 text-sm leading-relaxed mb-4">{card.body}</p>
+                                    <div className="flex flex-wrap gap-2">
+                                        {card.tags.map((tag, j) => (
+                                            <span key={j} className="px-2.5 py-1 rounded-full text-[11px] font-bold border" style={{ color: card.accentHex, background: `${card.accentHex}12`, borderColor: `${card.accentHex}40` }}>{tag}</span>
+                                        ))}
                                     </div>
                                 </div>
-                            </section>
+                            </div>
+                        ))}
+                    </div>
 
-                            {/* ── Image below Human Factor cards ── */}
-                            <section className="py-10 bg-white">
-                                <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-16">
-                                    <div className="animate-fadeSlideUp">
-                                        <img
-                                            src="https://res.cloudinary.com/djybwowo6/image/upload/v1773856987/ani5_vntbba.png"
-                                            alt={es ? 'Ilustración de Ani y el factor humano en AnimiKind' : 'Ani and the human factor in AnimiKind'}
-                                            className="w-full h-auto rounded-[2rem] shadow-2xl border border-[#e5eaf0]"
-                                        />
-                                    </div>
-                                </div>
-                            </section>
-
-                            {/* ══ SECTION 6 — CTA ══ */}
-                            <section className="py-20 bg-[#f4f7fb]">
-                                <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-16">
-                                    <div className="relative overflow-hidden rounded-[2.5rem] shadow-2xl">
-
-                                        {/* Top dark band */}
-                                        <div className="bg-gradient-to-br from-[#061529] via-[#0f2d50] to-[#1d4c73] px-10 pt-14 pb-20 text-center relative overflow-hidden">
-                                            {/* Background network dots */}
-                                            <svg className="absolute inset-0 w-full h-full opacity-[0.07]" viewBox="0 0 900 280" preserveAspectRatio="xMidYMid slice">
-                                                {[[80, 60], [220, 140], [400, 50], [600, 130], [780, 70], [160, 220], [480, 200], [720, 240]].map(([cx, cy], i) => (
-                                                    <circle key={i} cx={cx} cy={cy} r="4" fill="#0dc383" />
-                                                ))}
-                                                {[[80, 60, 220, 140], [220, 140, 400, 50], [400, 50, 600, 130], [600, 130, 780, 70], [80, 60, 400, 50], [220, 140, 600, 130], [160, 220, 480, 200], [480, 200, 720, 240]].map(([x1, y1, x2, y2], i) => (
-                                                    <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="#0dc383" strokeWidth="1" strokeDasharray="4 6" />
-                                                ))}
-                                            </svg>
-
-                                            {/* Shield icon */}
-                                            <div className="flex justify-center mb-5 relative z-10">
-                                                <div className="w-20 h-20 rounded-2xl flex items-center justify-center shadow-2xl" style={{ background: 'rgba(13,195,131,0.18)', border: '2px solid rgba(13,195,131,0.4)' }}>
-                                                    <BrandIcon name="ShieldCheck" color="green" size={42} weight="duotone" />
-                                                </div>
-                                            </div>
-
-                                            <h2 className="text-3xl md:text-4xl font-extrabold text-white tracking-tight mb-4 relative z-10">
-                                                {es ? '¿Listo para una Protección Real de 360°?' : 'Ready for Real 360° Protection?'}
-                                            </h2>
-                                            <p className="text-white/70 text-lg leading-relaxed max-w-2xl mx-auto relative z-10">
-                                                {es
-                                                    ? 'Descubre cómo el ecosistema de seguridad digital de AnimiKind puede proteger a tus alumnos mientras cumple con todos los marcos reguladores del Reino Unido.'
-                                                    : "Discover how the AnimiKind digital safety ecosystem can protect your students while fulfilling all UK regulatory frameworks."}
-                                            </p>
-                                        </div>
-
-                                        {/* Bottom white band — buttons + compliance strips */}
-                                        <div className="bg-white px-10 pt-10 pb-12 flex flex-col items-center gap-8">
-                                            {/* Action button */}
-                                            <div className="flex justify-center">
-                                                <Link
-                                                    to="/ecosystem/unified-safeguarding/"
-                                                    className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all transform hover:-translate-y-1 shadow-md"
-                                                >
-                                                    <BrandIcon name="Network" color="green" size={18} weight="bold" />
-                                                    {es ? 'Ver Protección Unificada' : 'View Unified Safeguarding'}
-                                                </Link>
-                                            </div>
-
-                                            {/* Compliance badges row */}
-                                            <div className="flex flex-wrap justify-center gap-3">
-                                                {['UK GDPR', 'OSA 2023', 'KCSIE 2026', "Children's Code", 'CPD #788968', 'Ofsted Ready'].map((badge, i) => (
-                                                    <span key={i} className="flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#f4f7fb] border border-[#e5eaf0] text-[#1d4c73] text-xs font-bold shadow-sm">
-                                                        <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
-                                                        {badge}
-                                                    </span>
-                                                ))}
-                                            </div>
-
-                                            <p className="text-[#1d4c73]/40 text-xs text-center">
-                                                {es ? 'AnimiKind — Red de Seguridad Emocional Digital · 360° · Diseñado para el sector educativo del RU' : 'AnimiKind — Digital Emotional Safety Net · 360° · Designed for the UK Education Sector'}
-                                            </p>
-                                        </div>
-
-                                    </div>
-                                </div>
-                            </section>
-
+                    {/* Language-specific diagram below the 7 steps */}
+                    <figure className="max-w-5xl mx-auto mt-14 animate-fadeSlideUp">
+                        <div className="rounded-[2rem] overflow-hidden bg-white border border-[#e5eaf0] shadow-2xl">
+                            <img
+                                src={
+                                    es
+                                        ? 'https://res.cloudinary.com/djybwowo6/image/upload/v1798712871/Gemini_Generated_Image_81ae1fb5b3057f45_gbaidb.jpg'
+                                        : 'https://res.cloudinary.com/djybwowo6/image/upload/v1798712869/Gemini_Generated_Image_72ee4723f8db4794_kqbncy.jpg'
+                                }
+                                alt={
+                                    es
+                                        ? 'Diagrama del recorrido unificado de 7 pasos entre AnimiKind App y School Panel'
+                                        : 'Diagram of the 7-step unified journey connecting AnimiKind App and School Panel'
+                                }
+                                loading="eager"
+                                decoding="async"
+                                className="w-full h-auto block"
+                            />
                         </div>
-                        );
+                    </figure>
+                </div>
+            </section>
+
+            {/* ══ SECTION 5 — ETHICAL AI (PILOT APPROACH) ══ */}
+            <section className="py-20 bg-white">
+                <div className="max-w-7xl mx-auto px-6 sm:px-10 lg:px-16">
+                    <div className="text-center mb-14">
+                        <span className="inline-block px-4 py-1.5 rounded-full bg-[#0dc383]/10 border border-[#0dc383]/20 text-[#0dc383] text-xs font-bold tracking-widest uppercase mb-4">
+                            {es ? 'IA Ética y el Factor Humano · Enfoque Piloto' : 'Ethical AI & The Human Factor · Pilot Approach'}
+                        </span>
+                        <h2 className="text-3xl font-extrabold text-[#1e2c29] tracking-tight">
+                            {es ? '"El Factor Humano es Irremplazable"' : '"The Human Factor is Irreplaceable"'}
+                        </h2>
+                        <p className="mt-3 text-[#1d4c73]/75 max-w-2xl mx-auto">
+                            {es
+                                ? 'Un principio rector en el diseño piloto de AnimiKind para la seguridad digital es que la IA debe apoyar a los profesionales humanos, nunca sustituirlos.'
+                                : 'A guiding principle of AnimiKind\'s pilot-stage design for digital safety is that AI must support human professionals — never replace them.'}
+                        </p>
+                    </div>
+
+                    <div className="grid md:grid-cols-3 gap-8">
+                        {[
+                            {
+                                icon: 'UsersThree' as const, color: 'green' as const, accentHex: '#0dc383',
+                                title: es ? 'Aumentación de la Inteligencia' : 'Intelligence Augmentation',
+                                body: es
+                                    ? 'En este enfoque piloto, la IA está concebida y delimitada para no emitir diagnósticos ni tomar decisiones clínicas o disciplinarias. Su propósito es acercar información contextualizada y estructurada a docentes y familias para que puedan valorar e intervenir con mayor respaldo humano, un principio que se evaluará junto a los centros participantes.'
+                                    : 'Within this pilot approach, the AI is designed and bounded not to issue diagnoses or make clinical or disciplinary decisions. Its purpose is to surface structured, contextualised information to educators and families so they can assess and respond with stronger human judgement — a model to be evaluated alongside participating schools.',
+                            },
+                            {
+                                icon: 'Scales' as const, color: 'navy' as const, accentHex: '#1d4c73',
+                                title: es ? 'Algoritmos No Discriminatorios' : 'Non-Discriminatory Algorithms',
+                                body: es
+                                    ? 'Para avanzar hacia una seguridad digital equitativa desde la etapa de prototipo y piloto, el proyecto contempla revisiones y pruebas progresivas orientadas a identificar y mitigar posibles sesgos de género, origen, idioma o contexto, buscando una protección justa e inclusiva para todo el alumnado.'
+                                    : 'To work towards equitable digital safety from the prototype and pilot stages onwards, the project incorporates ongoing reviews and testing aimed at identifying and mitigating potential biases linked to gender, background, language, or context — aiming for fair, inclusive protection for every pupil.',
+                            },
+                            {
+                                icon: 'Eye' as const, color: 'green' as const, accentHex: '#0dc383',
+                                title: es ? 'Transparencia Total' : 'Full Transparency',
+                                body: es
+                                    ? 'El proyecto rechaza los modelos opacos de «Caja Negra». Los criterios con los que la EAI clasifica y pondera las señales de riesgo se documentan de forma abierta y explicable —a partir de nuestra taxonomía de referencia— para que escuelas, familias y especialistas puedan revisarlos y contrastarlos durante el piloto.'
+                                    : 'The project rejects opaque "Black Box" models. The criteria by which EAI classifies and weights risk cues are openly documented and explainable — anchored in our reference taxonomy — so schools, families, and safeguarding specialists can review and test them throughout the pilot.',
+                            },
+                        ].map((card, i) => (
+                            <div
+                                key={i}
+                                className="group p-8 rounded-[1.75rem] bg-[#f4f7fb] border-2 hover:bg-white hover:shadow-2xl hover:-translate-y-2 transition-all duration-300 animate-fadeSlideUp"
+                                style={{ borderColor: `${card.accentHex}33`, animationDelay: `${i * 100}ms` }}
+                            >
+                                <div className="flex items-center gap-4 mb-5">
+                                    <IconBadge name={card.icon} color={card.color} size="md" />
+                                    <h3 className="text-lg font-extrabold text-[#1e2c29] leading-snug">{card.title}</h3>
+                                </div>
+                                <p className="text-[#1d4c73]/80 text-sm leading-relaxed">{card.body}</p>
+                                <div className="mt-5 h-[2px] w-0 group-hover:w-full transition-all duration-500 rounded-full" style={{ background: card.accentHex }} />
+                            </div>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
+            {/* ── Image below Human Factor cards ── */}
+            <section className="py-10 bg-white">
+                <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-16">
+                    <div className="animate-fadeSlideUp">
+                        <img
+                            src="https://res.cloudinary.com/djybwowo6/image/upload/v1773856987/ani5_vntbba.png"
+                            alt={es ? 'Ilustración de Ani y el factor humano en AnimiKind' : 'Ani and the human factor in AnimiKind'}
+                            className="w-full h-auto rounded-[2rem] shadow-2xl border border-[#e5eaf0]"
+                        />
+                    </div>
+                </div>
+            </section>
+
+            {/* ══ SECTION 6 — CTA ══ */}
+            <section className="py-20 bg-[#f4f7fb]">
+                <div className="max-w-5xl mx-auto px-6 sm:px-10 lg:px-16">
+                    <div className="relative overflow-hidden rounded-[2.5rem] shadow-2xl">
+
+                        {/* Top dark band */}
+                        <div className="bg-gradient-to-br from-[#061529] via-[#0f2d50] to-[#1d4c73] px-10 pt-14 pb-20 text-center relative overflow-hidden">
+                            {/* Background network dots */}
+                            <svg className="absolute inset-0 w-full h-full opacity-[0.07]" viewBox="0 0 900 280" preserveAspectRatio="xMidYMid slice">
+                                {[[80, 60], [220, 140], [400, 50], [600, 130], [780, 70], [160, 220], [480, 200], [720, 240]].map(([cx, cy], i) => (
+                                    <circle key={i} cx={cx} cy={cy} r="4" fill="#0dc383" />
+                                ))}
+                                {[[80, 60, 220, 140], [220, 140, 400, 50], [400, 50, 600, 130], [600, 130, 780, 70], [80, 60, 400, 50], [220, 140, 600, 130], [160, 220, 480, 200], [480, 200, 720, 240]].map(([x1, y1, x2, y2], i) => (
+                                    <line key={i} x1={x1} y1={y1} x2={x2} y2={y2} stroke="#0dc383" strokeWidth="1" strokeDasharray="4 6" />
+                                ))}
+                            </svg>
+
+                            {/* Shield icon */}
+                            <div className="flex justify-center mb-5 relative z-10">
+                                <div className="w-20 h-20 rounded-2xl flex items-center justify-center shadow-2xl" style={{ background: 'rgba(13,195,131,0.18)', border: '2px solid rgba(13,195,131,0.4)' }}>
+                                    <BrandIcon name="ShieldCheck" color="green" size={42} weight="duotone" />
+                                </div>
+                            </div>
+
+                            <h2 className="text-3xl md:text-4xl font-extrabold text-white tracking-tight mb-4 relative z-10">
+                                {es ? '¿Listo para una Protección Real de 360°?' : 'Ready for Real 360° Protection?'}
+                            </h2>
+                            <p className="text-white/70 text-lg leading-relaxed max-w-2xl mx-auto relative z-10">
+                                {es
+                                    ? 'Descubre cómo el ecosistema de seguridad digital de AnimiKind puede proteger a tus alumnos mientras cumple con todos los marcos reguladores del Reino Unido.'
+                                    : "Discover how the AnimiKind digital safety ecosystem can protect your students while fulfilling all UK regulatory frameworks."}
+                            </p>
+                        </div>
+
+                        {/* Bottom white band — buttons + compliance strips */}
+                        <div className="bg-white px-10 pt-10 pb-12 flex flex-col items-center gap-8">
+                            {/* Action button */}
+                            <div className="flex justify-center">
+                                <Link
+                                    to="/ecosystem/unified-safeguarding/"
+                                    className="inline-flex items-center justify-center gap-2 px-10 py-4 rounded-full bg-[#1d4c73] text-white font-bold text-base hover:bg-[#0f2d50] transition-all transform hover:-translate-y-1 shadow-md"
+                                >
+                                    <BrandIcon name="Network" color="green" size={18} weight="bold" />
+                                    {es ? 'Ver Protección Unificada' : 'View Unified Safeguarding'}
+                                </Link>
+                            </div>
+
+                            {/* Compliance badges row */}
+                            <div className="flex flex-wrap justify-center gap-3">
+                                {['UK GDPR', 'OSA 2023', 'KCSIE 2026', "Children's Code", 'CPD #788968', 'Ofsted Ready'].map((badge, i) => (
+                                    <span key={i} className="flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-[#f4f7fb] border border-[#e5eaf0] text-[#1d4c73] text-xs font-bold shadow-sm">
+                                        <BrandIcon name="CheckCircle" color="green" size={12} weight="fill" />
+                                        {badge}
+                                    </span>
+                                ))}
+                            </div>
+
+                            <p className="text-[#1d4c73]/40 text-xs text-center">
+                                {es ? 'AnimiKind — Red de Seguridad Emocional Digital · 360° · Diseñado para el sector educativo del RU' : 'AnimiKind — Digital Emotional Safety Net · 360° · Designed for the UK Education Sector'}
+                            </p>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    );
 };
 
-                        export default PrivacySecurityPage;
+export default PrivacySecurityPage;
